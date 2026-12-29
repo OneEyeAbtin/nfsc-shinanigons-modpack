@@ -1,0 +1,9 @@
+# Add missing 2000gtr and bmwm3csl to gameplay/rewards/car_unlocks.Children
+update_field gameplay rewards/car_unlocks/bmwm3csl CollectionName rewards/car_unlocks/bmwm3csl
+update_field gameplay rewards/car_unlocks/bmwm3csl pvehicle bmwm3csl
+update_field gameplay rewards/car_unlocks/bmwm3csl Template False
+update_field gameplay rewards/car_unlocks/bmwm3csl message_id 0
+
+resize_field gameplay rewards/car_unlocks Children 117
+update_field gameplay rewards/car_unlocks Children[115] rewards/car_unlocks/2000gtr
+update_field gameplay rewards/car_unlocks Children[116] rewards/car_unlocks/bmwm3csl

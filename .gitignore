@@ -1,0 +1,76 @@
+# Game binaries & executables
+*.exe
+*.dll
+*.asi
+*.so
+*.dylib
+*.sys
+
+# NFS Carbon / EA binary archives & media
+*.bun
+*.bin
+*.lzc
+*.vp6
+*.mus
+*.mpf
+*.abk
+*.gin
+*.sbr
+*.tpk
+*.dds
+*.tpf
+*.tga
+*.bmp
+*.raw
+*.dat
+*.idx
+
+# Archives & packages
+*.7z
+*.rar
+*.zip
+*.tar
+*.gz
+*.xz
+*.iso
+*.cab
+*.msi
+
+# Build outputs & IDE files
+bin/
+obj/
+*.pdb
+*.user
+*.suo
+*.cache
+.vs/
+.vscode/
+__pycache__/
+*.pyc
+
+# Saves, crash dumps, backups & logs
+save/
+SAVE/
+CrashDumps/
+*.dmp
+*.log
+*.bak
+*.bak_*
+*.rdx_bak
+*.ug1_bak
+_backup*/
+
+# Third-party ReShade shader packs (only our own NFSC_LUT_Pack.fx is tracked)
+reshade-shaders/Shaders/qUINT/
+reshade-shaders/Shaders/PD80/
+reshade-shaders/Shaders/Depth3D/
+reshade-shaders/Shaders/AstrayFX/
+reshade-shaders/Shaders/OtisFX/
+reshade-shaders/Shaders/Daodan/
+reshade-shaders/Shaders/Fubax/
+reshade-shaders/Shaders/CorgiFX/
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store

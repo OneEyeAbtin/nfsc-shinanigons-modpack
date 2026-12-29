@@ -1,0 +1,6 @@
+update_field light_flares_cg 0XB740451C Maxscale 0.3
+update_field light_flares_cg 0XB740451C MaxSize 21
+update_field light_flares_cg 0XB740451C MinScale 0.15
+update_field light_flares_cg 0XB740451C MinSize 2
+update_field light_flares_cg 0XB740451C Power 0.05
+update_field light_flares_cg 0XB740451C ZBias 3

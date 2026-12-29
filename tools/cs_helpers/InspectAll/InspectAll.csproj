@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Nikki"><HintPath><BINARY_DIR>\Nikki.dll</HintPath></Reference>
+    <Reference Include="CoreExtensions"><HintPath><BINARY_DIR>\CoreExtensions.dll</HintPath></Reference>
+    <Reference Include="Attribulator.API"><HintPath><OGVI_DIR>\Attribulator.API.dll</HintPath></Reference>
+    <Reference Include="Attribulator.ModScript"><HintPath><OGVI_DIR>\Attribulator.ModScript.dll</HintPath></Reference>
+    <Reference Include="Attribulator.Plugins.Speed"><HintPath><OGVI_DIR>\Attribulator.Plugins.Speed.dll</HintPath></Reference>
+    <Reference Include="VaultLib.Core"><HintPath><OGVI_DIR>\VaultLib.Core.dll</HintPath></Reference>
+    <Reference Include="VaultLib.Frameworks.Speed"><HintPath><OGVI_DIR>\VaultLib.Frameworks.Speed.dll</HintPath></Reference>
+    <Reference Include="VaultLib.Support.Carbon"><HintPath><OGVI_DIR>\VaultLib.Support.Carbon.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

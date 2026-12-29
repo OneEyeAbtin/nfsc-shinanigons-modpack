@@ -1,0 +1,53 @@
+# Remove Improvement Mod V2 uncustomizable traffic/cop/helicopter/debug frontend entries
+# Prevents FEPlayerCarDB::CarTable[200] overflow on new profiles (45 presets + 135 playable cars = 180/200, leaving 20 free slots)
+# AI traffic, cops, helicopters, and Challenge Series pvehicle/aivehicle nodes remain completely untouched.
+
+delete_node frontend policecross
+delete_node frontend policecrossb
+delete_node frontend police_rpd
+
+delete_node frontend policeciviccruiser
+delete_node frontend policeciviccruiserb
+delete_node frontend policeciviccruisergh
+delete_node frontend policeciviccruiserbgh
+delete_node frontend policerhino
+delete_node frontend policerhinolight
+delete_node frontend policeinterceptor
+delete_node frontend policeinterceptorgh
+delete_node frontend policestateunit
+delete_node frontend policestateunitgh
+delete_node frontend policevan
+delete_node frontend copter
+delete_node frontend copterhench
+delete_node frontend police
+
+delete_node frontend dumptruck
+delete_node frontend firetruck
+delete_node frontend cementtruck
+delete_node frontend garbagetruck
+delete_node frontend semi
+delete_node frontend truck
+
+delete_node frontend ambulance
+delete_node frontend minivan
+delete_node frontend minivan_taxi
+delete_node frontend pickupa
+delete_node frontend vanb
+delete_node frontend vanb_news
+delete_node frontend suva
+delete_node frontend suva_pro
+delete_node frontend van
+
+delete_node frontend sedana
+delete_node frontend sedanb
+delete_node frontend sedanc
+delete_node frontend sedana_taxi
+delete_node frontend courtesy
+delete_node frontend coupe
+delete_node frontend hatchback
+delete_node frontend hatchback_pizza
+delete_node frontend station_wagon
+delete_node frontend street
+
+delete_node frontend aaa
+delete_node frontend debug

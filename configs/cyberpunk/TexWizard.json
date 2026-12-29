@@ -1,0 +1,10 @@
+{
+  "autoScan": false,
+  "packs":
+  [
+    "TRACKS\\TexturePacks\\Cyberdized",
+    "TRACKS\\TexturePacks\\Cyberdized\\Holograms\\1",
+    "TRACKS\\TexturePacks\\Cyberdized\\Holograms\\2",
+    "TRACKS\\TexturePacks\\CyberpunkRoads"
+  ]
+}

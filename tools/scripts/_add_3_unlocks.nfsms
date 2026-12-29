@@ -1,0 +1,10 @@
+copy_node gameplay rewards/car_unlocks/zonda vehicle_unlock rewards/car_unlocks/agera
+update_field gameplay rewards/car_unlocks/agera pvehicle agera
+copy_node gameplay rewards/car_unlocks/zonda vehicle_unlock rewards/car_unlocks/terzo
+update_field gameplay rewards/car_unlocks/terzo pvehicle terzo
+copy_node gameplay rewards/car_unlocks/zonda vehicle_unlock rewards/car_unlocks/rx7rz
+update_field gameplay rewards/car_unlocks/rx7rz pvehicle rx7rz
+resize_field gameplay rewards/car_unlocks Children 73
+update_field gameplay rewards/car_unlocks Children[70] rewards/car_unlocks/agera
+update_field gameplay rewards/car_unlocks Children[71] rewards/car_unlocks/terzo
+update_field gameplay rewards/car_unlocks Children[72] rewards/car_unlocks/rx7rz

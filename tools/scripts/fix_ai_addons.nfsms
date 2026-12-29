@@ -1,0 +1,113 @@
+# Disable AI RandomOpponent on add-on cars (prevents invisible/missing bodykits on AI racers)
+add_field pvehicle agera RandomOpponent
+update_field pvehicle agera RandomOpponent False
+add_field pvehicle terzo RandomOpponent
+update_field pvehicle terzo RandomOpponent False
+add_field pvehicle rx7rz RandomOpponent
+update_field pvehicle rx7rz RandomOpponent False
+add_field pvehicle 2000gtr RandomOpponent
+update_field pvehicle 2000gtr RandomOpponent False
+add_field pvehicle 200sx RandomOpponent
+update_field pvehicle 200sx RandomOpponent False
+add_field pvehicle 911rsr RandomOpponent
+update_field pvehicle 911rsr RandomOpponent False
+add_field pvehicle bmwm3csl RandomOpponent
+update_field pvehicle bmwm3csl RandomOpponent False
+add_field pvehicle bmwm6 RandomOpponent
+update_field pvehicle bmwm6 RandomOpponent False
+add_field pvehicle conss10 RandomOpponent
+update_field pvehicle conss10 RandomOpponent False
+add_field pvehicle gtimk1 RandomOpponent
+update_field pvehicle gtimk1 RandomOpponent False
+add_field pvehicle r8lms RandomOpponent
+update_field pvehicle r8lms RandomOpponent False
+add_field pvehicle vantage RandomOpponent
+update_field pvehicle vantage RandomOpponent False
+add_field pvehicle veyron RandomOpponent
+update_field pvehicle veyron RandomOpponent False
+add_field pvehicle s2u164 RandomOpponent
+update_field pvehicle s2u164 RandomOpponent False
+add_field pvehicle rr3787 RandomOpponent
+update_field pvehicle rr3787 RandomOpponent False
+add_field pvehicle tdf288 RandomOpponent
+update_field pvehicle tdf288 RandomOpponent False
+add_field pvehicle rr3countach RandomOpponent
+update_field pvehicle rr3countach RandomOpponent False
+add_field pvehicle j2r33 RandomOpponent
+update_field pvehicle j2r33 RandomOpponent False
+add_field pvehicle s2urtr RandomOpponent
+update_field pvehicle s2urtr RandomOpponent False
+add_field pvehicle s1fxx RandomOpponent
+update_field pvehicle s1fxx RandomOpponent False
+add_field pvehicle rr3f1gtr RandomOpponent
+update_field pvehicle rr3f1gtr RandomOpponent False
+add_field pvehicle cmwdiablo RandomOpponent
+update_field pvehicle cmwdiablo RandomOpponent False
+add_field pvehicle hp2010ccxr RandomOpponent
+update_field pvehicle hp2010ccxr RandomOpponent False
+add_field pvehicle s2ureventon RandomOpponent
+update_field pvehicle s2ureventon RandomOpponent False
+add_field pvehicle pc15procar RandomOpponent
+update_field pvehicle pc15procar RandomOpponent False
+add_field pvehicle j2judge RandomOpponent
+update_field pvehicle j2judge RandomOpponent False
+add_field pvehicle heatf40 RandomOpponent
+update_field pvehicle heatf40 RandomOpponent False
+add_field pvehicle m3gtr12 RandomOpponent
+update_field pvehicle m3gtr12 RandomOpponent False
+add_field pvehicle integratyper RandomOpponent
+update_field pvehicle integratyper RandomOpponent False
+add_field pvehicle nsx RandomOpponent
+update_field pvehicle nsx RandomOpponent False
+add_field pvehicle nsx17 RandomOpponent
+update_field pvehicle nsx17 RandomOpponent False
+add_field pvehicle rlaspec RandomOpponent
+update_field pvehicle rlaspec RandomOpponent False
+add_field pvehicle tsx RandomOpponent
+update_field pvehicle tsx RandomOpponent False
+add_field pvehicle shelby500 RandomOpponent
+update_field pvehicle shelby500 RandomOpponent False
+add_field pvehicle mx5miata RandomOpponent
+update_field pvehicle mx5miata RandomOpponent False
+add_field pvehicle skyliner32 RandomOpponent
+update_field pvehicle skyliner32 RandomOpponent False
+add_field pvehicle regera RandomOpponent
+update_field pvehicle regera RandomOpponent False
+add_field pvehicle 128i RandomOpponent
+update_field pvehicle 128i RandomOpponent False
+add_field pvehicle 335e92 RandomOpponent
+update_field pvehicle 335e92 RandomOpponent False
+add_field pvehicle 850csi RandomOpponent
+update_field pvehicle 850csi RandomOpponent False
+add_field pvehicle bmwm3e92 RandomOpponent
+update_field pvehicle bmwm3e92 RandomOpponent False
+add_field pvehicle bmwm5 RandomOpponent
+update_field pvehicle bmwm5 RandomOpponent False
+add_field pvehicle bmwm5e60 RandomOpponent
+update_field pvehicle bmwm5e60 RandomOpponent False
+add_field pvehicle m635csi RandomOpponent
+update_field pvehicle m635csi RandomOpponent False
+add_field pvehicle x6m RandomOpponent
+update_field pvehicle x6m RandomOpponent False
+add_field pvehicle z4 RandomOpponent
+update_field pvehicle z4 RandomOpponent False
+add_field pvehicle 135i RandomOpponent
+update_field pvehicle 135i RandomOpponent False
+add_field pvehicle bmwm5f10 RandomOpponent
+update_field pvehicle bmwm5f10 RandomOpponent False
+add_field pvehicle bmwm3e36 RandomOpponent
+update_field pvehicle bmwm3e36 RandomOpponent False
+add_field pvehicle 2002turbo RandomOpponent
+update_field pvehicle 2002turbo RandomOpponent False
+add_field pvehicle x5 RandomOpponent
+update_field pvehicle x5 RandomOpponent False
+add_field pvehicle z8 RandomOpponent
+update_field pvehicle z8 RandomOpponent False
+add_field pvehicle bmwm6f13 RandomOpponent
+update_field pvehicle bmwm6f13 RandomOpponent False
+add_field pvehicle bmwm3gts RandomOpponent
+update_field pvehicle bmwm3gts RandomOpponent False
+add_field pvehicle bmwm5e34 RandomOpponent
+update_field pvehicle bmwm5e34 RandomOpponent False
+add_field pvehicle bmwm3e30 RandomOpponent
+update_field pvehicle bmwm3e30 RandomOpponent False

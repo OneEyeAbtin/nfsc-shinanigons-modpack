@@ -1,0 +1,2181 @@
+# --- NFSC ENG&EXH LOOP Volumes FIX.nfsms ---
+update_field engineaudio am_db9_b ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio am_db9_b ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio am_db9_b ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio am_db9_b ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio am_db9_b ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio am_db9_b ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio am_db9_b ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio am_db9_b ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio am_db9_b Vol_ShiftSweets 32767
+update_field engineaudio am_db9_b Vol_Sputters 32767
+update_field engineaudio am_db9_b MinRPM 1100
+update_field engineaudio am_db9_b_exh ENGLoopVolumes CRZ_LOW_VOL 32767
+update_field engineaudio am_db9_b_exh ENGLoopVolumes LD_LOW_VOL 32767
+update_field engineaudio am_db9_b_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio am_db9_b_exh MinRPM 1100
+update_field engineaudio am_db9_b_exh Vol_ShiftSweets 32767
+update_field engineaudio am_db9_b_exh Vol_Sputters 32767
+update_field engineaudio ac_integ Vol_ShiftSweets 32767
+update_field engineaudio ac_integ Vol_Sputters 32767
+update_field engineaudio am_db9 Vol_ShiftSweets 32767
+update_field engineaudio am_db9 Vol_Sputters 32767
+update_field engineaudio aud_s4 Vol_ShiftSweets 32767
+update_field engineaudio aud_s4 Vol_Sputters 32767
+update_field engineaudio bmw_m3_a Vol_ShiftSweets 32767
+update_field engineaudio bmw_m3_a Vol_Sputters 32767
+update_field engineaudio bmw_m3_c Vol_ShiftSweets 32767
+update_field engineaudio bmw_m3_c Vol_Sputters 32767
+update_field engineaudio bmw_m3_e Vol_ShiftSweets 32767
+update_field engineaudio bmw_m3_e Vol_Sputters 32767
+update_field engineaudio bmw_m5_a MaxRPM 6800
+update_field engineaudio bmw_m5_a Vol_ShiftSweets 32767
+update_field engineaudio bmw_m5_a Vol_Sputters 32767
+update_field engineaudio chry_srt8_a ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio chry_srt8_a ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio chry_srt8_a ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio chry_srt8_a ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio chry_srt8_a ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio chry_srt8_a ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio chry_srt8_a ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio chry_srt8_a ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio chry_srt8_a MaybeV8 True
+update_field engineaudio chry_srt8_a Vol_ShiftSweets 32767
+update_field engineaudio chry_srt8_a Vol_Sputters 32767
+update_field engineaudio chry_srt8_a MaxRPM 6112
+update_field engineaudio chry_srt8_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio chry_srt8_exh ENGLoopVolumes LD_MED_VOL 32767
+update_field engineaudio chry_srt8_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio chry_srt8_exh Vol_ShiftSweets 32767
+update_field engineaudio chry_srt8_exh Vol_Sputters 32767
+update_field engineaudio chry_srt8_exh MaxRPM 6112
+update_field engineaudio chry_srt8_exh MaybeV8 True
+update_field engineaudio chv_cav_a Vol_ShiftSweets 32767
+update_field engineaudio chv_cav_a Vol_Sputters 32767
+update_field engineaudio chv_cav_b Vol_ShiftSweets 32767
+update_field engineaudio chv_cav_b Vol_Sputters 32767
+update_field engineaudio corvette_c5 ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio corvette_c5 ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio corvette_c5 ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio corvette_c5 ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio corvette_c5 ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio corvette_c5 ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio corvette_c5 ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio corvette_c5 ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio corvette_c5 MaxRPM 6494
+update_field engineaudio corvette_c5 Vol_ShiftSweets 32767
+update_field engineaudio corvette_c5 Vol_Sputters 32767
+update_field engineaudio corvette_c5_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio corvette_c5_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio corvette_c5_exh MaxRPM 6494
+update_field engineaudio corvette_c5_exh Vol_ShiftSweets 32767
+update_field engineaudio corvette_c5_exh Vol_Sputters 32767
+update_field engineaudio corvette_z06 BankName_mainRAM CAR_73_EXH_MB_EE.abk
+update_field engineaudio corvette_z06 CarID 73
+update_field engineaudio corvette_z06 Vol_ShiftSweets 32767
+update_field engineaudio corvette_z06 Vol_Sputters 32767
+update_field engineaudio corvette_z06 BankName_auxRAM[0] CAR_73_EXH_MB_SPU.abk
+update_field engineaudio corvette_z06 SweetBank[0] SWTN_CAR_73_MB.abk
+update_field engineaudio corvette_z06 AccelDeltaRPMThreshold 110
+update_field engineaudio corvette_z06 RPM_Range_Setting IDLE_RPM 1100
+update_field engineaudio corvette_z06 RPM_Range_Setting CRZ_LO_RPM 1944
+update_field engineaudio corvette_z06 RPM_Range_Setting CRZ_MED_RPM 3276
+update_field engineaudio corvette_z06 RPM_Range_Setting CRZ_HI_RPM 6516
+update_field engineaudio corvette_z06 RPM_Range_Setting LD_LOW_RPM 1728
+update_field engineaudio corvette_z06 RPM_Range_Setting LD_MED_RPM 4344
+update_field engineaudio corvette_z06 RPM_Range_Setting LD_HI_RPM 5916
+update_field engineaudio corvette_z06 RPM_Range_Setting REVLMT_RPM 0
+update_field engineaudio dodg_duster ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio dodg_duster ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio dodg_duster ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio dodg_duster ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio dodg_duster ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio dodg_duster ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio dodg_duster ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio dodg_duster MaxRPM 5693
+update_field engineaudio dodg_duster GinsuDecelVol 20000
+update_field engineaudio dodg_duster Vol_ShiftSweets 32767
+update_field engineaudio dodg_duster Vol_Sputters 32767
+update_field engineaudio dodg_duster RPM_Range_Setting REVLMT_RPM 5000
+update_field engineaudio dodg_duster_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio dodg_duster_exh ENGLoopVolumes LD_MED_VOL 32767
+update_field engineaudio dodg_duster_exh ENGLoopVolumes LD_HI_VOL 32767
+update_field engineaudio dodg_duster_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio dodg_duster_exh MaxRPM 5693
+update_field engineaudio dodg_duster_exh Vol_Sputters 32767
+update_field engineaudio dodg_duster_exh Vol_ShiftSweets 32767
+update_field engineaudio dodg_duster_exh RPM_Range_Setting REVLMT_RPM 5000
+update_field engineaudio dodg_duster BankName_auxRAM[0] CAR_80_ENG_MB_SPU.abk
+update_field engineaudio dodg_duster_exh BankName_auxRAM[0] CAR_80_EXH_MB_SPU.abk
+update_field engineaudio dodg_hemi_a ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio dodg_hemi_a ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio dodg_hemi_a ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio dodg_hemi_a ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio dodg_hemi_a ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio dodg_hemi_a ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio dodg_hemi_a ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio dodg_hemi_a ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio dodg_hemi_a Vol_ShiftSweets 32767
+update_field engineaudio dodg_hemi_a Vol_Sputters 32767
+update_field engineaudio dodg_hemi_a_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio dodg_hemi_a_exh ENGLoopVolumes CRZ_LOW_VOL 32767
+update_field engineaudio dodg_hemi_a_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio dodg_hemi_a_exh Vol_ShiftSweets 32767
+update_field engineaudio dodg_hemi_a_exh Vol_Sputters 32767
+update_field engineaudio dodg_hemi_a_exh MaybeV8 True
+update_field engineaudio dodg_hemi_a MaybeV8 True
+update_field engineaudio dodg_polara ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio dodg_polara ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio dodg_polara ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio dodg_polara ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio dodg_polara ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio dodg_polara ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio dodg_polara ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio dodg_polara ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio dodg_polara MaxRPM 5798
+update_field engineaudio dodg_polara MinRPM 1000
+update_field engineaudio dodg_polara Vol_ShiftSweets 32767
+update_field engineaudio dodg_polara Vol_Sputters 32767
+update_field engineaudio dodg_polara_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio dodg_polara_exh ENGLoopVolumes CRZ_LOW_VOL 32767
+update_field engineaudio dodg_polara_exh ENGLoopVolumes CRZ_HI_VOL 32767
+update_field engineaudio dodg_polara_exh ENGLoopVolumes LD_HI_VOL 32767
+update_field engineaudio dodg_polara_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio dodg_polara_exh MaxRPM 5798
+update_field engineaudio dodg_polara_exh MinRPM 1000
+update_field engineaudio dodg_polara_exh Vol_ShiftSweets 32767
+update_field engineaudio dodg_polara_exh Vol_Sputters 32767
+update_field engineaudio dodg_viper_a ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio dodg_viper_a ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio dodg_viper_a ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio dodg_viper_a ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio dodg_viper_a ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio dodg_viper_a ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio dodg_viper_a ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio dodg_viper_a ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio dodg_viper_a Vol_ShiftSweets 32767
+update_field engineaudio dodg_viper_a Vol_Sputters 32767
+update_field engineaudio dodg_viper_a_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio dodg_viper_a_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio dodg_viper_a_exh Vol_ShiftSweets 32767
+update_field engineaudio dodg_viper_a_exh Vol_Sputters 32767
+update_field engineaudio dodg_viper_b Vol_ShiftSweets 32767
+update_field engineaudio dodg_viper_b Vol_Sputters 32767
+update_field engineaudio fer_360 MaybeV8 True
+update_field engineaudio fer_360 Vol_ShiftSweets 32767
+update_field engineaudio fer_360 Vol_Sputters 32767
+update_field engineaudio for_foc_a Filename_GinsuDecel ex_dcl_31.gin
+update_field engineaudio for_foc_a Vol_ShiftSweets 32767
+update_field engineaudio for_foc_a Vol_Sputters 32767
+update_field engineaudio for_foc_b Vol_ShiftSweets 32767
+update_field engineaudio for_foc_b Vol_Sputters 32767
+update_field engineaudio for_gt_a ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio for_gt_a ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio for_gt_a ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio for_gt_a ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio for_gt_a ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio for_gt_a ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio for_gt_a ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio for_gt_a ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio for_gt_a MaxRPM 7346
+update_field engineaudio for_gt_a Vol_ShiftSweets 32767
+update_field engineaudio for_gt_a Vol_Sputters 32767
+update_field engineaudio for_gt_a_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio for_gt_a_exh ENGLoopVolumes CRZ_LOW_VOL 32767
+update_field engineaudio for_gt_a_exh ENGLoopVolumes CRZ_MED_VOL 32767
+update_field engineaudio for_gt_a_exh ENGLoopVolumes CRZ_HI_VOL 32767
+update_field engineaudio for_gt_a_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio for_gt_a_exh MaxRPM 7346
+update_field engineaudio for_gt_a_exh Vol_ShiftSweets 32767
+update_field engineaudio for_gt_a_exh Vol_Sputters 32767
+update_field engineaudio for_gt_a_exh MaybeV8 True
+update_field engineaudio for_gt_a MaybeV8 True
+update_field engineaudio for_mus_a MinRPM 750
+update_field engineaudio for_mus_a Vol_ShiftSweets 32767
+update_field engineaudio for_mus_a Vol_Sputters 32767
+update_field engineaudio for_mus_a_eng Vol_ShiftSweets 32767
+update_field engineaudio for_mus_a_eng Vol_Sputters 32767
+add_field engineaudio for_mus_a_eng BankName_auxRAM 1
+update_field engineaudio for_mus_a_eng BankName_auxRAM[0] CAR_12_ENG_MB_SPU.abk
+update_field engineaudio for_mus_b Vol_ShiftSweets 32767
+update_field engineaudio for_mus_b Vol_Sputters 32767
+update_field engineaudio for_mus_c Vol_ShiftSweets 32767
+update_field engineaudio for_mus_c Vol_Sputters 32767
+update_field engineaudio for_mus_c Filename_GinsuDecel ex_dcl_35.gin
+update_field engineaudio for_mus_gt_a Vol_ShiftSweets 32767
+update_field engineaudio for_mus_gt_a Vol_Sputters 32767
+update_field engineaudio hon_prel Vol_ShiftSweets 32767
+update_field engineaudio hon_prel Vol_Sputters 32767
+update_field engineaudio hon_s2k_a Vol_ShiftSweets 32767
+update_field engineaudio hon_s2k_a Vol_Sputters 32767
+update_field engineaudio hon_s2k_b DECEL_AEMSVol 10000
+update_field engineaudio hon_s2k_b Vol_Sputters 32767
+update_field engineaudio hon_s2k_b Vol_ShiftSweets 32767
+update_field engineaudio hon_s2k_c ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio hon_s2k_c ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio hon_s2k_c ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio hon_s2k_c ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio hon_s2k_c ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio hon_s2k_c ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio hon_s2k_c ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio hon_s2k_c ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio hon_s2k_c Vol_ShiftSweets 32767
+update_field engineaudio hon_s2k_c Vol_Sputters 32767
+update_field engineaudio hon_s2k_c_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio hon_s2k_c_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio hon_s2k_c_exh Vol_ShiftSweets 32767
+update_field engineaudio hon_s2k_c_exh Vol_Sputters 32767
+update_field engineaudio hon_s2k_d MaxRPM 10201
+update_field engineaudio hon_s2k_d Vol_ShiftSweets 32767
+update_field engineaudio hon_s2k_d Vol_Sputters 32767
+update_field engineaudio hon_s2k_e Vol_ShiftSweets 32767
+update_field engineaudio hon_s2k_e Vol_Sputters 32767
+update_field engineaudio hum_h1 Vol_ShiftSweets 32767
+update_field engineaudio hum_h1 Vol_Sputters 32767
+update_field engineaudio inf_g35 Vol_ShiftSweets 32767
+update_field engineaudio inf_g35 Vol_Sputters 32767
+update_field engineaudio jag_xk_a ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio jag_xk_a ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio jag_xk_a ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio jag_xk_a ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio jag_xk_a ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio jag_xk_a ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio jag_xk_a ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio jag_xk_a ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio jag_xk_a Vol_ShiftSweets 32767
+update_field engineaudio jag_xk_a Vol_Sputters 32767
+update_field engineaudio jag_xk_a_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio jag_xk_a_exh ENGLoopVolumes CRZ_LOW_VOL 32767
+update_field engineaudio jag_xk_a_exh ENGLoopVolumes CRZ_MED_VOL 32767
+update_field engineaudio jag_xk_a_exh ENGLoopVolumes CRZ_HI_VOL 32767
+update_field engineaudio jag_xk_a_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio jag_xk_a_exh Vol_ShiftSweets 32767
+update_field engineaudio jag_xk_a_exh Vol_Sputters 32767
+update_field engineaudio lam_diablo Vol_ShiftSweets 32767
+update_field engineaudio lam_diablo Vol_Sputters 32767
+update_field engineaudio lam_gallardo ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio lam_gallardo ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio lam_gallardo ENGLoopVolumes CRZ_LOW_VOL 32767
+update_field engineaudio lam_gallardo ENGLoopVolumes CRZ_MED_VOL 32767
+update_field engineaudio lam_gallardo ENGLoopVolumes CRZ_HI_VOL 32767
+update_field engineaudio lam_gallardo ENGLoopVolumes LD_LOW_VOL 32767
+update_field engineaudio lam_gallardo ENGLoopVolumes LD_MED_VOL 32767
+update_field engineaudio lam_gallardo ENGLoopVolumes LD_HI_VOL 32767
+update_field engineaudio lam_gallardo Vol_ShiftSweets 32767
+update_field engineaudio lam_gallardo Vol_Sputters 32767
+update_field engineaudio lam_gallardo_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio lam_gallardo_exh Vol_ShiftSweets 32767
+update_field engineaudio lam_gallardo_exh Vol_Sputters 32767
+update_field engineaudio lam_murc Vol_ShiftSweets 32767
+update_field engineaudio lam_murc Vol_Sputters 32767
+update_field engineaudio lot_elise Vol_ShiftSweets 32767
+update_field engineaudio lot_elise Vol_Sputters 32767
+update_field engineaudio maz_miat Vol_ShiftSweets 32767
+update_field engineaudio maz_miat Vol_Sputters 32767
+update_field engineaudio maz_prot_b Vol_ShiftSweets 32767
+update_field engineaudio maz_prot_b Vol_Sputters 32767
+update_field engineaudio maz_rx7 MaybeV8 False
+update_field engineaudio maz_rx7 MaxRPM 7239
+update_field engineaudio maz_rx7 Vol_ShiftSweets 32767
+update_field engineaudio maz_rx7 Vol_Sputters 32767
+update_field engineaudio maz_rx7_exh Vol_ShiftSweets 32767
+update_field engineaudio maz_rx7_exh Vol_Sputters 32767
+update_field engineaudio maz_rx7_exh MaxRPM 7239
+update_field engineaudio maz_rx7_exh MaybeV8 False
+update_field engineaudio maz_rx7_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio maz_rx7_exh ENGLoopVolumes CRZ_LOW_VOL 32767
+update_field engineaudio maz_rx7_exh ENGLoopVolumes CRZ_MED_VOL 32767
+update_field engineaudio maz_rx7_exh ENGLoopVolumes CRZ_HI_VOL 25000
+update_field engineaudio maz_rx7_exh ENGLoopVolumes REVLMT_VOL 14000
+update_field engineaudio maz_rx7_b ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio maz_rx7_b ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio maz_rx7_b ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio maz_rx7_b ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio maz_rx7_b ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio maz_rx7_b ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio maz_rx7_b ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio maz_rx7_b ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio maz_rx7_b MaybeV8 False
+update_field engineaudio maz_rx7_b Vol_ShiftSweets 32767
+update_field engineaudio maz_rx7_b Vol_Sputters 32767
+update_field engineaudio maz_rx7_b_exh ENGLoopVolumes CRZ_HI_VOL 32767
+update_field engineaudio maz_rx7_b_exh ENGLoopVolumes LD_LOW_VOL 32767
+update_field engineaudio maz_rx7_b_exh ENGLoopVolumes LD_HI_VOL 32767
+update_field engineaudio maz_rx7_b_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio maz_rx7_b_exh MaybeV8 False
+update_field engineaudio maz_rx7_b_exh BankName_auxRAM[0] CAR_90_EXH_MB_SPU.abk
+update_field engineaudio maz_rx7_b_exh Vol_ShiftSweets 32767
+update_field engineaudio maz_rx7_b_exh Vol_Sputters 32767
+update_field engineaudio maz_rx8 ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio maz_rx8 ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio maz_rx8 ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio maz_rx8 ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio maz_rx8 ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio maz_rx8 ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio maz_rx8 ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio maz_rx8 ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio maz_rx8 Vol_ShiftSweets 32767
+update_field engineaudio maz_rx8 Vol_Sputters 32767
+update_field engineaudio maz_rx8_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio maz_rx8_exh ENGLoopVolumes CRZ_LOW_VOL 32767
+update_field engineaudio maz_rx8_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio mbz_cl500 Vol_ShiftSweets 32767
+update_field engineaudio mbz_cl500 Vol_Sputters 32767
+update_field engineaudio mbz_cl55 Vol_ShiftSweets 32767
+update_field engineaudio mbz_cl55 Vol_Sputters 32767
+update_field engineaudio mbz_sl65 Vol_ShiftSweets 32767
+update_field engineaudio mbz_sl65 Vol_Sputters 32767
+update_field engineaudio mbz_slr MaybeV8 True
+update_field engineaudio mbz_slr Vol_ShiftSweets 32767
+update_field engineaudio mbz_slr Vol_Sputters 32767
+update_field engineaudio mit_eclip_a Vol_ShiftSweets 32767
+update_field engineaudio mit_eclip_a Vol_Sputters 32767
+update_field engineaudio mit_eclip_b Vol_Sputters 32767
+update_field engineaudio mit_evo8_a ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio mit_evo8_a ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio mit_evo8_a ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio mit_evo8_a ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio mit_evo8_a ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio mit_evo8_a ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio mit_evo8_a ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio mit_evo8_a ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio mit_evo8_a Vol_ShiftSweets 32767
+update_field engineaudio mit_evo8_a Vol_Sputters 32767
+update_field engineaudio mit_evo8_a_exh ENGLoopVolumes CRZ_LOW_VOL 32767
+update_field engineaudio mit_evo8_a_exh ENGLoopVolumes CRZ_MED_VOL 32767
+update_field engineaudio mit_evo8_a_exh ENGLoopVolumes CRZ_HI_VOL 32767
+update_field engineaudio mit_evo8_a_exh ENGLoopVolumes LD_LOW_VOL 32767
+update_field engineaudio mit_evo8_a_exh ENGLoopVolumes LD_MED_VOL 32767
+update_field engineaudio mit_evo8_a_exh ENGLoopVolumes LD_HI_VOL 32767
+update_field engineaudio mit_evo8_a_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio mit_evo8_a_exh Vol_ShiftSweets 32767
+update_field engineaudio mit_evo8_a_exh Vol_Sputters 32767
+update_field engineaudio nis_240sx Vol_ShiftSweets 32767
+update_field engineaudio nis_240sx Vol_Sputters 32767
+update_field engineaudio maz_rx8_exh Vol_ShiftSweets 32767
+update_field engineaudio maz_rx8_exh Vol_Sputters 32767
+update_field engineaudio nis_300zx Vol_ShiftSweets 32767
+update_field engineaudio nis_300zx Vol_Sputters 32767
+update_field engineaudio nis_350z_a ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio nis_350z_a ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio nis_350z_a ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio nis_350z_a ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio nis_350z_a ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio nis_350z_a ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio nis_350z_a ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio nis_350z_a Vol_ShiftSweets 32767
+update_field engineaudio nis_350z_a Vol_Sputters 32767
+update_field engineaudio nis_350z_a MaxRPM 6568
+update_field engineaudio nis_350z_a RPM_Range_Setting IDLE_RPM 1100
+update_field engineaudio nis_350z_a_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio nis_350z_a_exh ENGLoopVolumes CRZ_LOW_VOL 32767
+update_field engineaudio nis_350z_a_exh ENGLoopVolumes CRZ_MED_VOL 32767
+update_field engineaudio nis_350z_a_exh ENGLoopVolumes CRZ_HI_VOL 32767
+update_field engineaudio nis_350z_a_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio nis_350z_a_exh Vol_ShiftSweets 32767
+update_field engineaudio nis_350z_a_exh Vol_Sputters 32767
+update_field engineaudio nis_350z_a_exh MaxRPM 6568
+update_field engineaudio nis_350z_a_CG Vol_ShiftSweets 32767
+update_field engineaudio nis_350z_a_CG Vol_Sputters 32767
+update_field engineaudio nis_350z_a_CG BankName_auxRAM[0] CAR_26_EXH_MB_SPU.abk
+update_field engineaudio nis_350z_a_CG SweetBank[0] SWTN_CAR_26_MB.abk
+update_field engineaudio nis_350z_a_CG Filename_GinsuAccel ex_acl_26.gin
+update_field engineaudio nis_350z_a_CG Filename_GinsuDecel ex_dcl_26.gin
+update_field engineaudio nis_350z_a_CG CarID 26
+update_field engineaudio nis_350z_a_CG BankName_mainRAM CAR_26_EXH_MB_EE.abk
+update_field engineaudio nis_350z_b Vol_ShiftSweets 32767
+update_field engineaudio nis_350z_b Vol_Sputters 32767
+update_field engineaudio nis_350z_c ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio nis_350z_c ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio nis_350z_c ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio nis_350z_c ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio nis_350z_c ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio nis_350z_c ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio nis_350z_c ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio nis_350z_c ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio nis_350z_c SweetBank[0] SWTN_CAR_89_MB.abk
+update_field engineaudio nis_350z_c Vol_ShiftSweets 32767
+update_field engineaudio nis_350z_c Vol_Sputters 32767
+update_field engineaudio nis_350z_c RPM_Range_Setting IDLE_RPM 1100
+update_field engineaudio nis_350z_c_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio nis_350z_c_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio nis_350z_c_exh BankName_auxRAM[0] CAR_89_EXH_MB_SPU.abk
+update_field engineaudio nis_350z_c_exh Vol_ShiftSweets 32767
+update_field engineaudio nis_350z_c_exh Vol_Sputters 32767
+update_field engineaudio nis_350z_c_exh MaxRPM 6568
+update_field engineaudio nis_350z_c MaxRPM 6568
+update_field engineaudio nis_sky GINSU_Decel_MaxRPM 7381
+update_field engineaudio nis_sky Vol_ShiftSweets 32767
+update_field engineaudio nis_sky Vol_Sputters 32767
+update_field engineaudio pag_zondaf ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio pag_zondaf ENGLoopVolumes CRZ_LOW_VOL 32767
+update_field engineaudio pag_zondaf ENGLoopVolumes CRZ_MED_VOL 32767
+update_field engineaudio pag_zondaf ENGLoopVolumes LD_HI_VOL 32767
+update_field engineaudio pag_zondaf ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio pag_zondaf Vol_ShiftSweets 32767
+update_field engineaudio pag_zondaf Vol_Sputters 32767
+update_field engineaudio pag_zondaf_eng ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio pag_zondaf_eng ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio pag_zondaf_eng ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio pag_zondaf_eng ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio pag_zondaf_eng ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio pag_zondaf_eng ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio pag_zondaf_eng ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio pag_zondaf_eng ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio pag_zondaf_eng Vol_ShiftSweets 32767
+update_field engineaudio pag_zondaf_eng Vol_Sputters 32767
+add_field engineaudio pag_zondaf_eng BankName_auxRAM 1
+update_field engineaudio pag_zondaf_eng BankName_auxRAM[0] CAR_91_ENG_MB_SPU.abk
+update_field engineaudio plym_cuda_a ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio plym_cuda_a ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio plym_cuda_a ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio plym_cuda_a ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio plym_cuda_a ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio plym_cuda_a ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio plym_cuda_a ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio plym_cuda_a Vol_ShiftSweets 32767
+update_field engineaudio plym_cuda_a Vol_Sputters 32767
+update_field engineaudio plym_cuda_a MaxRPM 7743
+update_field engineaudio plym_cuda_a_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio plym_cuda_a_exh ENGLoopVolumes CRZ_LOW_VOL 32767
+update_field engineaudio plym_cuda_a_exh ENGLoopVolumes CRZ_MED_VOL 32767
+update_field engineaudio plym_cuda_a_exh ENGLoopVolumes CRZ_HI_VOL 32767
+update_field engineaudio plym_cuda_a_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio plym_cuda_a_exh Vol_ShiftSweets 32767
+update_field engineaudio plym_cuda_a_exh Vol_Sputters 32767
+update_field engineaudio plym_cuda_a_exh MaxRPM 7743
+update_field engineaudio por_911_a MaxRPM 7876
+update_field engineaudio por_911_a Vol_ShiftSweets 32767
+update_field engineaudio por_911_a Vol_Sputters 32767
+update_field engineaudio por_911_b Vol_ShiftSweets 32767
+update_field engineaudio por_911_b Vol_Sputters 32767
+update_field engineaudio por_928 Vol_ShiftSweets 32767
+update_field engineaudio por_928 Vol_Sputters 32767
+update_field engineaudio por_996 Vol_ShiftSweets 32767
+update_field engineaudio por_996 Vol_Sputters 32767
+update_field engineaudio por_996_eng ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio por_996_eng ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio por_996_eng ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio por_996_eng ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio por_996_eng ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio por_996_eng ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio por_996_eng ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio por_996_eng ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio por_996_eng Vol_ShiftSweets 32767
+update_field engineaudio por_996_eng Vol_Sputters 32767
+update_field engineaudio por_car_gt ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio por_car_gt ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio por_car_gt ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio por_car_gt ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio por_car_gt ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio por_car_gt ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio por_car_gt ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio por_car_gt ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio por_car_gt Vol_Sputters 32767
+update_field engineaudio por_car_gt Vol_ShiftSweets 32767
+update_field engineaudio por_car_gt_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio por_car_gt_exh ENGLoopVolumes CRZ_LOW_VOL 32767
+update_field engineaudio por_car_gt_exh ENGLoopVolumes CRZ_MED_VOL 32767
+update_field engineaudio por_car_gt_exh ENGLoopVolumes CRZ_HI_VOL 32767
+update_field engineaudio por_car_gt_exh ENGLoopVolumes LD_HI_VOL 32767
+update_field engineaudio por_car_gt_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio por_car_gt_exh Vol_Sputters 32767
+update_field engineaudio por_dp6 MinRPM 1256
+update_field engineaudio por_dp6 MaxRPM 7991
+update_field engineaudio por_dp6 Vol_ShiftSweets 32767
+update_field engineaudio por_dp6 Vol_Sputters 32767
+update_field engineaudio por_gt4r Vol_ShiftSweets 32767
+update_field engineaudio por_gt4r Vol_Sputters 32767
+update_field engineaudio sub_wrx_a MaybeV8 False
+update_field engineaudio sub_wrx_a Vol_ShiftSweets 32767
+update_field engineaudio sub_wrx_a Vol_Sputters 32767
+update_field engineaudio sub_wrx_b MaybeV8 False
+update_field engineaudio sub_wrx_b Vol_ShiftSweets 32767
+update_field engineaudio sub_wrx_b Vol_Sputters 32767
+update_field engineaudio sub_wrx_c MaybeV8 False
+update_field engineaudio sub_wrx_c Vol_ShiftSweets 32767
+update_field engineaudio sub_wrx_c Vol_Sputters 32767
+update_field engineaudio sub_wrx_d ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio sub_wrx_d ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio sub_wrx_d ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio sub_wrx_d ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio sub_wrx_d ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio sub_wrx_d ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio sub_wrx_d ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio sub_wrx_d ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio sub_wrx_d MaybeV8 False
+update_field engineaudio sub_wrx_d Vol_ShiftSweets 32767
+update_field engineaudio sub_wrx_d Vol_Sputters 32767
+update_field engineaudio sub_wrx_d_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio sub_wrx_d_exh ENGLoopVolumes CRZ_LOW_VOL 32767
+update_field engineaudio sub_wrx_d_exh ENGLoopVolumes CRZ_MED_VOL 32767
+update_field engineaudio sub_wrx_d_exh ENGLoopVolumes CRZ_HI_VOL 32767
+update_field engineaudio sub_wrx_d_exh ENGLoopVolumes LD_HI_VOL 32767
+update_field engineaudio sub_wrx_d_exh MaybeV8 False
+update_field engineaudio sub_wrx_d_exh Vol_ShiftSweets 32767
+update_field engineaudio sub_wrx_d_exh Vol_Sputters 32767
+update_field engineaudio sub_wrx_d_exh MaxRPM 6821
+update_field engineaudio sub_wrx_d MaxRPM 6821
+update_field engineaudio toy_gts Vol_ShiftSweets 32767
+update_field engineaudio toy_gts Vol_Sputters 32767
+update_field engineaudio toy_gts MaybeV8 False
+update_field engineaudio toy_mr2_a ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio toy_mr2_a ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio toy_mr2_a ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio toy_mr2_a ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio toy_mr2_a ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio toy_mr2_a ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio toy_mr2_a ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio toy_mr2_a ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio toy_mr2_a Vol_ShiftSweets 32767
+update_field engineaudio toy_mr2_a Vol_Sputters 32767
+update_field engineaudio toy_mr2_a_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio toy_mr2_a_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio toy_mr2_a_exh Vol_ShiftSweets 32767
+update_field engineaudio toy_mr2_a_exh Vol_Sputters 32767
+update_field engineaudio trck_log ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio trck_log ENGLoopVolumes CRZ_LOW_VOL 32767
+update_field engineaudio trck_log ENGLoopVolumes CRZ_MED_VOL 32767
+update_field engineaudio trck_log ENGLoopVolumes CRZ_HI_VOL 32767
+update_field engineaudio trck_log ENGLoopVolumes LD_MED_VOL 32767
+update_field engineaudio trck_log ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio trck_log Vol_ShiftSweets 32767
+update_field engineaudio trck_log Vol_Sputters 32767
+update_field engineaudio trck_log RPM_Range_Setting REVLMT_RPM 5500
+update_field engineaudio trck_log RPM_Range_Setting LD_MED_RPM 1000
+update_field engineaudio trck_log RPM_Range_Setting CRZ_MED_RPM 1000
+update_field engineaudio trk_log_eng ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio trk_log_eng ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio trk_log_eng ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio trk_log_eng ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio trk_log_eng ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio trk_log_eng ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio trk_log_eng ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio trk_log_eng ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio trk_log_eng Vol_ShiftSweets 32767
+update_field engineaudio trk_log_eng Vol_Sputters 32767
+update_field engineaudio trk_log_eng RPM_Range_Setting REVLMT_RPM 5500
+update_field engineaudio trk_log_eng RPM_Range_Setting LD_MED_RPM 1000
+update_field engineaudio trk_log_eng RPM_Range_Setting CRZ_MED_RPM 1000
+add_field engineaudio trk_log_eng BankName_auxRAM 1
+update_field engineaudio trk_log_eng BankName_auxRAM[0] CAR_99_ENG_MB_SPU.abk
+update_field engineaudio tvr_cerb Vol_ShiftSweets 32767
+update_field engineaudio tvr_cerb MaybeV8 True
+update_field engineaudio tvr_cerb Vol_Sputters 32767
+update_field engineaudio tvr_tuscan MaxRPM 7392
+update_field engineaudio tvr_tuscan Vol_ShiftSweets 32767
+update_field engineaudio tvr_tuscan Vol_Sputters 32767
+update_field engineaudio tvr_tuscan PhysicsRPM_Map M[2,1] 0.4545455
+update_field engineaudio tvr_tuscan PhysicsRPM_Map M[2,2] 0.1551724
+update_field engineaudio tvr_tuscan PhysicsRPM_Map M[3,1] 0.8383839
+update_field engineaudio tvr_tuscan PhysicsRPM_Map M[3,2] 0.6034483
+update_field engineaudio vw_cab Vol_ShiftSweets 32767
+update_field engineaudio vw_cab Vol_Sputters 32767
+update_field engineaudio vw_gti Vol_ShiftSweets 32767
+update_field engineaudio vw_gti Vol_Sputters 32767
+update_field engineaudio por_911_a MinRPM 1950
+update_field engineaudio vw_jet_m3 Vol_ShiftSweets 32767
+update_field engineaudio vw_jet_m3 Vol_Sputters 32767
+update_field engineaudio vw_jet_m4 Vol_ShiftSweets 32767
+update_field engineaudio vw_jet_m4 Vol_Sputters 32767
+update_field engineaudio vw_jet_m4 MinRPM 1250
+update_field engineaudio vw_r32 ENGLoopVolumes IDLE_VOL 10000
+update_field engineaudio vw_r32 ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio vw_r32 ENGLoopVolumes CRZ_MED_VOL 11000
+update_field engineaudio vw_r32 ENGLoopVolumes CRZ_HI_VOL 12000
+update_field engineaudio vw_r32 ENGLoopVolumes LD_LOW_VOL 13000
+update_field engineaudio vw_r32 ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio vw_r32 ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio vw_r32 ENGLoopVolumes REVLMT_VOL 12000
+update_field engineaudio vw_r32 Vol_ShiftSweets 32767
+update_field engineaudio vw_r32 Vol_Sputters 32767
+update_field engineaudio vw_r32_exh ENGLoopVolumes IDLE_VOL 32767
+update_field engineaudio vw_r32_exh ENGLoopVolumes LD_HI_VOL 32767
+update_field engineaudio vw_r32_exh ENGLoopVolumes REVLMT_VOL 32767
+update_field engineaudio vw_r32_exh Vol_ShiftSweets 32767
+update_field engineaudio vw_r32_exh Vol_Sputters 32767
+update_field engineaudio vw_scir Vol_ShiftSweets 32767
+update_field engineaudio vw_scir Vol_Sputters 32767
+update_field engineaudio am_db9 BankName_auxRAM[0] CAR_75_ENG_MB_SPU.abk
+update_field engineaudio am_db9 PhysicsRPM_Map M[2,1] 0.2905028
+update_field engineaudio am_db9 PhysicsRPM_Map M[2,2] 0.4310345
+update_field engineaudio am_db9 PhysicsRPM_Map M[3,1] 0.9385475
+update_field engineaudio am_db9 PhysicsRPM_Map M[3,2] 0.5517241
+update_field engineaudio lam_gallardo GINSU_Decel_MinRPM 4230
+update_field engineaudio lam_gallardo_exh GINSU_Decel_MinRPM 4230
+update_field engineaudio lam_gallardo ENGLoopVolumes CRZ_LOW_VOL 10000
+update_field engineaudio lam_gallardo ENGLoopVolumes CRZ_MED_VOL 10000
+update_field engineaudio lam_gallardo ENGLoopVolumes CRZ_HI_VOL 11000
+update_field engineaudio lam_gallardo ENGLoopVolumes LD_LOW_VOL 12000
+update_field engineaudio lam_gallardo ENGLoopVolumes LD_MED_VOL 14000
+update_field engineaudio lam_gallardo ENGLoopVolumes LD_HI_VOL 15000
+update_field engineaudio maz_rx8 GINSU_Decel_MinRPM 5320
+update_field engineaudio maz_rx8_exh GINSU_Decel_MinRPM 5320
+update_field engineaudio pag_zondaf GINSU_Decel_MinRPM 4525
+update_field engineaudio pag_zondaf_eng GINSU_Decel_MinRPM 4525
+
+
+
+# --- VANILLA_INSTALL.nfsms ---
+update_field light_flares_cg 0xB740451C colour W 0.8076923
+update_field light_flares_cg 0xB740451C colour X 0.468599
+update_field light_flares_cg 0xB740451C colour Y 0.6217949
+update_field light_flares_cg 0xB740451C colour Z 0.2568283
+update_field light_flares_cg 0xB740451C flare_texture 4
+update_field light_flares_cg 0xB740451C Maxscale 2.3
+update_field light_flares_cg 0xB740451C MaxSize 4
+update_field light_flares_cg 0xB740451C MinScale 2
+update_field light_flares_cg 0xB740451C MinSize 4
+update_field light_flares_cg 0xB740451C Power 1.5
+update_field light_flares_cg 0xB740451C ZBias 5
+# --- 1. emitterdata.nfsms ---
+update_field emitterdata emenv_fog1 Color1 1280068608
+update_field emitterdata emenv_fog1 Color2 1280068623
+update_field emitterdata emenv_fog1 Color3 1280068620
+update_field emitterdata emenv_fog1 Color4 1280068608
+update_field emitterdata emenv_fog1 Life 8
+update_field emitterdata emenv_fog1 NumParticles 5
+update_field emitterdata emenv_fog3 Color1 1280068608
+update_field emitterdata emenv_fog3 Color2 1280068623
+update_field emitterdata emenv_fog3 Color3 3435311887
+update_field emitterdata emenv_fog3 Color4 1280068608
+update_field emitterdata emenv_fog3 Life 8
+update_field emitterdata emenv_fog3 NumParticles 5
+update_field emitterdata emenv_fog_far1 Color1 1280068608
+update_field emitterdata emenv_fog_far1 Color2 2575927577
+update_field emitterdata emenv_fog_far1 Color3 3435377420
+update_field emitterdata emenv_fog_far1 Color4 1280068608
+update_field emitterdata emenv_fog_far1 NumParticles 50
+update_field emitterdata emenv_fog_far2 Color1 1280068608
+update_field emitterdata emenv_fog_far2 Color2 2575927577
+update_field emitterdata emenv_fog_far2 Color3 3435377420
+update_field emitterdata emenv_fog_far2 Color4 1280068608
+update_field emitterdata emenv_fog2 Color1 2574272768
+update_field emitterdata emenv_fog2 Color2 2574595333
+update_field emitterdata emenv_fog2 Color3 3432618250
+update_field emitterdata emenv_fog2 Color4 3435564544
+update_field emitterdata emenv_fog2 Life 8
+update_field emitterdata emenv_fog2 NumParticles 5
+update_field emitterdata emenv_fog4 Color1 2574272768
+update_field emitterdata emenv_fog4 Color2 2574595333
+update_field emitterdata emenv_fog4 Color3 3432618247
+update_field emitterdata emenv_fog4 Color4 3435564544
+update_field emitterdata emenv_fog4 Life 8
+update_field emitterdata emenv_fog4 NumParticles 6
+update_field emitterdata emex_gas_base AccelDelta W 0
+update_field emitterdata emex_gas_base AccelDelta X 0
+update_field emitterdata emex_gas_base AccelDelta Y 0
+update_field emitterdata emex_gas_base AccelDelta Z 1
+update_field emitterdata emex_gas_base AccelStart W 0
+update_field emitterdata emex_gas_base AccelStart X 0
+update_field emitterdata emex_gas_base AccelStart Y 0
+update_field emitterdata emex_gas_base AccelStart Z 1
+update_field emitterdata emex_gas_base Color1 1212431616
+update_field emitterdata emex_gas_base Color2 892613053
+update_field emitterdata emex_gas_base Color3 1060912001
+update_field emitterdata emex_gas_base Color4 1010382080
+update_field emitterdata emex_gas_base Drag 0.25
+update_field emitterdata emex_gas_base FarClip 100
+update_field emitterdata emex_gas_base KeyPositions W 3
+update_field emitterdata emex_gas_base KeyPositions X 0
+update_field emitterdata emex_gas_base KeyPositions Y 1
+update_field emitterdata emex_gas_base KeyPositions Z 2
+update_field emitterdata emex_gas_base Life 3
+update_field emitterdata emex_gas_base NumParticles 20
+update_field emitterdata emex_gas_base OffCycle 2.1
+update_field emitterdata emex_gas_base OnCycle 4
+update_field emitterdata emex_gas_base RandomRotationDirection 1
+update_field emitterdata emex_gas_base Size W 8
+update_field emitterdata emex_gas_base Size X 4
+update_field emitterdata emex_gas_base Size Y 5
+update_field emitterdata emex_gas_base Size Z 6
+update_field emitterdata emex_gas_base Texture mEnum FX_SMK03_BLEND
+update_field emitterdata emex_gas_base Texture mIndex 13
+update_field emitterdata emex_gas_base VolumeCenter W 0
+update_field emitterdata emex_gas_base VolumeCenter X 0
+update_field emitterdata emex_gas_base VolumeCenter Y 0
+update_field emitterdata emex_gas_base VolumeCenter Z 1
+update_field emitterdata emex_gas_base VolumeExtent W 0
+update_field emitterdata emex_gas_base VolumeExtent X 14
+update_field emitterdata emex_gas_base VolumeExtent Y 14
+update_field emitterdata emex_gas_base VolumeExtent Z 0
+update_field emitterdata emex_gas_dust1 Color1 4294957311
+update_field emitterdata emex_gas_dust1 Color2 4294564863
+update_field emitterdata emex_gas_dust1 Color3 4294958950
+update_field emitterdata emex_gas_dust1 Color4 4092845312
+update_field emitterdata emex_gas_dust1 Drag 0.2
+update_field emitterdata emex_gas_dust1 FarClip 200
+update_field emitterdata emex_gas_dust1 Gravity 10
+update_field emitterdata emex_gas_dust1 InitialAngleRange 360
+update_field emitterdata emex_gas_dust1 IsOneShot true
+update_field emitterdata emex_gas_dust1 KeyPositions W 3
+update_field emitterdata emex_gas_dust1 KeyPositions X 0
+update_field emitterdata emex_gas_dust1 KeyPositions Y 1
+update_field emitterdata emex_gas_dust1 KeyPositions Z 2
+update_field emitterdata emex_gas_dust1 Life 1
+update_field emitterdata emex_gas_dust1 NumParticles 200
+update_field emitterdata emex_gas_dust1 OffCycle 6
+update_field emitterdata emex_gas_dust1 OnCycle 0.1
+update_field emitterdata emex_gas_dust1 Size W 1
+update_field emitterdata emex_gas_dust1 Size X 1
+update_field emitterdata emex_gas_dust1 Size Y 1
+update_field emitterdata emex_gas_dust1 Size Z 1
+update_field emitterdata emex_gas_dust1 Texture mEnum FX_SPARK02_ADDITIVE
+update_field emitterdata emex_gas_dust1 Texture mIndex 19
+update_field emitterdata emex_gas_dust1 VelocityDelta W 0
+update_field emitterdata emex_gas_dust1 VelocityDelta X 50
+update_field emitterdata emex_gas_dust1 VelocityDelta Y 50
+update_field emitterdata emex_gas_dust1 VelocityDelta Z 30
+update_field emitterdata emex_gas_dust1 VelocityStart W 0
+update_field emitterdata emex_gas_dust1 VelocityStart X 0
+update_field emitterdata emex_gas_dust1 VelocityStart Y 0
+update_field emitterdata emex_gas_dust1 VelocityStart Z 40
+update_field emitterdata emex_gas_dust1 VolumeExtent W 0
+update_field emitterdata emex_gas_dust1 VolumeExtent X 6
+update_field emitterdata emex_gas_dust1 VolumeExtent Y 6
+update_field emitterdata emex_gas_dust1 VolumeExtent Z 0
+update_field emitterdata emex_gas_fire2 AccelDelta W 0
+update_field emitterdata emex_gas_fire2 AccelDelta X 0
+update_field emitterdata emex_gas_fire2 AccelDelta Y 0
+update_field emitterdata emex_gas_fire2 AccelDelta Z 0.5
+update_field emitterdata emex_gas_fire2 AccelStart W 0
+update_field emitterdata emex_gas_fire2 AccelStart X 0
+update_field emitterdata emex_gas_fire2 AccelStart Y 0
+update_field emitterdata emex_gas_fire2 AccelStart Z 0.5
+update_field emitterdata emex_gas_fire2 Color1 2138005708
+update_field emitterdata emex_gas_fire2 Color2 1599293112
+update_field emitterdata emex_gas_fire2 Color3 1229274242
+update_field emitterdata emex_gas_fire2 Color4 926166272
+update_field emitterdata emex_gas_fire2 Drag 0.4
+update_field emitterdata emex_gas_fire2 FarClip 200
+update_field emitterdata emex_gas_fire2 InitialAngleRange 360
+update_field emitterdata emex_gas_fire2 IsOneShot true
+update_field emitterdata emex_gas_fire2 KeyPositions W 3
+update_field emitterdata emex_gas_fire2 KeyPositions X 0
+update_field emitterdata emex_gas_fire2 KeyPositions Y 1
+update_field emitterdata emex_gas_fire2 KeyPositions Z 2
+update_field emitterdata emex_gas_fire2 Life 1.5
+update_field emitterdata emex_gas_fire2 OffCycle 5.8
+update_field emitterdata emex_gas_fire2 OnCycle 0.2
+update_field emitterdata emex_gas_fire2 RotationVariance 3
+update_field emitterdata emex_gas_fire2 Size W 6
+update_field emitterdata emex_gas_fire2 Size X 5
+update_field emitterdata emex_gas_fire2 Size Y 6
+update_field emitterdata emex_gas_fire2 Size Z 6
+update_field emitterdata emex_gas_fire2 SpreadAsDisc 1
+update_field emitterdata emex_gas_fire2 Texture mEnum FX_SMK02_BLEND
+update_field emitterdata emex_gas_fire2 Texture mIndex 12
+update_field emitterdata emex_gas_fire2 VelocityDelta W 0
+update_field emitterdata emex_gas_fire2 VelocityDelta X 60
+update_field emitterdata emex_gas_fire2 VelocityDelta Y 60
+update_field emitterdata emex_gas_fire2 VelocityDelta Z 60
+update_field emitterdata emex_gas_fire2 VelocityStart W 0
+update_field emitterdata emex_gas_fire2 VelocityStart X 0
+update_field emitterdata emex_gas_fire2 VelocityStart Y 0
+update_field emitterdata emex_gas_fire2 VelocityStart Z 60
+update_field emitterdata emex_gas_fire2 VolumeCenter W 0
+update_field emitterdata emex_gas_fire2 VolumeCenter X 0
+update_field emitterdata emex_gas_fire2 VolumeCenter Y 0
+update_field emitterdata emex_gas_fire2 VolumeCenter Z 1
+update_field emitterdata emex_gas_fire2 VolumeExtent W 0
+update_field emitterdata emex_gas_fire2 VolumeExtent X 10
+update_field emitterdata emex_gas_fire2 VolumeExtent Y 10
+update_field emitterdata emex_gas_fire2 VolumeExtent Z 0
+update_field emitterdata emmis_dustpuff NumParticles 20
+update_field emitterdata emmis_leafpuff1 NumParticles 1000
+update_field emitterdata emmis_grasspuff1 NumParticles 500
+update_field emitterdata emmis_small_steam1 Life 5
+update_field emitterdata emmis_small_steam1 Speed 0.06
+update_field emitterdata emmis_small_steam1 SpeedVariance 0.5
+update_field emitterdata emnis_steamjet1 Life 5
+update_field emitterdata emnis_steamjet1 SpeedVariance 0.5
+update_field emitterdata emmis_small_steam2 Life 6
+update_field emitterdata emmis_small_steam2 NumParticles 10
+update_field emitterdata emmis_small_steam2b Life 6
+update_field emitterdata emmis_small_steam2b NumParticles 10
+update_field emitterdata emmis_small_steam2b VelocityDelta W 0
+update_field emitterdata emmis_small_steam2b VelocityDelta X 0.125
+update_field emitterdata emmis_small_steam2b VelocityDelta Y 0.125
+update_field emitterdata emmis_small_steam2b VelocityDelta Z 0.125
+update_field emitterdata emmis_small_steam2b VelocityStart W 0
+update_field emitterdata emmis_small_steam2b VelocityStart X 0
+update_field emitterdata emmis_small_steam2b VelocityStart Y 0
+update_field emitterdata emmis_small_steam2b VelocityStart Z 0.125
+update_field emitterdata emmis_small_steam3 Life 6
+update_field emitterdata emmis_small_steam3 NumParticles 10
+update_field emitterdata emmis_small_steam3b Life 6
+update_field emitterdata emmis_small_steam3b NumParticles 10
+update_field emitterdata emmis_small_steam3b VelocityDelta W 0
+update_field emitterdata emmis_small_steam3b VelocityDelta X 0.125
+update_field emitterdata emmis_small_steam3b VelocityDelta Y 0.125
+update_field emitterdata emmis_small_steam3b VelocityDelta Z 0.125
+update_field emitterdata emmis_small_steam3b VelocityStart W 0
+update_field emitterdata emmis_small_steam3b VelocityStart X 0
+update_field emitterdata emmis_small_steam3b VelocityStart Y 0
+update_field emitterdata emmis_small_steam3b VelocityStart Z 0.125
+update_field emitterdata emmisc_coins1 NumParticles 1000
+update_field emitterdata emnis_leaves4 NumParticles 500
+update_field emitterdata emtd_dr_grass_debris Life 1
+update_field emitterdata emtd_dr_grass_debris NumParticles 60
+update_field emitterdata emtd_dr_grass_debris NumParticlesVariance 0.25
+update_field emitterdata emtd_sl_grass_debris Life 2
+update_field emitterdata emtd_sl_grass_debris NumParticles 80
+update_field emitterdata emtd_sl_grass_debris NumParticlesVariance 0.25
+update_field emitterdata emtd_hit_grass_debris Life 2
+update_field emitterdata emtd_hit_grass_debris NumParticlesVariance 0.25
+update_field emitterdata emtd_dr_leaves Color1 2811173119
+update_field emitterdata emtd_dr_leaves Color2 3298960895
+update_field emitterdata emtd_dr_leaves Color3 3012896511
+update_field emitterdata emtd_dr_leaves Color4 3097303808
+update_field emitterdata emtd_dr_leaves FarClip 200
+update_field emitterdata emtd_dr_leaves Gravity 1
+update_field emitterdata emtd_dr_leaves InitialAngleRange 360
+update_field emitterdata emtd_dr_leaves Life 3
+update_field emitterdata emtd_dr_leaves MotionInherit 0.25
+update_field emitterdata emtd_dr_leaves NumParticles 2
+update_field emitterdata emtd_dr_leaves OffCycle 0.75
+update_field emitterdata emtd_dr_leaves OffCycleVariance 0.75
+update_field emitterdata emtd_dr_leaves OnCycle 0.75
+update_field emitterdata emtd_dr_leaves OnCycleVariance 0.5
+update_field emitterdata emtd_dr_leaves RandomRotationDirection 1
+update_field emitterdata emtd_dr_leaves Size W 0.3
+update_field emitterdata emtd_dr_leaves Size X 0.4
+update_field emitterdata emtd_dr_leaves Size Y 0.4
+update_field emitterdata emtd_dr_leaves Size Z 0.4
+update_field emitterdata emtd_dr_leaves Texture mEnum 1469650045
+update_field emitterdata emtd_dr_leaves Texture mIndex 17
+update_field emitterdata emtd_dr_leaves TextureAnimation AnimType ANIMATE_PARTICLE_4x4
+update_field emitterdata emtd_dr_leaves TextureAnimation FPS 15
+update_field emitterdata emtd_dr_leaves TextureAnimation RandomStartFrame true
+update_field emitterdata emtd_dr_leaves VelocityDelta W 0
+update_field emitterdata emtd_dr_leaves VelocityDelta X 0
+update_field emitterdata emtd_dr_leaves VelocityDelta Y 1.5
+update_field emitterdata emtd_dr_leaves VelocityDelta Z 0.25
+update_field emitterdata emtd_dr_leaves VelocityStart W 0
+update_field emitterdata emtd_dr_leaves VelocityStart X 0
+update_field emitterdata emtd_dr_leaves VelocityStart Y 0
+update_field emitterdata emtd_dr_leaves VelocityStart Z 1.5
+update_field emitterdata emtd_dr_leaves VolumeCenter W 0
+update_field emitterdata emtd_dr_leaves VolumeCenter X 5
+update_field emitterdata emtd_dr_leaves VolumeCenter Y 0
+update_field emitterdata emtd_dr_leaves VolumeCenter Z 0.2
+update_field emitterdata emtd_dr_leaves VolumeExtent W 0
+update_field emitterdata emtd_dr_leaves VolumeExtent X 0.2
+update_field emitterdata emtd_dr_leaves VolumeExtent Y 0.2
+update_field emitterdata emtd_dr_leaves VolumeExtent Z 0
+update_field emitterdata emtd_sl_leaves Color1 2811173119
+update_field emitterdata emtd_sl_leaves Color2 3298960895
+update_field emitterdata emtd_sl_leaves Color3 3012896511
+update_field emitterdata emtd_sl_leaves Color4 3097303808
+update_field emitterdata emtd_sl_leaves FarClip 200
+update_field emitterdata emtd_sl_leaves Gravity 1
+update_field emitterdata emtd_sl_leaves InitialAngleRange 360
+update_field emitterdata emtd_sl_leaves Life 3
+update_field emitterdata emtd_sl_leaves MotionInherit 0.25
+update_field emitterdata emtd_sl_leaves NumParticles 2
+update_field emitterdata emtd_sl_leaves OffCycle 0.75
+update_field emitterdata emtd_sl_leaves OffCycleVariance 0.75
+update_field emitterdata emtd_sl_leaves OnCycle 0.75
+update_field emitterdata emtd_sl_leaves OnCycleVariance 0.5
+update_field emitterdata emtd_sl_leaves Size W 0.3
+update_field emitterdata emtd_sl_leaves Size X 0.4
+update_field emitterdata emtd_sl_leaves Size Y 0.4
+update_field emitterdata emtd_sl_leaves Size Z 0.4
+update_field emitterdata emtd_sl_leaves Texture mEnum 1469650045
+update_field emitterdata emtd_sl_leaves Texture mIndex 17
+update_field emitterdata emtd_sl_leaves TextureAnimation AnimType ANIMATE_PARTICLE_4x4
+update_field emitterdata emtd_sl_leaves TextureAnimation FPS 15
+update_field emitterdata emtd_sl_leaves TextureAnimation RandomStartFrame true
+update_field emitterdata emtd_sl_leaves VelocityDelta W 0
+update_field emitterdata emtd_sl_leaves VelocityDelta X 0
+update_field emitterdata emtd_sl_leaves VelocityDelta Y 1.5
+update_field emitterdata emtd_sl_leaves VelocityDelta Z 0.25
+update_field emitterdata emtd_sl_leaves VelocityStart W 0
+update_field emitterdata emtd_sl_leaves VelocityStart X -2
+update_field emitterdata emtd_sl_leaves VelocityStart Y 0
+update_field emitterdata emtd_sl_leaves VelocityStart Z 1.5
+update_field emitterdata emtd_sl_leaves VolumeCenter W 0
+update_field emitterdata emtd_sl_leaves VolumeCenter X 0
+update_field emitterdata emtd_sl_leaves VolumeCenter Y 0
+update_field emitterdata emtd_sl_leaves VolumeCenter Z 0.2
+update_field emitterdata emtd_sl_leaves VolumeExtent W 0
+update_field emitterdata emtd_sl_leaves VolumeExtent X 0.2
+update_field emitterdata emtd_sl_leaves VolumeExtent Y 0.2
+update_field emitterdata emtd_sl_leaves VolumeExtent Z 0
+update_field emitterdata emtd_dr_watermist Color1 2038398720
+update_field emitterdata emtd_dr_watermist Color2 1819439667
+update_field emitterdata emtd_dr_watermist Color3 1583703603
+update_field emitterdata emtd_dr_watermist Color4 1633969664
+update_field emitterdata emtd_dr_watermist Life 1
+update_field emitterdata emtd_dr_watermist NumParticles 24
+update_field emitterdata emtd_dr_watermist Size W 4
+update_field emitterdata emtd_dr_watermist Size X 0.6
+update_field emitterdata emtd_dr_watermist Size Y 1.2
+update_field emitterdata emtd_dr_watermist Size Z 2
+update_field emitterdata emtd_dr_watersparkle NumParticles 25
+update_field emitterdata emtd_dr_watersplash Life 0.6
+update_field emitterdata emtd_dr_watersplash NumParticles 35
+update_field emitterdata emtd_sk_asphaltfastsmk1 Drag 0.4
+update_field emitterdata emtd_sk_asphaltfastsmk1 Life 2.4
+update_field emitterdata emtd_sk_asphaltfastsmk1 NumParticles 75
+update_field emitterdata emtd_sk_asphaltsmokedark1 Drag 0.4
+update_field emitterdata emtd_sk_asphaltsmokedark1 NumParticles 15
+update_field emitterdata emtd_sk_extrasmoke1 Drag 0.65
+update_field emitterdata emtd_sl_asphaltfastsmk1 Drag 0.4
+update_field emitterdata emtd_sl_asphaltfastsmk1 Life 2.4
+update_field emitterdata emtd_sk_ashpaltdriftsmk1 Drag 0.4
+update_field emitterdata emtd_sk_ashpaltdriftsmk1 Life 2.4
+update_field emitterdata emtd_sk_asphaltcynsmk1 Drag 0.4
+update_field emitterdata emtd_sk_asphaltcynsmk1 Life 4
+update_field emitterdata emtd_sk_asphaltfastsmk1_peach Drag 0.4
+update_field emitterdata emtd_sk_asphaltfastsmk1_peach Life 2.4
+update_field emitterdata emtd_sk_asphaltfastsmk2_peach Drag 0.5
+update_field emitterdata emtd_sk_asphaltfastsmk2_peach Life 5
+update_field emitterdata emtd_sk_asphaltfastsmk2 Drag 0.5
+update_field emitterdata emtd_sk_asphaltfastsmk2 Life 5
+update_field emitterdata emtd_sk_asphaltfastsmk2 NumParticles 75
+update_field emitterdata emtd_sk_ashpaltdriftsmk2 Drag 0.5
+update_field emitterdata emtd_sk_ashpaltdriftsmk2 Life 6
+update_field emitterdata emtd_sk_asphaltcynsmk2 Drag 0.5
+update_field emitterdata emtd_sk_asphaltcynsmk2 Life 7
+update_field emitterdata emwtr_splashmist1 NumParticles 20
+update_field emitterdata emwtr_splashmist2 NumParticles 50
+update_field emitterdata emwtr_splashmist3 NumParticles 75
+update_field emitterdata emwtr_splashsparkle1 NumParticles 50
+update_field emitterdata emwtr_splashsparkle2 NumParticles 75
+# --- 2. emittergroup.nfsms ---
+resize_field emittergroup fxtd_sk_cobble Emitters 3
+update_field emittergroup fxtd_sk_cobble Emitters[0] ClassKey emitterdata
+update_field emittergroup fxtd_sk_cobble Emitters[0] CollectionKey emtd_sk_cobblefastsmk1
+update_field emittergroup fxtd_sk_cobble Emitters[1] ClassKey emitterdata
+update_field emittergroup fxtd_sk_cobble Emitters[1] CollectionKey emtd_sk_asphaltfastsmk1
+update_field emittergroup fxtd_sk_cobble Emitters[2] ClassKey emitterdata
+update_field emittergroup fxtd_sk_cobble Emitters[2] CollectionKey emtd_sk_cobblefastdebris1
+resize_field emittergroup fxtd_sk_asphalt_peach Emitters 2
+update_field emittergroup fxtd_sk_asphalt_peach Emitters[0] ClassKey emitterdata
+update_field emittergroup fxtd_sk_asphalt_peach Emitters[0] CollectionKey emtd_sk_asphaltfastsmk1_peach
+update_field emittergroup fxtd_sk_asphalt_peach Emitters[1] ClassKey emitterdata
+update_field emittergroup fxtd_sk_asphalt_peach Emitters[1] CollectionKey emtd_sk_asphaltfastsmk2_peach
+resize_field emittergroup fxtd_sk_asphalt Emitters 2
+resize_field emittergroup fxtd_sk_asphalt Emitters 3
+resize_field emittergroup fxtd_sk_asphalt Emitters 4
+resize_field emittergroup fxtd_sk_asphalt Emitters 5
+update_field emittergroup fxtd_sk_asphalt Emitters[0] ClassKey emitterdata
+update_field emittergroup fxtd_sk_asphalt Emitters[0] CollectionKey emtd_sk_asphaltfastsmk1
+update_field emittergroup fxtd_sk_asphalt Emitters[1] ClassKey emitterdata
+update_field emittergroup fxtd_sk_asphalt Emitters[1] CollectionKey emtd_sk_asphaltfastsmk2
+update_field emittergroup fxtd_sk_asphalt Emitters[2] ClassKey emitterdata
+update_field emittergroup fxtd_sk_asphalt Emitters[2] CollectionKey emtd_dr_leaves
+update_field emittergroup fxtd_sk_asphalt Emitters[3] ClassKey emitterdata
+update_field emittergroup fxtd_sk_asphalt Emitters[3] CollectionKey emtd_sk_extrasmoke1
+update_field emittergroup fxtd_sk_asphalt Emitters[4] ClassKey emitterdata
+update_field emittergroup fxtd_sk_asphalt Emitters[4] CollectionKey emtd_sk_asphaltsmokedark1
+update_field emittergroup fxtd_sk_asphalt IntensityRanges[0] X 0
+update_field emittergroup fxtd_sk_asphalt IntensityRanges[0] Y 0.125
+resize_field emittergroup fxtd_sk_asphalt_no_leaves Emitters 2
+resize_field emittergroup fxtd_sk_asphalt_no_leaves Emitters 3
+resize_field emittergroup fxtd_sk_asphalt_no_leaves Emitters 4
+update_field emittergroup fxtd_sk_asphalt_no_leaves Emitters[0] ClassKey emitterdata
+update_field emittergroup fxtd_sk_asphalt_no_leaves Emitters[0] CollectionKey emtd_sk_asphaltfastsmk1
+update_field emittergroup fxtd_sk_asphalt_no_leaves Emitters[1] ClassKey emitterdata
+update_field emittergroup fxtd_sk_asphalt_no_leaves Emitters[1] CollectionKey emtd_sk_asphaltfastsmk2
+update_field emittergroup fxtd_sk_asphalt_no_leaves Emitters[2] ClassKey emitterdata
+update_field emittergroup fxtd_sk_asphalt_no_leaves Emitters[2] CollectionKey emtd_sk_asphaltsmokedark1
+update_field emittergroup fxtd_sk_asphalt_no_leaves Emitters[3] ClassKey emitterdata
+update_field emittergroup fxtd_sk_asphalt_no_leaves Emitters[3] CollectionKey emtd_sk_extrasmoke1
+resize_field emittergroup fxtd_sl_asphalt Emitters 2
+resize_field emittergroup fxtd_sl_asphalt Emitters 3
+resize_field emittergroup fxtd_sl_asphalt Emitters 4
+resize_field emittergroup fxtd_sl_asphalt Emitters 5
+update_field emittergroup fxtd_sl_asphalt Emitters[0] ClassKey emitterdata
+update_field emittergroup fxtd_sl_asphalt Emitters[0] CollectionKey emtd_sk_asphaltfastsmk1
+update_field emittergroup fxtd_sl_asphalt Emitters[1] ClassKey emitterdata
+update_field emittergroup fxtd_sl_asphalt Emitters[1] CollectionKey emtd_sl_asphaltfastsmk1
+update_field emittergroup fxtd_sl_asphalt Emitters[2] ClassKey emitterdata
+update_field emittergroup fxtd_sl_asphalt Emitters[2] CollectionKey emtd_sl_leaves
+update_field emittergroup fxtd_sl_asphalt Emitters[3] ClassKey emitterdata
+update_field emittergroup fxtd_sl_asphalt Emitters[3] CollectionKey emtd_sk_extrasmoke1
+update_field emittergroup fxtd_sl_asphalt Emitters[4] ClassKey emitterdata
+update_field emittergroup fxtd_sl_asphalt Emitters[4] CollectionKey emtd_sk_asphaltsmokedark1
+resize_field emittergroup fxtd_sl_asphalt_no_leaves Emitters 5
+resize_field emittergroup fxtd_sl_asphalt_no_leaves Emitters 4
+update_field emittergroup fxtd_sl_asphalt_no_leaves Emitters[0] ClassKey emitterdata
+update_field emittergroup fxtd_sl_asphalt_no_leaves Emitters[0] CollectionKey emtd_sk_asphaltfastsmk1
+update_field emittergroup fxtd_sl_asphalt_no_leaves Emitters[1] ClassKey emitterdata
+update_field emittergroup fxtd_sl_asphalt_no_leaves Emitters[1] CollectionKey emtd_sl_asphaltfastsmk1
+update_field emittergroup fxtd_sl_asphalt_no_leaves Emitters[2] ClassKey emitterdata
+update_field emittergroup fxtd_sl_asphalt_no_leaves Emitters[2] CollectionKey emtd_sk_extrasmoke1
+update_field emittergroup fxtd_sl_asphalt_no_leaves Emitters[3] ClassKey emitterdata
+update_field emittergroup fxtd_sl_asphalt_no_leaves Emitters[3] CollectionKey emtd_sk_asphaltsmokedark1
+update_field emittergroup fxtd_sl_asphalt_no_leaves FarClip 200
+resize_field emittergroup fxtd_dr_asphalt_wet Emitters 2
+resize_field emittergroup fxtd_dr_asphalt_wet Emitters 3
+update_field emittergroup fxtd_dr_asphalt_wet Emitters[0] ClassKey emitterdata
+update_field emittergroup fxtd_dr_asphalt_wet Emitters[0] CollectionKey emtd_dr_watermist
+update_field emittergroup fxtd_dr_asphalt_wet Emitters[1] ClassKey emitterdata
+update_field emittergroup fxtd_dr_asphalt_wet Emitters[1] CollectionKey emtd_dr_watersplash
+update_field emittergroup fxtd_dr_asphalt_wet Emitters[2] ClassKey emitterdata
+update_field emittergroup fxtd_dr_asphalt_wet Emitters[2] CollectionKey emtd_dr_watersparkle
+resize_field emittergroup fxtd_dr_cobble_wet Emitters 2
+resize_field emittergroup fxtd_dr_cobble_wet Emitters 3
+resize_field emittergroup fxtd_dr_cobble_wet Emitters 4
+update_field emittergroup fxtd_dr_cobble_wet Emitters[0] ClassKey emitterdata
+update_field emittergroup fxtd_dr_cobble_wet Emitters[0] CollectionKey emtd_dr_watermist
+update_field emittergroup fxtd_dr_cobble_wet Emitters[1] ClassKey emitterdata
+update_field emittergroup fxtd_dr_cobble_wet Emitters[1] CollectionKey emtd_dr_watersparkle
+update_field emittergroup fxtd_dr_cobble_wet Emitters[2] ClassKey emitterdata
+update_field emittergroup fxtd_dr_cobble_wet Emitters[2] CollectionKey emtd_dr_watersplash
+update_field emittergroup fxtd_dr_cobble_wet Emitters[3] ClassKey emitterdata
+update_field emittergroup fxtd_dr_cobble_wet Emitters[3] CollectionKey emtd_sk_cobblefastdebris1
+resize_field emittergroup fxtd_dr_grass_wet Emitters 3
+update_field emittergroup fxtd_dr_grass_wet Emitters[0] ClassKey emitterdata
+update_field emittergroup fxtd_dr_grass_wet Emitters[0] CollectionKey emtd_dr_watermist
+update_field emittergroup fxtd_dr_grass_wet Emitters[1] ClassKey emitterdata
+update_field emittergroup fxtd_dr_grass_wet Emitters[1] CollectionKey emtd_dr_watersparkle
+update_field emittergroup fxtd_dr_grass_wet Emitters[2] ClassKey emitterdata
+update_field emittergroup fxtd_dr_grass_wet Emitters[2] CollectionKey emtd_dr_grass_debris
+resize_field emittergroup fxtd_dr_sand_wet Emitters 2
+update_field emittergroup fxtd_dr_sand_wet Emitters[0] ClassKey emitterdata
+update_field emittergroup fxtd_dr_sand_wet Emitters[0] CollectionKey emtd_hit_sandfastdebris1
+update_field emittergroup fxtd_dr_sand_wet Emitters[1] ClassKey emitterdata
+update_field emittergroup fxtd_dr_sand_wet Emitters[1] CollectionKey emtd_dr_watersparkle
+update_field emittergroup fxtd_dr_asphalt_leaves Emitters[0] ClassKey emitterdata
+update_field emittergroup fxtd_dr_asphalt_leaves Emitters[0] CollectionKey emtd_dr_leaves
+resize_field emittergroup fxex_gasstation Emitters 4
+resize_field emittergroup fxex_gasstation Emitters 5
+resize_field emittergroup fxex_gasstation Emitters 6
+update_field emittergroup fxex_gasstation Emitters[0] ClassKey emitterdata
+update_field emittergroup fxex_gasstation Emitters[0] CollectionKey emex_gas_flash1
+update_field emittergroup fxex_gasstation Emitters[1] ClassKey emitterdata
+update_field emittergroup fxex_gasstation Emitters[1] CollectionKey emdust_lg_billow2
+update_field emittergroup fxex_gasstation Emitters[2] ClassKey emitterdata
+update_field emittergroup fxex_gasstation Emitters[2] CollectionKey emdust_dustring1
+update_field emittergroup fxex_gasstation Emitters[3] ClassKey emitterdata
+update_field emittergroup fxex_gasstation Emitters[3] CollectionKey emex_gas_fire2
+update_field emittergroup fxex_gasstation Emitters[4] ClassKey emitterdata
+update_field emittergroup fxex_gasstation Emitters[4] CollectionKey emex_gas_dust1
+update_field emittergroup fxex_gasstation Emitters[5] ClassKey emitterdata
+update_field emittergroup fxex_gasstation Emitters[5] CollectionKey emex_gas_base
+# --- 3. simsurface.nfsms ---
+ 
+update_field simsurface unknown TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface unknown TireDriveEffects[0] mMinSpeed 1
+update_field simsurface unknown TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface unknown TireDriveEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface unknown TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface unknown TireDriveEffects[1] mMinSpeed 0
+update_field simsurface unknown TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface unknown TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface unknown TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface unknown TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface unknown TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface unknown TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface unknown TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface unknown TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface unknown TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface unknown TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface unknown TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface unknown TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface unknown TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface unknown TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface unknown TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface unknown TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface unknown TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface null TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface null TireDriveEffects[0] mMinSpeed 1
+update_field simsurface null TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface null TireDriveEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface null TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface null TireDriveEffects[1] mMinSpeed 0
+update_field simsurface null TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface null TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface null TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface null TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface null TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface null TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface null TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface null TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface null TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface null TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface null TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface null TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface null TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface null TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface null TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface null TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface null TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface solid TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface solid TireDriveEffects[0] mMinSpeed 1
+update_field simsurface solid TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface solid TireDriveEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface solid TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface solid TireDriveEffects[1] mMinSpeed 0
+update_field simsurface solid TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface solid TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface solid TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface solid TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface solid TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface solid TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface solid TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface solid TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface solid TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface solid TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leave
+update_field simsurface solid TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface solid TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface solid TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface solid TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface solid TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface solid TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface solid TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface glass TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface glass TireDriveEffects[0] mMinSpeed 1
+update_field simsurface glass TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface glass TireDriveEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface glass TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface glass TireDriveEffects[1] mMinSpeed 0
+update_field simsurface glass TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface glass TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface glass TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface glass TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface glass TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface glass TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface glass TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface glass TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface glass TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface glass TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface glass TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface glass TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface glass TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface glass TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface glass TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface glass TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface glass TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface ice TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface ice TireDriveEffects[0] mMinSpeed 1
+update_field simsurface ice TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface ice TireDriveEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface ice TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface ice TireDriveEffects[1] mMinSpeed 0
+update_field simsurface ice TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface ice TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface ice TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface ice TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface ice TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface ice TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface ice TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface ice TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface ice TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface ice TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface ice TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface ice TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface ice TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface ice TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface ice TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface ice TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface ice TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface plastic TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface plastic TireDriveEffects[0] mMinSpeed 1
+update_field simsurface plastic TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface plastic TireDriveEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface plastic TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface plastic TireDriveEffects[1] mMinSpeed 0
+update_field simsurface plastic TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface plastic TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface plastic TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface plastic TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface plastic TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface plastic TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface plastic TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface plastic TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface plastic TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface plastic TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface plastic TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface plastic TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface plastic TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface plastic TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface plastic TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface plastic TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface plastic TireSlipEffects[1] mTireCondition -1415025056 
+update_field simsurface bumper TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface bumper TireDriveEffects[0] mMinSpeed 1
+update_field simsurface bumper TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface bumper TireDriveEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface bumper TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface bumper TireDriveEffects[1] mMinSpeed 0
+update_field simsurface bumper TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface bumper TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface bumper TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface bumper TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface bumper TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface bumper TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface bumper TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface bumper TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface bumper TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface bumper TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface bumper TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface bumper TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface bumper TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface bumper TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface bumper TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface bumper TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface bumper TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface wheels TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface wheels TireDriveEffects[0] mMinSpeed 1
+update_field simsurface wheels TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface wheels TireDriveEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface wheels TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface wheels TireDriveEffects[1] mMinSpeed 0
+update_field simsurface wheels TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface wheels TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface wheels TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface wheels TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface wheels TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface wheels TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface wheels TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface wheels TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface wheels TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface wheels TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface wheels TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface wheels TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface wheels TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface wheels TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface wheels TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface wheels TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface wheels TireSlipEffects[1] mTireCondition -1415025056 
+update_field simsurface particulate TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface particulate TireDriveEffects[0] mMinSpeed 1
+update_field simsurface particulate TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface particulate TireDriveEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface particulate TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface particulate TireDriveEffects[1] mMinSpeed 0
+update_field simsurface particulate TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface particulate TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface particulate TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface particulate TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface particulate TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface particulate TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface particulate TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface particulate TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface particulate TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface particulate TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface particulate TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface particulate TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface particulate TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface particulate TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface particulate TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface particulate TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface particulate TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface tree_canopy TireDriveEffects[0] mEmitter ClassKey fxmis_leafhit
+update_field simsurface tree_canopy TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface tree_canopy TireDriveEffects[0] mMinSpeed 1
+update_field simsurface tree_canopy TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface tree_canopy TireDriveEffects[1] mEmitter ClassKey fxmis_leafhit
+update_field simsurface tree_canopy TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface tree_canopy TireDriveEffects[1] mMinSpeed 0
+update_field simsurface tree_canopy TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface tree_canopy TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface tree_canopy TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface tree_canopy TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface tree_canopy TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface tree_canopy TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface tree_canopy TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface tree_canopy TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface tree_canopy TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface tree_canopy TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface tree_canopy TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface tree_canopy TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface tree_canopy TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface tree_canopy TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface tree_canopy TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface tree_canopy TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface tree_canopy TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface snow LATERAL_GRIP 0.6
+update_field simsurface snow TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface snow TireDriveEffects[0] mMinSpeed 1
+update_field simsurface snow TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface snow TireDriveEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface snow TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface snow TireDriveEffects[1] mMinSpeed 0
+update_field simsurface snow TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface snow TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface snow TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface snow TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface snow TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface snow TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface snow TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface snow TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface snow TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface snow TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface snow TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface snow TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface snow TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface snow TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface snow TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface snow TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface snow TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface sand TireDriveEffects[0] mEmitter ClassKey fxtd_dr_sand
+update_field simsurface sand TireDriveEffects[0] mMaxSpeed 2
+update_field simsurface sand TireDriveEffects[0] mMinSpeed 1
+update_field simsurface sand TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface sand TireDriveEffects[1] mEmitter ClassKey fxtd_dr_sand_wet
+update_field simsurface sand TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface sand TireDriveEffects[1] mMinSpeed 0
+update_field simsurface sand TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface sand TireSlideEffects[0] mEmitter ClassKey fxtd_sk_sand
+update_field simsurface sand TireSlideEffects[0] mMaxSpeed 2
+update_field simsurface sand TireSlideEffects[0] mMinSpeed 1
+update_field simsurface sand TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface sand TireSlideEffects[1] mEmitter ClassKey fxtd_dr_sand_wet
+update_field simsurface sand TireSlideEffects[1] mMaxSpeed 2
+update_field simsurface sand TireSlideEffects[1] mMinSpeed 1
+update_field simsurface sand TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface sand TireSlipEffects[0] mEmitter ClassKey fxtd_sk_sand
+update_field simsurface sand TireSlipEffects[0] mMaxSpeed 2
+update_field simsurface sand TireSlipEffects[0] mMinSpeed 1
+update_field simsurface sand TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface sand TireSlipEffects[1] mEmitter ClassKey fxtd_dr_sand_wet
+update_field simsurface sand TireSlipEffects[1] mMaxSpeed 2
+update_field simsurface sand TireSlipEffects[1] mMinSpeed 1
+update_field simsurface sand TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface hay TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface hay TireDriveEffects[0] mMinSpeed 1
+update_field simsurface hay TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface hay TireDriveEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface hay TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface hay TireDriveEffects[1] mMinSpeed 0
+update_field simsurface hay TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface hay TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface hay TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface hay TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface hay TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface hay TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface hay TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface hay TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface hay TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface hay TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface hay TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface hay TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface hay TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface hay TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface hay TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface hay TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface hay TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface gravel DRIVE_GRIP 0.65
+update_field simsurface gravel TireDriveEffects[0] mEmitter ClassKey fxtd_dr_dirt
+update_field simsurface gravel TireDriveEffects[0] mMaxSpeed 5
+update_field simsurface gravel TireDriveEffects[0] mMinSpeed 0.125
+update_field simsurface gravel TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface gravel TireDriveEffects[1] mEmitter ClassKey fxtd_dr_cobble_wet
+update_field simsurface gravel TireDriveEffects[1] mMaxSpeed 5
+update_field simsurface gravel TireDriveEffects[1] mMinSpeed 0.125
+update_field simsurface gravel TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface gravel TireSlideEffects[0] mEmitter ClassKey fxtd_sk_cobble
+update_field simsurface gravel TireSlideEffects[0] mMaxSpeed 0
+update_field simsurface gravel TireSlideEffects[0] mMinSpeed 0
+update_field simsurface gravel TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface gravel TireSlideEffects[1] mEmitter ClassKey fxtd_dr_cobble_wet
+update_field simsurface gravel TireSlideEffects[1] mMaxSpeed 0
+update_field simsurface gravel TireSlideEffects[1] mMinSpeed 0
+update_field simsurface gravel TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface gravel TireSlipEffects[0] mEmitter ClassKey fxtd_sk_cobble
+update_field simsurface gravel TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface gravel TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface gravel TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface gravel TireSlipEffects[1] mEmitter ClassKey fxtd_dr_cobble_wet
+update_field simsurface gravel TireSlipEffects[1] mMaxSpeed 0
+update_field simsurface gravel TireSlipEffects[1] mMinSpeed 0
+update_field simsurface gravel TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface grass_shoulder DRIVE_GRIP 0.95
+update_field simsurface grass_shoulder TireDriveEffects[0] mEmitter ClassKey fxtd_dr_grass
+update_field simsurface grass_shoulder TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface grass_shoulder TireDriveEffects[0] mMinSpeed 1
+update_field simsurface grass_shoulder TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface grass_shoulder TireDriveEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface grass_shoulder TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface grass_shoulder TireDriveEffects[1] mMinSpeed 0
+update_field simsurface grass_shoulder TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface grass_shoulder TireSlideEffects[0] mEmitter ClassKey fxtd_sl_grass
+update_field simsurface grass_shoulder TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface grass_shoulder TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface grass_shoulder TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface grass_shoulder TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface grass_shoulder TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface grass_shoulder TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface grass_shoulder TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface grass_shoulder TireSlipEffects[0] mEmitter ClassKey fxtd_sl_grass
+update_field simsurface grass_shoulder TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface grass_shoulder TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface grass_shoulder TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface grass_shoulder TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface grass_shoulder TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface grass_shoulder TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface grass_shoulder TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface grass TireDriveEffects[0] mEmitter ClassKey fxtd_dr_grass
+update_field simsurface grass TireDriveEffects[0] mMaxSpeed 15
+update_field simsurface grass TireDriveEffects[0] mMinSpeed 10
+update_field simsurface grass TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface grass TireDriveEffects[1] mEmitter ClassKey fxtd_dr_grass_wet
+update_field simsurface grass TireDriveEffects[1] mMaxSpeed 15
+update_field simsurface grass TireDriveEffects[1] mMinSpeed 3
+update_field simsurface grass TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface grass TireSlideEffects[0] mEmitter ClassKey fxtd_sl_grass
+update_field simsurface grass TireSlideEffects[0] mMaxSpeed 2
+update_field simsurface grass TireSlideEffects[0] mMinSpeed 1
+update_field simsurface grass TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface grass TireSlideEffects[1] mEmitter ClassKey fxtd_dr_grass_wet
+update_field simsurface grass TireSlideEffects[1] mMaxSpeed 2
+update_field simsurface grass TireSlideEffects[1] mMinSpeed 1
+update_field simsurface grass TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface grass TireSlipEffects[0] mEmitter ClassKey fxtd_sl_grass
+update_field simsurface grass TireSlipEffects[0] mMaxSpeed 1
+update_field simsurface grass TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface grass TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface grass TireSlipEffects[1] mEmitter ClassKey fxtd_dr_grass_wet
+update_field simsurface grass TireSlipEffects[1] mMaxSpeed 1
+update_field simsurface grass TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface grass TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface golf_fairway TireDriveEffects[0] mEmitter ClassKey fxtd_dr_grass
+update_field simsurface golf_fairway TireDriveEffects[0] mMaxSpeed 15
+update_field simsurface golf_fairway TireDriveEffects[0] mMinSpeed 10
+update_field simsurface golf_fairway TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface golf_fairway TireDriveEffects[1] mEmitter ClassKey fxtd_dr_grass_wet
+update_field simsurface golf_fairway TireDriveEffects[1] mMaxSpeed 15
+update_field simsurface golf_fairway TireDriveEffects[1] mMinSpeed 3
+update_field simsurface golf_fairway TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface golf_fairway TireSlideEffects[0] mEmitter ClassKey fxtd_sl_grass
+update_field simsurface golf_fairway TireSlideEffects[0] mMaxSpeed 2
+update_field simsurface golf_fairway TireSlideEffects[0] mMinSpeed 1
+update_field simsurface golf_fairway TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface golf_fairway TireSlideEffects[1] mEmitter ClassKey fxtd_dr_grass_wet
+update_field simsurface golf_fairway TireSlideEffects[1] mMaxSpeed 2
+update_field simsurface golf_fairway TireSlideEffects[1] mMinSpeed 1
+update_field simsurface golf_fairway TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface golf_fairway TireSlipEffects[0] mEmitter ClassKey fxtd_sl_grass
+update_field simsurface golf_fairway TireSlipEffects[0] mMaxSpeed 1
+update_field simsurface golf_fairway TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface golf_fairway TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface golf_fairway TireSlipEffects[1] mEmitter ClassKey fxtd_dr_grass_wet
+update_field simsurface golf_fairway TireSlipEffects[1] mMaxSpeed 1
+update_field simsurface golf_fairway TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface golf_fairway TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface golf_green TireDriveEffects[0] mEmitter ClassKey fxtd_dr_grass
+update_field simsurface golf_green TireDriveEffects[0] mMaxSpeed 15
+update_field simsurface golf_green TireDriveEffects[0] mMinSpeed 10
+update_field simsurface golf_green TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface golf_green TireDriveEffects[1] mEmitter ClassKey fxtd_dr_grass_wet
+update_field simsurface golf_green TireDriveEffects[1] mMaxSpeed 15
+update_field simsurface golf_green TireDriveEffects[1] mMinSpeed 3
+update_field simsurface golf_green TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface golf_green TireSlideEffects[0] mEmitter ClassKey fxtd_sl_grass
+update_field simsurface golf_green TireSlideEffects[0] mMaxSpeed 2
+update_field simsurface golf_green TireSlideEffects[0] mMinSpeed 1
+update_field simsurface golf_green TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface golf_green TireSlideEffects[1] mEmitter ClassKey fxtd_dr_grass_wet
+update_field simsurface golf_green TireSlideEffects[1] mMaxSpeed 2
+update_field simsurface golf_green TireSlideEffects[1] mMinSpeed 1
+update_field simsurface golf_green TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface golf_green TireSlipEffects[0] mEmitter ClassKey fxtd_sl_grass
+update_field simsurface golf_green TireSlipEffects[0] mMaxSpeed 1
+update_field simsurface golf_green TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface golf_green TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface golf_green TireSlipEffects[1] mEmitter ClassKey fxtd_dr_grass_wet
+update_field simsurface golf_green TireSlipEffects[1] mMaxSpeed 1
+update_field simsurface golf_green TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface golf_green TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface golf_rough TireDriveEffects[0] mEmitter ClassKey fxtd_dr_grass
+update_field simsurface golf_rough TireDriveEffects[0] mMaxSpeed 15
+update_field simsurface golf_rough TireDriveEffects[0] mMinSpeed 10
+update_field simsurface golf_rough TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface golf_rough TireDriveEffects[1] mEmitter ClassKey fxtd_dr_grass_wet
+update_field simsurface golf_rough TireDriveEffects[1] mMaxSpeed 15
+update_field simsurface golf_rough TireDriveEffects[1] mMinSpeed 3
+update_field simsurface golf_rough TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface golf_rough TireSlideEffects[0] mEmitter ClassKey fxtd_sl_grass
+update_field simsurface golf_rough TireSlideEffects[0] mMaxSpeed 2
+update_field simsurface golf_rough TireSlideEffects[0] mMinSpeed 1
+update_field simsurface golf_rough TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface golf_rough TireSlideEffects[1] mEmitter ClassKey fxtd_dr_grass_wet
+update_field simsurface golf_rough TireSlideEffects[1] mMaxSpeed 2
+update_field simsurface golf_rough TireSlideEffects[1] mMinSpeed 1
+update_field simsurface golf_rough TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface golf_rough TireSlipEffects[0] mEmitter ClassKey fxtd_sl_grass
+update_field simsurface golf_rough TireSlipEffects[0] mMaxSpeed 1
+update_field simsurface golf_rough TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface golf_rough TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface golf_rough TireSlipEffects[1] mEmitter ClassKey fxtd_dr_grass_wet
+update_field simsurface golf_rough TireSlipEffects[1] mMaxSpeed 1
+update_field simsurface golf_rough TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface golf_rough TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface dirt DRIVE_GRIP 0.8
+update_field simsurface dirt LATERAL_GRIP 0.85
+update_field simsurface dirt TireDriveEffects[0] mEmitter ClassKey fxtd_dr_dirt
+update_field simsurface dirt TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface dirt TireDriveEffects[0] mMinSpeed 1
+update_field simsurface dirt TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface dirt TireDriveEffects[1] mEmitter ClassKey fxtd_dr_cobble_wet
+update_field simsurface dirt TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface dirt TireDriveEffects[1] mMinSpeed 0
+update_field simsurface dirt TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface dirt TireSlideEffects[0] mEmitter ClassKey fxtd_dr_dirt
+update_field simsurface dirt TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface dirt TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface dirt TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface dirt TireSlideEffects[1] mEmitter ClassKey fxtd_dr_cobble_wet
+update_field simsurface dirt TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface dirt TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface dirt TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface dirt TireSlipEffects[0] mEmitter ClassKey fxtd_dr_dirt
+update_field simsurface dirt TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface dirt TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface dirt TireSlipEffects[0] mTireCondition -1415025056
+delete_field simsurface dirt WheelSurfaceEffect
+add_field simsurface dirt WheelSurfaceEffect
+update_field simsurface dirt WheelSurfaceEffect kSquare
+update_field simsurface mud DRIVE_GRIP 0.8
+update_field simsurface mud LATERAL_GRIP 0.85
+update_field simsurface mud TireDriveEffects[0] mEmitter ClassKey fxtd_dr_dirt
+update_field simsurface mud TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface mud TireDriveEffects[0] mMinSpeed 1
+update_field simsurface mud TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface mud TireDriveEffects[1] mEmitter ClassKey fxtd_dr_cobble_wet
+update_field simsurface mud TireDriveEffects[1] mMaxSpeed 0
+update_field simsurface mud TireDriveEffects[1] mMinSpeed 0
+update_field simsurface mud TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface mud TireSlideEffects[0] mEmitter ClassKey fxtd_dr_dirt
+update_field simsurface mud TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface mud TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface mud TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface mud TireSlideEffects[1] mEmitter ClassKey fxtd_dr_cobble_wet
+update_field simsurface mud TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface mud TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface mud TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface mud TireSlipEffects[0] mEmitter ClassKey fxtd_dr_dirt
+update_field simsurface mud TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface mud TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface mud TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface organic TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface organic TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface organic TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface organic TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface organic TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface organic TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface organic TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface organic TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface organic TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface organic TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface organic TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface organic TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface organic TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface organic TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface organic TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface organic TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface flesh TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface flesh TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface flesh TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface flesh TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface flesh TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface flesh TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface flesh TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface flesh TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface flesh TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface flesh TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface flesh TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface flesh TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface flesh TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface flesh TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface flesh TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface flesh TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface wood TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface wood TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface wood TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface wood TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface wood TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface wood TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface wood TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface wood TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface wood TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface wood TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface wood TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface wood TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface wood TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface wood TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface wood TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface wood TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface metal TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface metal TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface metal TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface metal TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface metal TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface metal TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface metal TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface metal TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface metal TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface metal TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface metal TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface metal TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface metal TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface metal TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface metal TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface metal TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface carbody TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface carbody TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface carbody TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface carbody TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface carbody TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface carbody TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface carbody TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface carbody TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface carbody TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface carbody TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface carbody TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface carbody TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface carbody TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface carbody TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface carbody TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface carbody TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface railroad TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface railroad TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface railroad TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface railroad TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface railroad TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface railroad TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface railroad TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface railroad TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface railroad TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface railroad TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface railroad TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface railroad TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface railroad TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface railroad TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface railroad TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface railroad TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface rotors TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface rotors TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface rotors TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface rotors TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface rotors TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface rotors TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface rotors TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface rotors TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface rotors TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface rotors TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface rotors TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface rotors TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface rotors TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface rotors TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface rotors TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface rotors TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface concrete TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface concrete TireSlideEffects[0] mMaxSpeed 6
+update_field simsurface concrete TireSlideEffects[0] mMinSpeed 5
+update_field simsurface concrete TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface concrete TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface concrete TireSlideEffects[1] mMaxSpeed 6
+update_field simsurface concrete TireSlideEffects[1] mMinSpeed 1
+update_field simsurface concrete TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface concrete TireSlideEffects[2] mMaxSpeed 2
+update_field simsurface concrete TireSlideEffects[2] mMinSpeed 1
+update_field simsurface concrete TireSlideEffects[2] mTireCondition -1415025056
+update_field simsurface concrete TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface concrete TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface concrete TireSlipEffects[0] mMinSpeed 2
+update_field simsurface concrete TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface concrete TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface concrete TireSlipEffects[1] mMaxSpeed 2
+update_field simsurface concrete TireSlipEffects[1] mMinSpeed 1
+update_field simsurface concrete TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface concrete TireSlipEffects[2] mMaxSpeed 2
+update_field simsurface concrete TireSlipEffects[2] mMinSpeed 1
+update_field simsurface concrete TireSlipEffects[2] mTireCondition -1415025056
+update_field simsurface stone TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface stone TireSlideEffects[0] mMaxSpeed 6
+update_field simsurface stone TireSlideEffects[0] mMinSpeed 5
+update_field simsurface stone TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface stone TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface stone TireSlideEffects[1] mMaxSpeed 6
+update_field simsurface stone TireSlideEffects[1] mMinSpeed 1
+update_field simsurface stone TireSlideEffects[1] mTireCondition -1415025056 
+update_field simsurface stone TireSlideEffects[2] mMaxSpeed 2
+update_field simsurface stone TireSlideEffects[2] mMinSpeed 1
+update_field simsurface stone TireSlideEffects[2] mTireCondition -1415025056
+update_field simsurface stone TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface stone TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface stone TireSlipEffects[0] mMinSpeed 2
+update_field simsurface stone TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface stone TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface stone TireSlipEffects[1] mMaxSpeed 2
+update_field simsurface stone TireSlipEffects[1] mMinSpeed 1
+update_field simsurface stone TireSlipEffects[1] mTireCondition -1415025056 
+update_field simsurface stone TireSlipEffects[2] mMaxSpeed 2
+update_field simsurface stone TireSlipEffects[2] mMinSpeed 1
+update_field simsurface stone TireSlipEffects[2] mTireCondition -1415025056
+update_field simsurface rooftile TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface rooftile TireSlideEffects[0] mMaxSpeed 6
+update_field simsurface rooftile TireSlideEffects[0] mMinSpeed 5
+update_field simsurface rooftile TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface rooftile TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface rooftile TireSlideEffects[1] mMaxSpeed 6
+update_field simsurface rooftile TireSlideEffects[1] mMinSpeed 1
+update_field simsurface rooftile TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface rooftile TireSlideEffects[2] mMaxSpeed 2
+update_field simsurface rooftile TireSlideEffects[2] mMinSpeed 1
+update_field simsurface rooftile TireSlideEffects[2] mTireCondition -1415025056
+update_field simsurface rooftile TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface rooftile TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface rooftile TireSlipEffects[0] mMinSpeed 2
+update_field simsurface rooftile TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface rooftile TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface rooftile TireSlipEffects[1] mMaxSpeed 2
+update_field simsurface rooftile TireSlipEffects[1] mMinSpeed 1
+update_field simsurface rooftile TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface rooftile TireSlipEffects[2] mMaxSpeed 2
+update_field simsurface rooftile TireSlipEffects[2] mMinSpeed 1
+update_field simsurface rooftile TireSlipEffects[2] mTireCondition -1415025056
+update_field simsurface cobble TireDriveEffects[0] mEmitter ClassKey fxtd_dr_cobble
+update_field simsurface cobble TireDriveEffects[0] mMaxSpeed 10
+update_field simsurface cobble TireDriveEffects[0] mMinSpeed 6
+update_field simsurface cobble TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface cobble TireDriveEffects[1] mEmitter ClassKey fxtd_dr_cobble_wet
+update_field simsurface cobble TireDriveEffects[1] mMaxSpeed 10
+update_field simsurface cobble TireDriveEffects[1] mMinSpeed 2
+update_field simsurface cobble TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface cobble TireDriveEffects[2] mEmitter ClassKey xecs_solid_wall
+update_field simsurface cobble TireDriveEffects[2] mMaxSpeed 6
+update_field simsurface cobble TireDriveEffects[2] mMinSpeed 5
+update_field simsurface cobble TireDriveEffects[2] mTireCondition -1415025056
+update_field simsurface cobble TireSlideEffects[0] mEmitter ClassKey fxtd_sk_cobble
+update_field simsurface cobble TireSlideEffects[0] mMaxSpeed 2
+update_field simsurface cobble TireSlideEffects[0] mMinSpeed 1
+update_field simsurface cobble TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface cobble TireSlideEffects[1] mEmitter ClassKey fxtd_dr_cobble_wet
+update_field simsurface cobble TireSlideEffects[1] mMaxSpeed 2
+update_field simsurface cobble TireSlideEffects[1] mMinSpeed 1
+update_field simsurface cobble TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface cobble TireSlideEffects[2] mEmitter ClassKey xecs_solid_wall
+update_field simsurface cobble TireSlideEffects[2] mMaxSpeed 6
+update_field simsurface cobble TireSlideEffects[2] mMinSpeed 5
+update_field simsurface cobble TireSlideEffects[2] mTireCondition -1415025056
+update_field simsurface cobble TireSlipEffects[0] mEmitter ClassKey fxtd_sk_cobble
+update_field simsurface cobble TireSlipEffects[0] mMaxSpeed 2
+update_field simsurface cobble TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface cobble TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface cobble TireSlipEffects[1] mEmitter ClassKey fxtd_dr_cobble_wet
+update_field simsurface cobble TireSlipEffects[1] mMaxSpeed 2
+update_field simsurface cobble TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface cobble TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface cobble TireSlipEffects[2] mEmitter ClassKey xecs_solid_wall
+update_field simsurface cobble TireSlipEffects[2] mMaxSpeed 6
+update_field simsurface cobble TireSlipEffects[2] mMinSpeed 5
+update_field simsurface cobble TireSlipEffects[2] mTireCondition -1415025056
+update_field simsurface asphalt TireDriveEffects[0] mEmitter ClassKey fxtd_dr_asphalt_leaves
+update_field simsurface asphalt TireDriveEffects[0] mMaxSpeed 25
+update_field simsurface asphalt TireDriveEffects[0] mMinSpeed 5
+update_field simsurface asphalt TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface asphalt TireDriveEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface asphalt TireDriveEffects[1] mMaxSpeed 5
+update_field simsurface asphalt TireDriveEffects[1] mMinSpeed 1
+update_field simsurface asphalt TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface asphalt TireDriveEffects[2] mEmitter ClassKey xecs_solid_wall
+update_field simsurface asphalt TireDriveEffects[2] mMaxSpeed 5
+update_field simsurface asphalt TireDriveEffects[2] mMinSpeed 1
+update_field simsurface asphalt TireDriveEffects[2] mTireCondition -1415025056
+update_field simsurface asphalt TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt
+update_field simsurface asphalt TireSlideEffects[0] mMaxSpeed 6
+update_field simsurface asphalt TireSlideEffects[0] mMinSpeed 5
+update_field simsurface asphalt TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface asphalt TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface asphalt TireSlideEffects[1] mMaxSpeed 6
+update_field simsurface asphalt TireSlideEffects[1] mMinSpeed 1
+update_field simsurface asphalt TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface asphalt TireSlideEffects[2] mMaxSpeed 2
+update_field simsurface asphalt TireSlideEffects[2] mMinSpeed 1
+update_field simsurface asphalt TireSlideEffects[2] mTireCondition -1415025056
+update_field simsurface asphalt TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt
+update_field simsurface asphalt TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface asphalt TireSlipEffects[0] mMinSpeed 2
+update_field simsurface asphalt TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface asphalt TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface asphalt TireSlipEffects[1] mMaxSpeed 2
+update_field simsurface asphalt TireSlipEffects[1] mMinSpeed 1
+update_field simsurface asphalt TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface asphalt TireSlipEffects[2] mMaxSpeed 2
+update_field simsurface asphalt TireSlipEffects[2] mMinSpeed 1
+update_field simsurface asphalt TireSlipEffects[2] mTireCondition -1415025056
+update_field simsurface wetpaved TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface wetpaved TireSlideEffects[0] mMaxSpeed 6
+update_field simsurface wetpaved TireSlideEffects[0] mMinSpeed 5
+update_field simsurface wetpaved TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface wetpaved TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface wetpaved TireSlideEffects[1] mMaxSpeed 6
+update_field simsurface wetpaved TireSlideEffects[1] mMinSpeed 1
+update_field simsurface wetpaved TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface wetpaved TireSlideEffects[2] mMaxSpeed 2
+update_field simsurface wetpaved TireSlideEffects[2] mMinSpeed 1
+update_field simsurface wetpaved TireSlideEffects[2] mTireCondition -1415025056
+update_field simsurface wetpaved TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface wetpaved TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface wetpaved TireSlipEffects[0] mMinSpeed 2
+update_field simsurface wetpaved TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface wetpaved TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface wetpaved TireSlipEffects[1] mMaxSpeed 2
+update_field simsurface wetpaved TireSlipEffects[1] mMinSpeed 1
+update_field simsurface wetpaved TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface wetpaved TireSlipEffects[2] mMaxSpeed 2
+update_field simsurface wetpaved TireSlipEffects[2] mMinSpeed 1
+update_field simsurface wetpaved TireSlipEffects[2] mTireCondition -1415025056
+update_field simsurface roadfog TireDriveEffects[0] mEmitter ClassKey fxenv_fog1
+update_field simsurface roadfog TireDriveEffects[0] mMaxSpeed 2
+update_field simsurface roadfog TireDriveEffects[0] mMinSpeed 1
+update_field simsurface roadfog TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface roadfog TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface roadfog TireSlideEffects[0] mMaxSpeed 6
+update_field simsurface roadfog TireSlideEffects[0] mMinSpeed 5
+update_field simsurface roadfog TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface roadfog TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface roadfog TireSlideEffects[1] mMaxSpeed 6
+update_field simsurface roadfog TireSlideEffects[1] mMinSpeed 1
+update_field simsurface roadfog TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface roadfog TireSlideEffects[2] mMaxSpeed 2
+update_field simsurface roadfog TireSlideEffects[2] mMinSpeed 1
+update_field simsurface roadfog TireSlideEffects[2] mTireCondition -1415025056
+update_field simsurface roadfog TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface roadfog TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface roadfog TireSlipEffects[0] mMinSpeed 2
+update_field simsurface roadfog TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface roadfog TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface roadfog TireSlipEffects[1] mMaxSpeed 2
+update_field simsurface roadfog TireSlipEffects[1] mMinSpeed 1
+update_field simsurface roadfog TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface roadfog TireSlipEffects[2] mMaxSpeed 2
+update_field simsurface roadfog TireSlipEffects[2] mMinSpeed 1
+update_field simsurface roadfog TireSlipEffects[2] mTireCondition -1415025056
+update_field simsurface asphalt_no_leaves TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface asphalt_no_leaves TireSlideEffects[0] mMaxSpeed 6
+update_field simsurface asphalt_no_leaves TireSlideEffects[0] mMinSpeed 5
+update_field simsurface asphalt_no_leaves TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface asphalt_no_leaves TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface asphalt_no_leaves TireSlideEffects[1] mMaxSpeed 6
+update_field simsurface asphalt_no_leaves TireSlideEffects[1] mMinSpeed 1
+update_field simsurface asphalt_no_leaves TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface asphalt_no_leaves TireSlideEffects[2] mMaxSpeed 2
+update_field simsurface asphalt_no_leaves TireSlideEffects[2] mMinSpeed 1
+update_field simsurface asphalt_no_leaves TireSlideEffects[2] mTireCondition -1415025056
+update_field simsurface asphalt_no_leaves TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface asphalt_no_leaves TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface asphalt_no_leaves TireSlipEffects[0] mMinSpeed 2
+update_field simsurface asphalt_no_leaves TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface asphalt_no_leaves TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface asphalt_no_leaves TireSlipEffects[1] mMaxSpeed 2
+update_field simsurface asphalt_no_leaves TireSlipEffects[1] mMinSpeed 1
+update_field simsurface asphalt_no_leaves TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface asphalt_no_leaves TireSlipEffects[2] mMaxSpeed 2
+update_field simsurface asphalt_no_leaves TireSlipEffects[2] mMinSpeed 1
+update_field simsurface asphalt_no_leaves TireSlipEffects[2] mTireCondition -1415025056
+update_field simsurface acidslick TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface acidslick TireSlideEffects[0] mMaxSpeed 6
+update_field simsurface acidslick TireSlideEffects[0] mMinSpeed 5
+update_field simsurface acidslick TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface acidslick TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface acidslick TireSlideEffects[1] mMaxSpeed 6
+update_field simsurface acidslick TireSlideEffects[1] mMinSpeed 1
+update_field simsurface acidslick TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface acidslick TireSlideEffects[2] mMaxSpeed 2
+update_field simsurface acidslick TireSlideEffects[2] mMinSpeed 1
+update_field simsurface acidslick TireSlideEffects[2] mTireCondition -1415025056
+update_field simsurface acidslick TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface acidslick TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface acidslick TireSlipEffects[0] mMinSpeed 2
+update_field simsurface acidslick TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface acidslick TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface acidslick TireSlipEffects[1] mMaxSpeed 2
+update_field simsurface acidslick TireSlipEffects[1] mMinSpeed 1
+update_field simsurface acidslick TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface acidslick TireSlipEffects[2] mMaxSpeed 2
+update_field simsurface acidslick TireSlipEffects[2] mMinSpeed 1
+update_field simsurface acidslick TireSlipEffects[2] mTireCondition -1415025056
+update_field simsurface oilslick DRIVE_GRIP 0.5
+update_field simsurface oilslick TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface oilslick TireSlideEffects[0] mMaxSpeed 6
+update_field simsurface oilslick TireSlideEffects[0] mMinSpeed 5
+update_field simsurface oilslick TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface oilslick TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface oilslick TireSlideEffects[1] mMaxSpeed 6
+update_field simsurface oilslick TireSlideEffects[1] mMinSpeed 1
+update_field simsurface oilslick TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface oilslick TireSlideEffects[2] mMaxSpeed 2
+update_field simsurface oilslick TireSlideEffects[2] mMinSpeed 1
+update_field simsurface oilslick TireSlideEffects[2] mTireCondition -1415025056
+update_field simsurface oilslick TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface oilslick TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface oilslick TireSlipEffects[0] mMinSpeed 2
+update_field simsurface oilslick TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface oilslick TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface oilslick TireSlipEffects[1] mMaxSpeed 2
+update_field simsurface oilslick TireSlipEffects[1] mMinSpeed 1
+update_field simsurface oilslick TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface oilslick TireSlipEffects[2] mMaxSpeed 2
+update_field simsurface oilslick TireSlipEffects[2] mMinSpeed 1
+update_field simsurface oilslick TireSlipEffects[2] mTireCondition -1415025056
+update_field simsurface fireslick TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface fireslick TireSlideEffects[0] mMaxSpeed 6
+update_field simsurface fireslick TireSlideEffects[0] mMinSpeed 5
+update_field simsurface fireslick TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface fireslick TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface fireslick TireSlideEffects[1] mMaxSpeed 6
+update_field simsurface fireslick TireSlideEffects[1] mMinSpeed 1
+update_field simsurface fireslick TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface fireslick TireSlideEffects[2] mMaxSpeed 2
+update_field simsurface fireslick TireSlideEffects[2] mMinSpeed 1
+update_field simsurface fireslick TireSlideEffects[2] mTireCondition -1415025056
+update_field simsurface fireslick TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface fireslick TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface fireslick TireSlipEffects[0] mMinSpeed 2
+update_field simsurface fireslick TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface fireslick TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface fireslick TireSlipEffects[1] mMaxSpeed 2
+update_field simsurface fireslick TireSlipEffects[1] mMinSpeed 1
+update_field simsurface fireslick TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface fireslick TireSlipEffects[2] mMaxSpeed 2
+update_field simsurface fireslick TireSlipEffects[2] mMinSpeed 1
+update_field simsurface fireslick TireSlipEffects[2] mTireCondition -1415025056
+update_field simsurface drift_scoring_band TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_peach
+update_field simsurface drift_scoring_band TireSlideEffects[0] mMaxSpeed 20
+update_field simsurface drift_scoring_band TireSlideEffects[0] mMinSpeed 1
+update_field simsurface drift_scoring_band TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface drift_scoring_band TireSlideEffects[1] mEmitter ClassKey fxtd_sk_asphalt_peach
+update_field simsurface drift_scoring_band TireSlideEffects[1] mMaxSpeed 0
+update_field simsurface drift_scoring_band TireSlideEffects[1] mMinSpeed 0
+update_field simsurface drift_scoring_band TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface drift_scoring_band TireSlipEffects[0] mEmitter ClassKey fxtd_sk_asphalt_peach
+update_field simsurface drift_scoring_band TireSlipEffects[0] mMaxSpeed 20
+update_field simsurface drift_scoring_band TireSlipEffects[0] mMinSpeed 1
+update_field simsurface drift_scoring_band TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface drift_scoring_band TireSlipEffects[1] mEmitter ClassKey fxtd_sk_asphalt_peach
+update_field simsurface drift_scoring_band TireSlipEffects[1] mMaxSpeed 2
+update_field simsurface drift_scoring_band TireSlipEffects[1] mMinSpeed 1
+update_field simsurface drift_scoring_band TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface asphalt_drift TireSlideEffects[0] mEmitter ClassKey fxtd_dr_ashpalt_drift
+update_field simsurface asphalt_drift TireSlideEffects[0] mMaxSpeed 6
+update_field simsurface asphalt_drift TireSlideEffects[0] mMinSpeed 5
+update_field simsurface asphalt_drift TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface asphalt_drift TireSlideEffects[1] mEmitter ClassKey fxtd_dr_ashpalt_drift
+update_field simsurface asphalt_drift TireSlideEffects[1] mMaxSpeed 100
+update_field simsurface asphalt_drift TireSlideEffects[1] mMinSpeed 10
+update_field simsurface asphalt_drift TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface asphalt_drift TireSlipEffects[0] mEmitter ClassKey fxtd_dr_ashpalt_drift
+update_field simsurface asphalt_drift TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface asphalt_drift TireSlipEffects[0] mMinSpeed 2
+update_field simsurface asphalt_drift TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface asphalt_drift TireSlipEffects[1] mEmitter ClassKey fxtd_dr_ashpalt_drift
+update_field simsurface asphalt_drift TireSlipEffects[1] mMaxSpeed 20
+update_field simsurface asphalt_drift TireSlipEffects[1] mMinSpeed 1
+update_field simsurface asphalt_drift TireSlipEffects[1] mTireCondition -1415025056
+add_field simsurface gravel_drift CAMERA_NOISE
+resize_field simsurface gravel_drift CAMERA_NOISE 1
+resize_field simsurface gravel_drift CAMERA_NOISE 2
+update_field simsurface gravel_drift CAMERA_NOISE[0] 0.1
+update_field simsurface gravel_drift CAMERA_NOISE[1] 0.5
+update_field simsurface gravel_drift TireDriveEffects[0] mEmitter ClassKey fxtd_dr_dirt
+update_field simsurface gravel_drift TireDriveEffects[0] mMaxSpeed 5
+update_field simsurface gravel_drift TireDriveEffects[0] mMinSpeed 0.1
+update_field simsurface gravel_drift TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface gravel_drift TireDriveEffects[1] mEmitter ClassKey fxtd_dr_cobble_wet
+update_field simsurface gravel_drift TireDriveEffects[1] mMaxSpeed 5
+update_field simsurface gravel_drift TireDriveEffects[1] mMinSpeed 1
+update_field simsurface gravel_drift TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface gravel_drift TireDriveEffects[2] mEmitter ClassKey xecs_solid_wall
+update_field simsurface gravel_drift TireDriveEffects[2] mMaxSpeed 5
+update_field simsurface gravel_drift TireDriveEffects[2] mMinSpeed 1
+update_field simsurface gravel_drift TireDriveEffects[2] mTireCondition -1415025056
+update_field simsurface gravel_drift TireSlideEffects[0] mEmitter ClassKey fxtd_dr_dirt
+update_field simsurface gravel_drift TireSlideEffects[0] mMaxSpeed 25
+update_field simsurface gravel_drift TireSlideEffects[0] mMinSpeed 5
+update_field simsurface gravel_drift TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface gravel_drift TireSlideEffects[1] mEmitter ClassKey fxtd_dr_cobble_wet
+update_field simsurface gravel_drift TireSlideEffects[1] mMaxSpeed 100
+update_field simsurface gravel_drift TireSlideEffects[1] mMinSpeed 10
+update_field simsurface gravel_drift TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface gravel_drift TireSlipEffects[0] mEmitter ClassKey fxtd_dr_dirt
+update_field simsurface gravel_drift TireSlipEffects[0] mMaxSpeed 25
+update_field simsurface gravel_drift TireSlipEffects[0] mMinSpeed 5
+update_field simsurface gravel_drift TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface gravel_drift TireSlipEffects[1] mEmitter ClassKey fxtd_dr_cobble_wet
+update_field simsurface gravel_drift TireSlipEffects[1] mMaxSpeed 20
+update_field simsurface gravel_drift TireSlipEffects[1] mMinSpeed 1
+update_field simsurface gravel_drift TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface gravel_drift DRIVE_GRIP 0.85
+update_field simsurface asphalt TireDriveEffects[0] mEmitter ClassKey fxtd_dr_asphalt_leaves
+update_field simsurface asphalt TireDriveEffects[0] mMaxSpeed 25
+update_field simsurface asphalt TireDriveEffects[0] mMinSpeed 5
+update_field simsurface asphalt TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface asphalt TireDriveEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface asphalt TireDriveEffects[1] mMaxSpeed 5
+update_field simsurface asphalt TireDriveEffects[1] mMinSpeed 1
+update_field simsurface asphalt TireDriveEffects[1] mTireCondition -1415025056
+update_field simsurface asphalt TireDriveEffects[2] mEmitter ClassKey xecs_solid_wall
+update_field simsurface asphalt TireDriveEffects[2] mMaxSpeed 5
+update_field simsurface asphalt TireDriveEffects[2] mMinSpeed 1
+update_field simsurface asphalt TireDriveEffects[2] mTireCondition -1415025056
+update_field simsurface asphalt TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt
+update_field simsurface asphalt TireSlideEffects[0] mMaxSpeed 6
+update_field simsurface asphalt TireSlideEffects[0] mMinSpeed 5
+update_field simsurface asphalt TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface asphalt TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface asphalt TireSlideEffects[1] mMaxSpeed 6
+update_field simsurface asphalt TireSlideEffects[1] mMinSpeed 1
+update_field simsurface asphalt TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface asphalt TireSlideEffects[2] mMaxSpeed 2
+update_field simsurface asphalt TireSlideEffects[2] mMinSpeed 1
+update_field simsurface asphalt TireSlideEffects[2] mTireCondition -1415025056
+update_field simsurface asphalt TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt
+update_field simsurface asphalt TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface asphalt TireSlipEffects[0] mMinSpeed 2
+update_field simsurface asphalt TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface asphalt TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface asphalt TireSlipEffects[1] mMaxSpeed 2
+update_field simsurface asphalt TireSlipEffects[1] mMinSpeed 1
+update_field simsurface asphalt TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface asphalt TireSlipEffects[2] mMaxSpeed 2
+update_field simsurface asphalt TireSlipEffects[2] mMinSpeed 1
+update_field simsurface asphalt TireSlipEffects[2] mTireCondition -1415025056
+update_field simsurface overrides TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface overrides TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface overrides TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface overrides TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface overrides TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface overrides TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface overrides TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface overrides TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface overrides TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface overrides TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface overrides TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface overrides TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface overrides TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface overrides TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface overrides TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface overrides TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface blown_tire TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface blown_tire TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface blown_tire TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface blown_tire TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface blown_tire TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface blown_tire TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface blown_tire TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface blown_tire TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface blown_tire TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface blown_tire TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface blown_tire TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface blown_tire TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface blown_tire TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface blown_tire TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface blown_tire TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface blown_tire TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface liquid TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface liquid TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface liquid TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface liquid TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface liquid TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface liquid TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface liquid TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface liquid TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface liquid TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface liquid TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface liquid TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface liquid TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface liquid TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface liquid TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface liquid TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface liquid TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface water TireDriveEffects[0] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface water TireDriveEffects[0] mMaxSpeed 5
+update_field simsurface water TireDriveEffects[0] mMinSpeed 0
+update_field simsurface water TireDriveEffects[0] mTireCondition -1415025056
+update_field simsurface water TireSlideEffects[0] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface water TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface water TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface water TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface water TireSlipEffects[0] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface water TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface water TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface water TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface energy TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface energy TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface energy TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface energy TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface energy TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface energy TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface energy TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface energy TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface energy TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface energy TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface energy TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface energy TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface energy TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface energy TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface energy TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface energy TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface explosion TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface explosion TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface explosion TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface explosion TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface explosion TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface explosion TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface explosion TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface explosion TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface explosion TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface explosion TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface explosion TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface explosion TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface explosion TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface explosion TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface explosion TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface explosion TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface shield TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface shield TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface shield TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface shield TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface shield TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface shield TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface shield TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface shield TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface shield TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface shield TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface shield TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface shield TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface shield TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface shield TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface shield TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface shield TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface softbarrier TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface softbarrier TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface softbarrier TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface softbarrier TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface softbarrier TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface softbarrier TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface softbarrier TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface softbarrier TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface softbarrier TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface softbarrier TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface softbarrier TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface softbarrier TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface softbarrier TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface softbarrier TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface softbarrier TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface softbarrier TireSlipEffects[1] mTireCondition -1415025056
+update_field simsurface default TireSlideEffects[0] mEmitter ClassKey fxtd_sk_asphalt_no_leaves
+update_field simsurface default TireSlideEffects[0] mMaxSpeed 5
+update_field simsurface default TireSlideEffects[0] mMinSpeed 0.5
+update_field simsurface default TireSlideEffects[0] mTireCondition -1415025056
+update_field simsurface default TireSlideEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface default TireSlideEffects[1] mMaxSpeed 5
+update_field simsurface default TireSlideEffects[1] mMinSpeed 0.5
+update_field simsurface default TireSlideEffects[1] mTireCondition -1415025056
+update_field simsurface default TireSlipEffects[0] mEmitter ClassKey fxtd_sl_asphalt_no_leaves
+update_field simsurface default TireSlipEffects[0] mMaxSpeed 5
+update_field simsurface default TireSlipEffects[0] mMinSpeed 0.5
+update_field simsurface default TireSlipEffects[0] mTireCondition -1415025056
+update_field simsurface default TireSlipEffects[1] mEmitter ClassKey fxtd_dr_asphalt_wet
+update_field simsurface default TireSlipEffects[1] mMaxSpeed 5
+update_field simsurface default TireSlipEffects[1] mMinSpeed 0.5
+update_field simsurface default TireSlipEffects[1] mTireCondition -1415025056
+

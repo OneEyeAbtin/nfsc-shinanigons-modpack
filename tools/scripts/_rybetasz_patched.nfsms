@@ -1,0 +1,1176 @@
+copy_node ecar caymans racers bmwm3csl
+copy_node frontend caymans bmw bmwm3csl
+copy_node pvehicle caymans exotic bmwm3csl
+copy_node engine caymans default bmwm3csl
+copy_node engine caymans_top default bmwm3csl_top
+copy_node induction caymans_base default bmwm3csl
+copy_node induction caymans_top default bmwm3csl_top
+copy_node tires caymans default bmwm3csl
+copy_node tires caymans_top default bmwm3csl_top
+copy_node transmission caymans default bmwm3csl
+copy_node transmission caymans_top default bmwm3csl_top
+copy_node chassis caymans default bmwm3csl
+copy_node chassis caymans_top default bmwm3csl_top
+update_field frontend bmwm3csl Cost 100000
+update_field pvehicle bmwm3csl brakes[0] Collection bmwm3csl
+update_field pvehicle bmwm3csl brakes[1] Collection bmwm3csl_top
+update_field pvehicle bmwm3csl MODEL Value BMWM3CSL
+update_field pvehicle bmwm3csl frontend Collection bmwm3csl
+update_field pvehicle bmwm3csl chassis[0] Collection bmwm3csl
+update_field pvehicle bmwm3csl chassis[1] Collection bmwm3csl_top
+update_field pvehicle bmwm3csl engine[0] Collection bmwm3csl
+update_field pvehicle bmwm3csl engine[1] Collection bmwm3csl_top
+update_field pvehicle bmwm3csl induction[1] Collection bmwm3csl
+update_field pvehicle bmwm3csl induction[2] Collection bmwm3csl_top
+update_field pvehicle bmwm3csl tires[0] Collection bmwm3csl
+update_field pvehicle bmwm3csl tires[1] Collection bmwm3csl_top
+update_field pvehicle bmwm3csl transmission[0] Collection bmwm3csl
+update_field pvehicle bmwm3csl transmission[1] Collection bmwm3csl_top
+update_field engine bmwm3csl IDLE 1000
+update_field engine bmwm3csl MAX_RPM 8300
+update_field engine bmwm3csl RED_LINE 7300
+update_field engine bmwm3csl TORQUE[0] 140
+update_field engine bmwm3csl TORQUE[1] 180
+update_field engine bmwm3csl TORQUE[2] 240
+update_field engine bmwm3csl TORQUE[3] 280
+update_field engine bmwm3csl TORQUE[4] 250
+update_field engine bmwm3csl TORQUE[5] 240
+update_field engine bmwm3csl TORQUE[6] 200
+update_field engine bmwm3csl TORQUE[7] 180
+update_field engine bmwm3csl_top MAX_RPM 8300
+update_field engine bmwm3csl_top RED_LINE 7300
+update_field engine bmwm3csl_top TORQUE[0] 333
+update_field engine bmwm3csl_top TORQUE[1] 367
+update_field engine bmwm3csl_top TORQUE[2] 533
+update_field engine bmwm3csl_top TORQUE[3] 540
+update_field engine bmwm3csl_top TORQUE[4] 450
+update_field engine bmwm3csl_top TORQUE[5] 400
+update_field engine bmwm3csl_top TORQUE[6] 350
+update_field engine bmwm3csl_top TORQUE[7] 300
+update_field engine bmwm3csl_top TORQUE[8] 250
+update_field ecar bmwm3csl 0xd74c1435 Collection mustanggt_hood
+update_field frontend bmwm3csl manufacturer 1
+update_field tires bmwm3csl DYNAMIC_GRIP Front 1.6
+update_field tires bmwm3csl DYNAMIC_GRIP Rear 1.7
+update_field tires bmwm3csl_top DYNAMIC_GRIP Rear 2.1
+update_field tires bmwm3csl_top DYNAMIC_GRIP Front 1.9
+update_field pvehicle bmwm3csl Audio[0] Collection clk500
+update_field pvehicle bmwm3csl MASS 1600
+update_field ecar bmwm3csl BodyDive DegPerG 4
+update_field ecar bmwm3csl BodyDive DegPerSec 2
+update_field ecar bmwm3csl BodyDive MaxGs 1
+update_field ecar bmwm3csl BodyRoll DegPerG 2
+update_field ecar bmwm3csl BodyRoll DegPerSec 3
+update_field ecar bmwm3csl BodySquat DegPerG 4
+update_field ecar bmwm3csl BodySquat DegPerSec 5
+update_field ecar bmwm3csl BodySquat MaxGs 1
+update_field ecar bmwm3csl CamberFront 0.25
+update_field ecar bmwm3csl KitWheelOffsetFront[1] 40
+update_field ecar bmwm3csl KitWheelOffsetFront[2] 63
+update_field ecar bmwm3csl KitWheelOffsetFront[3] 0
+update_field ecar bmwm3csl KitWheelOffsetFront[4] 0
+update_field ecar bmwm3csl KitWheelOffsetFront[5] 0
+update_field ecar bmwm3csl KitWheelOffsetRear[1] 42
+update_field ecar bmwm3csl KitWheelOffsetRear[2] 63
+update_field ecar bmwm3csl KitWheelOffsetRear[3] 0
+update_field ecar bmwm3csl KitWheelOffsetRear[4] 0
+update_field ecar bmwm3csl KitWheelOffsetRear[5] 0
+update_field ecar bmwm3csl ReflectionOffset 0
+update_field ecar bmwm3csl ReflectionOffset -0.22
+update_field ecar bmwm3csl RideHeight -1.4
+update_field ecar bmwm3csl TireOffsets[0] X 1.3
+update_field ecar bmwm3csl TireOffsets[0] Y 0.93
+update_field ecar bmwm3csl TireOffsets[1] X 1.3
+update_field ecar bmwm3csl TireOffsets[1] Y -0.93
+update_field ecar bmwm3csl TireOffsets[2] X -1.325
+update_field ecar bmwm3csl TireOffsets[2] Y -0.935
+update_field ecar bmwm3csl TireOffsets[3] X -1.325
+update_field ecar bmwm3csl TireOffsets[3] Y 0.935
+update_field ecar bmwm3csl TireSkidWidth[0] 0.215
+update_field ecar bmwm3csl TireSkidWidth[1] 0.215
+update_field ecar bmwm3csl TireSkidWidth[2] 0.4
+update_field ecar bmwm3csl TireSkidWidth[3] 0.4
+update_field ecar bmwm3csl WheelSpokeCount -10
+update_field ecar bmwm3csl WheelWell 20
+update_field ecar bmwm3csl FECompressions[0] 0.158
+update_field ecar bmwm3csl FECompressions[1] 0.158
+update_field ecar bmwm3csl ReflectionOffset -0.07
+update_field ecar bmwm3csl ReflectionOffset -0.03
+copy_node frontend aston_martin  europe bentley
+copy_node frontend db9  bentley conss10
+update_field frontend conss10 Cost 165000
+update_field frontend conss10 UnlockedAt 5
+copy_node pvehicle db9 exotic conss10
+update_field pvehicle conss10 MODEL Value CONSS10
+update_field pvehicle conss10 MASS 1800
+update_field pvehicle conss10 frontend Collection conss10
+update_field pvehicle conss10 RacingTier 3
+update_field pvehicle conss10 brakes_upgrades 1
+update_field pvehicle conss10 chassis_upgrades 1
+update_field pvehicle conss10 engine_upgrades 1
+update_field pvehicle conss10 induction_upgrades 1
+update_field pvehicle conss10 tires_upgrades 1
+update_field pvehicle conss10 transmission_upgrades 1
+copy_node engine gallardo default conss10
+copy_node engine gallardo_top conss10  conss10_top
+update_field engine conss10_top TORQUE[0] 150
+update_field engine conss10_top TORQUE[1] 200
+update_field engine conss10_top TORQUE[2] 300
+update_field engine conss10_top TORQUE[3] 380
+update_field engine conss10_top TORQUE[4] 420
+update_field engine conss10_top TORQUE[5] 400
+update_field engine conss10_top TORQUE[6] 405
+update_field engine conss10_top TORQUE[7] 340
+update_field engine conss10_top TORQUE[8] 320
+update_field engine conss10 TORQUE[3] 320
+update_field engine conss10 TORQUE[4] 340
+update_field engine conss10 TORQUE[5] 300
+update_field engine conss10 TORQUE[7] 265
+update_field engine conss10 TORQUE[8] 230
+copy_node induction gallardo default conss10
+copy_node induction gallardo_top conss10 conss10_top
+copy_node transmission gallardo default conss10
+copy_node transmission gallardo_top conss10 conss10_top
+copy_node tires gallardo exotic conss10
+copy_node tires gallardo_top conss10 conss10_top
+copy_node ecar gallardo racers conss10
+copy_node chassis gallardo default conss10
+copy_node chassis gallardo_top conss10 conss10_top
+update_field ecar conss10 BodyDive DegPerG 5
+update_field ecar conss10 BodyDive DegPerSec 2
+update_field ecar conss10 BodyDive MaxGs 1
+update_field ecar conss10 BodyRoll DegPerG 1.5
+update_field ecar conss10 BodyRoll DegPerSec 3
+update_field ecar conss10 BodySquat DegPerG 5
+update_field ecar conss10 BodySquat DegPerSec 5
+update_field ecar conss10 BodySquat MaxGs 1
+update_field ecar conss10 KitWheelOffsetFront[1] 0
+update_field ecar conss10 KitWheelOffsetFront[3] 0
+update_field ecar conss10 KitWheelOffsetFront[4] 0
+update_field ecar conss10 KitWheelOffsetRear[1] 0
+update_field ecar conss10 KitWheelOffsetRear[3] 0
+update_field ecar conss10 KitWheelOffsetRear[4] 0
+update_field ecar conss10 RideHeight -2.1
+update_field ecar conss10 TireOffsets[0] X 1.38
+update_field ecar conss10 TireOffsets[0] Y 0.95
+update_field ecar conss10 TireOffsets[0] W 0.36
+update_field ecar conss10 TireOffsets[1] X 1.38
+update_field ecar conss10 TireOffsets[1] Y -0.95
+update_field ecar conss10 TireOffsets[1] W 0.36
+update_field ecar conss10 TireOffsets[2] X -1.36
+update_field ecar conss10 TireOffsets[2] Y -0.965
+update_field ecar conss10 TireOffsets[2] W 0.36
+update_field ecar conss10 TireOffsets[3] X -1.36
+update_field ecar conss10 TireOffsets[3] Y 0.965
+update_field ecar conss10 TireOffsets[3] W 0.36
+update_field ecar conss10 TireSkidWidth[0] 0.265
+update_field ecar conss10 TireSkidWidth[1] 0.265
+update_field ecar conss10 TireSkidWidth[2] 0.305
+update_field ecar conss10 TireSkidWidth[3] 0.305
+update_field ecar conss10 WheelSpokeCount 5
+update_field ecar conss10 WheelWell 22.3
+update_field ecar conss10 FECompressions[0] 0.18
+update_field ecar conss10 FECompressions[1] 0.18
+update_field ecar conss10 0xd74c1435 Collection conss10_hood
+copy_node camerainfo gallardo_hood hood conss10_hood
+update_field camerainfo conss10_hood FOV[0] 150
+update_field camerainfo conss10_hood ANGLE[0] -3.4
+update_field camerainfo conss10_hood FOV[0] 80
+update_field pvehicle conss10 brakes[0] Collection conss10
+update_field pvehicle conss10 brakes[1] Collection conss10_top
+update_field pvehicle conss10 chassis[0] Collection conss10
+update_field pvehicle conss10 chassis[1] Collection conss10_top
+update_field pvehicle conss10 engine[0] Collection conss10
+update_field pvehicle conss10 engine[1] Collection conss10_top
+update_field pvehicle conss10 induction[1] Collection conss10
+update_field pvehicle conss10 induction[2] Collection conss10_top
+update_field pvehicle conss10 tires[0] Collection conss10
+update_field pvehicle conss10 tires[1] Collection conss10_top
+update_field pvehicle conss10 transmission[0] Collection conss10
+update_field pvehicle conss10 transmission[1] Collection conss10_top
+update_field ecar conss10 ReflectionOffset -0.03
+update_field frontend conss10 manufacturer 30
+update_field tires conss10 DYNAMIC_GRIP Front 1.9
+update_field tires conss10 DYNAMIC_GRIP Rear 2.1
+update_field tires conss10_top DYNAMIC_GRIP Front 2
+update_field tires conss10_top DYNAMIC_GRIP Rear 2.3
+update_field tires conss10_top STEERING_RANGE[0] 50
+update_field tires conss10_top STEERING_RANGE[1] 18
+update_field tires conss10_top STEERING_RANGE[2] 15
+update_field tires conss10_top STEERING_RANGE[3] 12
+update_field tires conss10_top GRIP_SCALE Front 1.07
+update_field tires conss10_top GRIP_SCALE Rear 1.2
+update_field tires conss10 GRIP_SCALE Front 1.05
+update_field tires conss10 GRIP_SCALE Rear 1.07
+update_field tires conss10 STEERING_RANGE[0] 48
+update_field tires conss10 STEERING_RANGE[1] 16
+update_field tires conss10 STEERING_RANGE[2] 12
+update_field tires conss10 STEERING_RANGE[3] 9
+update_field pvehicle conss10 VerbalType 0x01000000
+delete_field pvehicle conss10 0xc8f8f0d3
+update_field pvehicle conss10 HandlingRating[1] 85
+update_field pvehicle conss10 HandlingRating[1] 95
+copy_node caraudio db9 exotic con
+copy_node caraudio db9_1 con con_1
+update_field caraudio con engineaudio Collection lam_gallardo
+update_field caraudio con_1 exhaustaudio Collection mbz_slr
+update_field caraudio con_1 engineaudio Collection jag_xk_a
+update_field pvehicle conss10 Audio[0] Collection con
+update_field pvehicle conss10 Audio[1] Collection con_1
+update_field caraudio con exhaustaudio Collection mbz_cl500
+update_field caraudio con exhaustaudio Collection mbz_sl65
+update_field caraudio con Engine_Vol 28000
+copy_node ecar db9 racers bmwm6
+copy_node frontend db9 bmw bmwm6
+update_field frontend bmwm6 manufacturer 1
+update_field frontend bmwm6 UnlockedAt 9
+copy_node pvehicle jaguarxk exotic bmwm6
+update_field pvehicle bmwm6 frontend Collection bmwm6
+update_field pvehicle bmwm6 MODEL Value BMWM6
+update_field pvehicle bmwm6 MASS 1700
+update_field ecar bmwm6 BodyDive DegPerG 2
+update_field ecar bmwm6 BodyDive DegPerSec 17
+update_field ecar bmwm6 BodyRoll DegPerSec 17
+update_field ecar bmwm6 BodySquat DegPerG 2
+update_field ecar bmwm6 BodySquat DegPerSec 17
+update_field ecar bmwm6 CamberFront 0.35
+update_field ecar bmwm6 CamberRear 0.3
+update_field ecar bmwm6 KitWheelOffsetFront[2] 35
+update_field ecar bmwm6 KitWheelOffsetFront[3] 0
+update_field ecar bmwm6 KitWheelOffsetFront[4] 0
+update_field ecar bmwm6 KitWheelOffsetFront[5] 0
+update_field ecar bmwm6 KitWheelOffsetRear[2] 35
+update_field ecar bmwm6 KitWheelOffsetRear[3] 0
+update_field ecar bmwm6 KitWheelOffsetRear[4] 0
+update_field ecar bmwm6 KitWheelOffsetRear[5] 0
+update_field ecar bmwm6 RideHeight -3
+update_field ecar bmwm6 TireOffsets[0] X 1.48
+update_field ecar bmwm6 TireOffsets[0] Y 0.905
+update_field ecar bmwm6 TireOffsets[0] Z 0
+update_field ecar bmwm6 TireOffsets[0] W 0.35
+update_field ecar bmwm6 TireOffsets[1] X 1.48
+update_field ecar bmwm6 TireOffsets[1] Y -0.905
+update_field ecar bmwm6 TireOffsets[1] Z 0
+update_field ecar bmwm6 TireOffsets[1] W 0.35
+update_field ecar bmwm6 TireOffsets[2] X -1.31
+update_field ecar bmwm6 TireOffsets[2] Z -0.02
+update_field ecar bmwm6 TireOffsets[2] W 0.35
+update_field ecar bmwm6 TireOffsets[3] X -1.31
+update_field ecar bmwm6 TireOffsets[3] Z -0.02
+update_field ecar bmwm6 TireOffsets[3] W 0.35
+update_field ecar bmwm6 TireSkidWidth[0] 0.255
+update_field ecar bmwm6 TireSkidWidth[1] 0.255
+update_field ecar bmwm6 TireSkidWidth[2] 0.315
+update_field ecar bmwm6 TireSkidWidth[3] 0.315
+update_field ecar bmwm6 WheelSpokeCount -10
+update_field ecar bmwm6 FECompressions[0] 0.18
+update_field ecar bmwm6 FECompressions[1] 0.19
+update_field ecar bmwm6 ReflectionOffset -0.02
+copy_node engine jaguarxk default bmwm6
+copy_node engine jaguarxk_top bmwm6 bmwm6_top
+copy_node induction jaguarxk default bmwm6
+copy_node induction jaguarxk_top bmwm6 bmwm6_top
+copy_node transmission jaguarxk default bmwm6
+copy_node transmission jaguarxk_top bmwm6 bmwm6_top
+copy_node tires jaguarxk default bmwm6
+copy_node tires jaguarxk_top bmwm6 bmwm6_top
+copy_node chassis jaguarxk default bmwm6
+copy_node chassis jaguarxk_top bmwm6 bmwm6_top
+copy_node brakes jaguarxk default bmwm6
+copy_node brakes jaguarxk_top bmwm6 bmwm6_top
+update_field brakes bmwm6 EBRAKE 850
+update_field brakes bmwm6 BRAKES Front 600
+update_field brakes bmwm6 BRAKES Rear 750
+update_field brakes bmwm6_top EBRAKE 1100
+update_field brakes bmwm6_top BRAKES Rear 800
+update_field brakes bmwm6_top BRAKES Front 700
+update_field tires bmwm6 DYNAMIC_GRIP Front 1.9
+update_field tires bmwm6 DYNAMIC_GRIP Rear 2.1
+update_field tires bmwm6_top DYNAMIC_GRIP Front 2
+update_field tires bmwm6_top DYNAMIC_GRIP Rear 2.3
+update_field tires bmwm6 STEERING 0.9
+update_field tires bmwm6_top STEERING 1.1
+update_field tires bmwm6 GRIP_SCALE Front 1.03
+update_field tires bmwm6 GRIP_SCALE Rear 1.05
+update_field tires bmwm6_top GRIP_SCALE Front 1.05
+update_field tires bmwm6_top GRIP_SCALE Rear 1.08
+update_field induction bmwm6 PSI 13
+update_field induction bmwm6 HIGH_BOOST 0.3
+update_field induction bmwm6 LOW_BOOST 0.2
+update_field induction bmwm6_top HIGH_BOOST 0.5
+update_field induction bmwm6_top LOW_BOOST 0.35
+update_field induction bmwm6_top PSI 16
+update_field engine bmwm6 TORQUE[0] 120
+update_field engine bmwm6 TORQUE[1] 180
+update_field engine bmwm6 TORQUE[2] 260
+update_field engine bmwm6 TORQUE[3] 330
+update_field engine bmwm6 TORQUE[4] 343
+update_field engine bmwm6 TORQUE[5] 320
+update_field engine bmwm6 TORQUE[6] 290
+update_field engine bmwm6 TORQUE[7] 260
+update_field engine bmwm6 TORQUE[8] 240
+update_field engine bmwm6 IDLE 900
+update_field engine bmwm6_top TORQUE[0] 150
+update_field engine bmwm6_top TORQUE[1] 225
+update_field engine bmwm6_top TORQUE[2] 327
+update_field engine bmwm6_top TORQUE[3] 420
+update_field engine bmwm6_top TORQUE[4] 410
+update_field engine bmwm6_top TORQUE[5] 385
+update_field engine bmwm6_top TORQUE[6] 359
+update_field engine bmwm6_top TORQUE[7] 325
+update_field engine bmwm6_top TORQUE[8] 290
+update_field engine bmwm6_top IDLE 1000
+update_field pvehicle bmwm6 brakes[0] Collection bmwm6
+update_field pvehicle bmwm6 brakes[1] Collection bmwm6_top
+update_field pvehicle bmwm6 chassis[0] Collection bmwm6
+update_field pvehicle bmwm6 chassis[1] Collection bmwm6_top
+update_field pvehicle bmwm6 engine[0] Collection bmwm6
+update_field pvehicle bmwm6 engine[1] Collection bmwm6_top
+update_field pvehicle bmwm6 HandlingRating[1] 70
+update_field pvehicle bmwm6 HandlingRating[0] 70
+update_field pvehicle bmwm6 HandlingRating[1] 95
+update_field pvehicle bmwm6 induction[1] Collection bmwm6
+update_field pvehicle bmwm6 induction[2] Collection bmwm6_top
+update_field pvehicle bmwm6 tires[0] Collection bmwm6
+update_field pvehicle bmwm6 tires[1] Collection bmwm6_top
+update_field pvehicle bmwm6 transmission[0] Collection bmwm6
+update_field pvehicle bmwm6 transmission[1] Collection bmwm6_top
+update_field frontend bmwm6 Cost 130000
+copy_node ecar r8 racers r8lms
+copy_node frontend slr audi r8lms
+copy_node pvehicle brera exotic r8lms
+update_field ecar r8lms BodyDive DegPerG 4
+update_field ecar r8lms BodyDive DegPerSec 5
+update_field ecar r8lms BodyDive MaxGs 1
+update_field ecar r8lms BodyRoll DegPerG 2
+update_field ecar r8lms BodyRoll DegPerSec 3
+update_field ecar r8lms BodySquat DegPerG 4
+update_field ecar r8lms BodySquat DegPerSec 5
+update_field ecar r8lms BodySquat MaxGs 1
+update_field ecar r8lms KitWheelOffsetFront[2] 0
+update_field ecar r8lms KitWheelOffsetFront[3] 0
+update_field ecar r8lms KitWheelOffsetFront[4] 0
+update_field ecar r8lms KitWheelOffsetRear[2] 0
+update_field ecar r8lms KitWheelOffsetRear[3] 0
+update_field ecar r8lms KitWheelOffsetRear[4] 0
+update_field ecar r8lms ReflectionOffset 0.03
+update_field ecar r8lms RideHeight -3.6
+update_field ecar r8lms TireOffsets[0] X 1.2
+update_field ecar r8lms TireOffsets[0] Y 1
+update_field ecar r8lms TireOffsets[0] W 0.326
+update_field ecar r8lms TireOffsets[1] X 1.2
+update_field ecar r8lms TireOffsets[1] Y -1
+update_field ecar r8lms TireOffsets[1] W 0.326
+update_field ecar r8lms TireOffsets[2] X -1.45
+update_field ecar r8lms TireOffsets[2] Y -1.02
+update_field ecar r8lms TireOffsets[2] W 0.355
+update_field ecar r8lms TireOffsets[3] X -1.45
+update_field ecar r8lms TireOffsets[3] Y 1.02
+update_field ecar r8lms TireOffsets[3] W 0.355
+update_field ecar r8lms TireSkidWidth[0] 0.295
+update_field ecar r8lms TireSkidWidth[1] 0.295
+update_field ecar r8lms TireSkidWidth[2] 0.375
+update_field ecar r8lms TireSkidWidth[3] 0.375
+update_field ecar r8lms WheelSpokeCount 7
+update_field ecar r8lms WheelWell 27.3
+update_field ecar r8lms FECompressions[0] 0.278
+update_field ecar r8lms FECompressions[1] 0.278
+update_field frontend r8lms manufacturer 5
+update_field ecar r8lms CamberFront 0.4
+copy_node engine carreragt default r8lms
+copy_node engine carreragt_top r8lms r8lms_top
+update_field engine r8lms_top TORQUE[0] 150
+update_field engine r8lms_top TORQUE[1] 200
+update_field engine r8lms_top TORQUE[2] 280
+update_field engine r8lms_top TORQUE[3] 450
+update_field engine r8lms_top TORQUE[4] 430
+update_field engine r8lms_top TORQUE[5] 400
+update_field engine r8lms_top TORQUE[6] 370
+update_field engine r8lms_top TORQUE[7] 350
+update_field engine r8lms_top TORQUE[8] 330
+update_field engine r8lms TORQUE[0] 120
+update_field engine r8lms TORQUE[1] 140
+update_field engine r8lms TORQUE[2] 200
+update_field engine r8lms TORQUE[3] 280
+update_field engine r8lms TORQUE[4] 330
+update_field engine r8lms TORQUE[5] 288
+update_field engine r8lms TORQUE[6] 270
+update_field engine r8lms TORQUE[7] 255
+update_field engine r8lms TORQUE[8] 245
+copy_node tires carreragt default r8lms
+copy_node tires carreragt_top r8lms r8lms_top
+copy_node transmission carreragt default r8lms
+copy_node transmission carreragt_top  r8lms r8lms_top
+copy_node induction carreragt default r8lms
+copy_node induction carreragt_top r8lms r8lms_top
+update_field induction r8lms_top HIGH_BOOST 0.4
+update_field induction r8lms_top LOW_BOOST 0.2
+update_field induction r8lms_top PSI 17
+update_field induction r8lms HIGH_BOOST 0.2
+update_field induction r8lms LOW_BOOST 0.1
+update_field induction r8lms PSI 15
+copy_node brakes carreragt default r8lms
+copy_node brakes carreragt_top r8lms r8lms_top
+update_field brakes r8lms_top EBRAKE 1100
+update_field brakes r8lms_top BRAKES Front 600
+update_field brakes r8lms_top BRAKES Rear 700
+update_field brakes r8lms EBRAKE 900
+update_field brakes r8lms BRAKES Front 550
+update_field brakes r8lms BRAKES Rear 650
+copy_node chassis carreragt default r8lms
+copy_node chassis carreragt_top r8lms r8lms_top
+update_field pvehicle r8lms MASS 1700
+update_field pvehicle r8lms transmission_upgrades 3
+update_field pvehicle r8lms tires_upgrades 3
+update_field pvehicle r8lms induction_upgrades 3
+update_field pvehicle r8lms brakes_upgrades 3
+update_field pvehicle r8lms chassis_upgrades 3
+update_field pvehicle r8lms frontend Collection r8lms
+update_field pvehicle r8lms MODEL Value R8LMS
+update_field pvehicle r8lms MASS 1800
+update_field pvehicle r8lms induction_upgrades 3
+update_field pvehicle r8lms transmission_upgrades 3
+update_field pvehicle r8lms tires_upgrades 3
+update_field pvehicle r8lms RacingTier 3
+update_field pvehicle r8lms engine_upgrades 3
+update_field pvehicle r8lms chassis_upgrades 3
+update_field pvehicle r8lms brakes_upgrades 3
+update_field pvehicle r8lms Audio[0] Collection r8
+update_field pvehicle r8lms Audio[1] Collection r8
+update_field pvehicle r8lms brakes[0] Collection r8lms
+update_field pvehicle r8lms brakes[1] Collection r8lms_top
+update_field pvehicle r8lms chassis[0] Collection r8lms
+update_field pvehicle r8lms chassis[1] Collection r8lms_top
+update_field pvehicle r8lms engine[0] Collection r8lms
+update_field pvehicle r8lms engine[1] Collection r8lms_top
+update_field pvehicle r8lms HandlingRating[1] 100
+update_field pvehicle r8lms HandlingRating[0] 85
+update_field pvehicle r8lms induction[1] Collection r8lms
+update_field pvehicle r8lms induction[2] Collection r8lms_top
+update_field pvehicle r8lms tires[0] Collection r8lms
+update_field pvehicle r8lms tires[1] Collection r8lms_top
+update_field pvehicle r8lms transmission[0] Collection r8lms
+update_field pvehicle r8lms transmission[1] Collection r8lms_top
+update_field frontend r8lms Cost 215000
+copy_node caraudio zonda exotic r8lms
+update_field caraudio r8lms engineaudio Collection pag_zondaf
+update_field caraudio r8lms exhaustaudio Collection pag_zondaf_eng
+copy_node engineaudio pag_zondaf default r8lemans
+update_field engineaudio r8lemans Tranny True
+copy_node caraudio r8lms exotic r8lms_1
+update_field caraudio r8lms_1 engineaudio Collection r8lemans
+copy_node engineaudio pag_zondaf_eng r8lemans r8lemans_1
+update_field engineaudio r8lemans_1 Tranny True
+update_field caraudio r8lms_1 exhaustaudio Collection r8lemans_1
+update_field pvehicle r8lms Audio[0] Collection r8lms
+update_field pvehicle r8lms Audio[1] Collection r8lms_1
+update_field pvehicle r8lms 0xc8f8f0d3 Collection r8lms
+copy_node engineaudio lam_gallardo default r8lm
+update_field engineaudio r8lm Tranny True
+update_field caraudio r8lms engineaudio Collection r8lm
+copy_node ecar murcielago racers veyron
+copy_node frontend audi europe bugatti
+copy_node frontend murcielago bugatti veyron
+update_field frontend bugatti manufacturer 35
+update_field frontend veyron manufacturer 35
+copy_node pvehicle murcielago exotic veyron
+update_field pvehicle veyron MODEL Value VEYRON
+update_field pvehicle veyron frontend Collection veyron
+update_field ecar veyron BodyRoll DegPerG 1
+update_field ecar veyron BodySquat DegPerG 3
+update_field ecar veyron CamberFront 0.4
+update_field ecar veyron KitWheelOffsetFront[4] 0
+update_field ecar veyron KitWheelOffsetFront[3] 0
+update_field ecar veyron KitWheelOffsetFront[1] 20
+update_field ecar veyron KitWheelOffsetFront[2] 25
+update_field ecar veyron KitWheelOffsetRear[4] 0
+update_field ecar veyron KitWheelOffsetRear[3] 0
+update_field ecar veyron KitWheelOffsetRear[1] 20
+update_field ecar veyron RideHeight -1.7
+update_field ecar veyron TireSkidWidth[0] 0.28
+update_field ecar veyron TireSkidWidth[1] 0.28
+update_field ecar veyron TireSkidWidth[2] 0.38
+update_field ecar veyron TireSkidWidth[3] 0.38
+update_field ecar veyron WheelSpokeCount 9
+update_field ecar veyron WheelWell 25.9
+update_field ecar veyron FECompressions[0] 0.23
+update_field ecar veyron FECompressions[1] 0.25
+update_field ecar veyron TireOffsets[0] X 1.297
+update_field ecar veyron TireOffsets[0] Y 0.985
+update_field ecar veyron TireOffsets[0] W 0.36
+update_field ecar veyron TireOffsets[1] X 1.297
+update_field ecar veyron TireOffsets[1] Y -0.985
+update_field ecar veyron TireOffsets[1] W 0.36
+update_field ecar veyron TireOffsets[2] Y -0.985
+update_field ecar veyron TireOffsets[2] W 0.37
+update_field ecar veyron TireOffsets[3] Y 0.985
+update_field ecar veyron TireOffsets[3] W 0.37
+copy_node engine murcielago default vey
+update_field engine vey TORQUE[0] 250
+update_field engine vey TORQUE[1] 450
+update_field engine vey TORQUE[2] 685
+update_field engine vey TORQUE[3] 665
+update_field engine vey TORQUE[4] 635
+update_field engine vey TORQUE[5] 580
+update_field engine vey TORQUE[6] 540
+update_field engine vey TORQUE[7] 500
+update_field engine vey TORQUE[8] 410
+copy_node engine vey vey vey1
+update_field engine vey1 TORQUE[0] 400
+update_field engine vey1 TORQUE[1] 650
+update_field engine vey1 TORQUE[2] 725
+update_field engine vey1 TORQUE[3] 800
+update_field engine vey1 TORQUE[4] 750
+update_field engine vey1 TORQUE[5] 725
+update_field engine vey1 TORQUE[6] 700
+update_field engine vey1 TORQUE[7] 685
+update_field engine vey1 TORQUE[8] 600
+copy_node transmission murcielago default vey
+copy_node transmission zonda vey vey1
+copy_node induction murcielago default vey
+copy_node induction zonda  vey vey1
+update_field induction vey1 PSI 20
+update_field induction vey1 LOW_BOOST 0.4
+update_field induction vey1 HIGH_BOOST 0.7
+update_field induction vey LOW_BOOST 0.3
+update_field induction vey HIGH_BOOST 0.5
+copy_node tires skyline exotic vey
+copy_node tires skyline_top vey vey1
+copy_node chassis murcielago default vey
+copy_node chassis skyline_top vey vey1
+copy_node brakes murcielago default vey
+copy_node brakes vey vey vey1
+update_field brakes vey1 BRAKES Rear 1250
+update_field brakes vey1 BRAKES Front 950
+update_field brakes vey1 EBRAKE 1500
+update_field pvehicle veyron brakes[0] Collection vey
+update_field pvehicle veyron brakes[1] Collection vey1
+update_field pvehicle veyron chassis[0] Collection vey
+update_field pvehicle veyron chassis[1] Collection vey1
+update_field pvehicle veyron engine[0] Collection vey
+update_field pvehicle veyron engine[1] Collection vey1
+update_field pvehicle veyron HandlingRating[0] 90
+update_field pvehicle veyron HandlingRating[1] 120
+update_field pvehicle veyron tires[0] Collection vey
+update_field pvehicle veyron tires[1] Collection vey1
+update_field pvehicle veyron transmission[0] Collection vey
+update_field pvehicle veyron transmission[1] Collection vey1
+update_field pvehicle veyron induction[1] Collection vey
+update_field pvehicle veyron induction[2] Collection vey1
+update_field pvehicle veyron TurboSND[0] ReferencedRow CollectionKey 0x6329736a
+update_field pvehicle veyron TurboSND[1] ReferencedRow CollectionKey 0x87847a68
+update_field pvehicle veyron transmission[1] Collection darius
+update_field pvehicle veyron MASS 1800
+copy_node caraudio murcielago exotic veyron
+update_field caraudio veyron engineaudio Collection for_mus_a
+update_field caraudio veyron exhaustaudio Collection fer_360
+update_field pvehicle veyron 0xc8f8f0d3 Collection veyron
+update_field pvehicle veyron Audio[0] Collection veyron
+copy_node caraudio veyron veyron veyron1
+update_field caraudio veyron1 engineaudio Collection for_mus_c
+update_field caraudio veyron1 exhaustaudio Collection aud_s4
+update_field pvehicle veyron Audio[1] Collection veyron1
+update_field frontend veyron Cost 250000
+copy_node ecar 240sx racers 200sx
+copy_node frontend skyline nissan 200sx
+copy_node pvehicle 240sx tuner 200sx
+update_field pvehicle 200sx MODEL Value 200SX
+update_field pvehicle 200sx frontend Collection 200sx
+update_field ecar 200sx BodyDive DegPerG 2
+update_field ecar 200sx BodyDive MaxGs 0.75
+update_field ecar 200sx BodySquat DegPerG 2
+update_field ecar 200sx BodySquat MaxGs 0.75
+update_field ecar 200sx KitWheelOffsetFront[1] 0
+update_field ecar 200sx KitWheelOffsetFront[2] 15
+update_field ecar 200sx KitWheelOffsetFront[3] 30
+update_field ecar 200sx KitWheelOffsetFront[4] 30
+update_field ecar 200sx KitWheelOffsetRear[1] 0
+update_field ecar 200sx KitWheelOffsetRear[2] 32
+update_field ecar 200sx KitWheelOffsetRear[3] 30
+update_field ecar 200sx KitWheelOffsetRear[4] 30
+update_field ecar 200sx RideHeight 0.5
+update_field ecar 200sx WheelWell 21
+update_field ecar 200sx FECompressions[0] 0.15
+update_field ecar 200sx TireSkidWidth[2] 0.245
+update_field ecar 200sx TireSkidWidth[3] 0.245
+update_field ecar 200sx TireOffsets[0] X 1.275
+update_field ecar 200sx TireOffsets[0] Y 0.86
+update_field ecar 200sx TireOffsets[0] W 0.317
+update_field ecar 200sx TireOffsets[1] X 1.275
+update_field ecar 200sx TireOffsets[1] Y -0.86
+update_field ecar 200sx TireOffsets[1] W 0.317
+update_field ecar 200sx TireOffsets[2] X -1.275
+update_field ecar 200sx TireOffsets[2] Y -0.86
+update_field ecar 200sx TireOffsets[2] W 0.317
+update_field ecar 200sx TireOffsets[3] X -1.275
+update_field ecar 200sx TireOffsets[3] Y 0.86
+update_field ecar 200sx TireOffsets[3] W 0.317
+copy_node caraudio 240sx tuner 200sx
+update_field caraudio 200sx engineaudio Collection hon_s2k_a
+copy_node caraudio 200sx tuner 200sx_1
+update_field caraudio 200sx_1 exhaustaudio Collection maz_miat
+update_field caraudio 200sx_1 engineaudio Collection hon_s2k_c
+update_field pvehicle 200sx Audio[0] Collection 200sx
+update_field pvehicle 200sx Audio[1] Collection 200sx_1
+update_field pvehicle 200sx HandlingRating[0] 45
+update_field pvehicle 200sx HandlingRating[1] 100
+update_field caraudio 200sx exhaustaudio Collection hon_prel
+copy_node engine 240sx default 200sx
+copy_node engine 240sx_top 200sx 200sx_top
+update_field engine 200sx TORQUE[0] 125
+update_field engine 200sx TORQUE[1] 175
+update_field engine 200sx TORQUE[2] 210
+update_field engine 200sx TORQUE[3] 270
+update_field engine 200sx TORQUE[4] 265
+update_field engine 200sx TORQUE[5] 235
+update_field engine 200sx TORQUE[6] 210
+update_field engine 200sx TORQUE[7] 185
+update_field engine 200sx TORQUE[8] 160
+update_field engine 200sx_top TORQUE[0] 150
+update_field engine 200sx_top TORQUE[1] 200
+update_field engine 200sx_top TORQUE[2] 250
+update_field engine 200sx_top TORQUE[3] 325
+update_field engine 200sx_top TORQUE[4] 335
+update_field engine 200sx_top TORQUE[5] 300
+update_field engine 200sx_top TORQUE[6] 250
+update_field engine 200sx_top TORQUE[7] 230
+update_field engine 200sx_top TORQUE[8] 210
+copy_node tires 240sx tuner 200sx
+copy_node tires 240sx_top 200sx 200sx_top
+copy_node transmission 240sx default 200sx
+copy_node transmission 240sx_top 200sx 200sx_top
+copy_node brakes 240sx default 200sx
+copy_node brakes 240sx_top 200sx 200sx_top
+copy_node induction 240sx default 200sx
+copy_node induction 240sx_top 200sx 200sx_top
+copy_node chassis 240sx default 200sx
+copy_node chassis 240sx_top 200sx 200sx_top
+update_field pvehicle 200sx brakes[0] Collection 200sx
+update_field pvehicle 200sx brakes[1] Collection 200sx_top
+update_field pvehicle 200sx chassis[0] Collection 200sx
+update_field pvehicle 200sx chassis[1] Collection 200sx_top
+update_field pvehicle 200sx engine[0] Collection 200sx
+update_field pvehicle 200sx engine[1] Collection 200sx_top
+update_field pvehicle 200sx induction[1] Collection 200sx
+update_field pvehicle 200sx induction[2] Collection 200sx_top
+update_field pvehicle 200sx tires[0] Collection 200sx
+update_field pvehicle 200sx tires[1] Collection 200sx_top
+update_field pvehicle 200sx transmission[0] Collection 200sx
+update_field pvehicle 200sx transmission[1] Collection 200sx_top
+update_field pvehicle 200sx MASS 1450
+update_field pvehicle 200sx transmission_upgrades 3
+update_field pvehicle 200sx tires_upgrades 3
+update_field pvehicle 200sx induction_upgrades 3
+update_field pvehicle 200sx engine_upgrades 3
+update_field pvehicle 200sx brakes_upgrades 3
+update_field pvehicle 200sx chassis_upgrades 3
+update_field pvehicle 200sx RandomOpponent True
+update_field pvehicle 200sx TurboSND[2] ReferencedRow CollectionKey turbo_med_02
+update_field frontend 200sx Cost 35000
+200sx_end
+copy_node ecar r32 racers gtimk1
+update_field ecar gtimk1 BodyDive DegPerG 1
+update_field ecar gtimk1 BodyDive MaxGs 0.3
+update_field ecar gtimk1 BodyRoll DegPerG 1
+update_field ecar gtimk1 BodySquat DegPerG 1
+update_field ecar gtimk1 KitWheelOffsetRear[4] 0
+update_field ecar gtimk1 KitWheelOffsetRear[3] 0
+update_field ecar gtimk1 KitWheelOffsetRear[2] 0
+update_field ecar gtimk1 KitWheelOffsetRear[1] 40
+update_field ecar gtimk1 KitWheelOffsetFront[4] 0
+update_field ecar gtimk1 KitWheelOffsetFront[3] 0
+update_field ecar gtimk1 KitWheelOffsetFront[1] 35
+update_field ecar gtimk1 KitWheelOffsetFront[2] 0
+update_field ecar gtimk1 RideHeight 1.4
+update_field ecar gtimk1 TireSkidWidth[0] 0.195
+update_field ecar gtimk1 TireSkidWidth[1] 0.195
+update_field ecar gtimk1 TireSkidWidth[2] 0.195
+update_field ecar gtimk1 TireSkidWidth[3] 0.195
+update_field ecar gtimk1 WheelWell 16
+update_field ecar gtimk1 FECompressions[0] 0.07
+update_field ecar gtimk1 FECompressions[1] 0.07
+update_field ecar gtimk1 TireOffsets[0] X 1.18
+update_field ecar gtimk1 TireOffsets[0] Y 0.77
+update_field ecar gtimk1 TireOffsets[0] W 0.295
+update_field ecar gtimk1 TireOffsets[1] X 1.18
+update_field ecar gtimk1 TireOffsets[1] Y -0.77
+update_field ecar gtimk1 TireOffsets[1] W 0.295
+update_field ecar gtimk1 TireOffsets[2] X -1.18
+update_field ecar gtimk1 TireOffsets[2] Y -0.77
+update_field ecar gtimk1 TireOffsets[2] W 0.295
+update_field ecar gtimk1 TireOffsets[3] X -1.18
+update_field ecar gtimk1 TireOffsets[3] Y 0.77
+update_field ecar gtimk1 TireOffsets[3] W 0.295
+copy_node frontend r32 volkswagen gtimk1
+copy_node pvehicle r32 tuner gtimk1
+update_field pvehicle gtimk1 MODEL Value GTIMK1
+update_field pvehicle gtimk1 frontend Collection gtimk1
+update_field pvehicle gtimk1 MASS 1500
+update_field ecar gtimk1 ReflectionOffset -0.06
+copy_node caraudio r32 tuner golfgti
+update_field caraudio golfgti exhaustaudio Collection vw_cab
+copy_node caraudio golfgti golfgti golfgti2
+update_field caraudio golfgti2 exhaustaudio Collection vw_gti
+copy_node engine golfr32 default golfgti
+update_field engine golfgti TORQUE[0] 125
+update_field engine golfgti TORQUE[1] 165
+update_field engine golfgti TORQUE[2] 220
+update_field engine golfgti TORQUE[3] 210
+update_field engine golfgti TORQUE[4] 195
+update_field engine golfgti TORQUE[5] 180
+update_field engine golfgti TORQUE[6] 165
+update_field engine golfgti TORQUE[7] 155
+update_field engine golfgti TORQUE[8] 140
+copy_node engine golfr32_top golfgti golfgti_top
+copy_node chassis golfr32 default golfgti
+copy_node chassis golfr32_top golfgti golfgti_top
+copy_node brakes golfr32 default golfgti
+copy_node brakes golfr32_top golfgti golfgti_top
+update_field engine golfgti_top TORQUE[0] 150
+update_field engine golfgti_top TORQUE[1] 195
+update_field engine golfgti_top TORQUE[2] 275
+update_field engine golfgti_top TORQUE[3] 265
+update_field engine golfgti_top TORQUE[4] 250
+update_field engine golfgti_top TORQUE[5] 225
+update_field engine golfgti_top TORQUE[6] 200
+update_field engine golfgti_top TORQUE[7] 195
+update_field engine golfgti_top TORQUE[8] 175
+update_field brakes golfgti EBRAKE 550
+update_field brakes golfgti BRAKES Front 400
+update_field brakes golfgti BRAKES Rear 450
+update_field brakes golfgti_top BRAKES Front 500
+update_field brakes golfgti_top BRAKES Rear 650
+update_field brakes golfgti_top EBRAKE 950
+copy_node induction golf_r32 default golfgti
+copy_node induction golfr32_top golfgti golfgti_top
+update_field induction golfgti_top HIGH_BOOST 0.4
+update_field induction golfgti_top LOW_BOOST 0.3
+update_field induction golfgti_top PSI 16
+copy_node transmission golfr32 default golfgti
+copy_node transmission golfr32_top golfgti golfgti_top
+copy_node tires golfr32 tuner golfgti
+copy_node tires golfr32_top golfgti golfgti_top
+update_field tires golfgti_top DYNAMIC_GRIP Front 1.9
+update_field tires golfgti_top DYNAMIC_GRIP Rear 1.95
+update_field tires golfgti_top GRIP_SCALE Front 1.15
+update_field tires golfgti_top GRIP_SCALE Rear 1.2
+update_field pvehicle gtimk1 brakes[0] Collection golfgti
+update_field pvehicle gtimk1 brakes[1] Collection golfgti_top
+update_field pvehicle gtimk1 chassis[0] Collection golfgti
+update_field pvehicle gtimk1 chassis[1] Collection golfgti_top
+update_field pvehicle gtimk1 engine[0] Collection golfgti
+update_field pvehicle gtimk1 engine[1] Collection golfgti_top
+update_field pvehicle gtimk1 HandlingRating[1] 85
+update_field pvehicle gtimk1 HandlingRating[0] 70
+update_field pvehicle gtimk1 induction[1] Collection golfgti
+update_field pvehicle gtimk1 induction[2] Collection golfgti_top
+update_field pvehicle gtimk1 tires[0] Collection golfgti
+update_field pvehicle gtimk1 tires[1] Collection golfgti_top
+update_field pvehicle gtimk1 transmission[0] Collection golfgti
+update_field pvehicle gtimk1 transmission[1] Collection golfgti_top
+update_field pvehicle gtimk1 TurboSND[2] ReferencedRow CollectionKey turbo_med_02
+update_field pvehicle gtimk1 Audio[0] Collection golfgti
+update_field pvehicle gtimk1 Audio[1] Collection golfgti2
+update_field ecar gtimk1 ReflectionOffset 0.1
+update_field caraudio golfgti2 engineaudio Collection vw_gti
+update_field caraudio golfgti engineaudio Collection vw_cab
+update_field pvehicle gtimk1 RacingTier 2
+update_field frontend gtimk1 Cost 45000
+copy_node ecar db9 racers vantage
+update_field ecar vantage BodyDive DegPerG 2.45
+update_field ecar vantage BodySquat DegPerG 5
+update_field ecar vantage RideHeight -3
+update_field ecar vantage TireOffsets[0] X 1.43
+update_field ecar vantage TireOffsets[0] Y 0.925
+update_field ecar vantage TireOffsets[1] X 1.43
+update_field ecar vantage TireOffsets[1] Y -0.925
+update_field ecar vantage TireOffsets[2] X -1.2
+update_field ecar vantage TireOffsets[2] Y -0.94
+update_field ecar vantage TireOffsets[3] X -1.2
+update_field ecar vantage TireOffsets[3] Y 0.94
+update_field ecar vantage TireSkidWidth[0] 0.255
+update_field ecar vantage TireSkidWidth[1] 0.255
+update_field ecar vantage TireSkidWidth[2] 0.295
+update_field ecar vantage TireSkidWidth[3] 0.295
+update_field ecar vantage WheelWell 24
+copy_node frontend db9 aston_martin vantage
+update_field frontend vantage Cost 125000
+copy_node pvehicle db9 exotic vantage
+update_field pvehicle vantage frontend Collection vantage
+update_field pvehicle vantage MODEL Value VANTAGE
+copy_node engine db9 default van
+copy_node engine db9_top van van_top
+copy_node brakes caymans default van
+copy_node brakes caymans_top van van_top
+copy_node chassis db9 default van
+copy_node chassis db9_top van van_top
+copy_node transmission db9 default van
+copy_node transmission db9_top van van_top
+copy_node induction db9_base default van
+copy_node induction db9_top van van_top
+copy_node tires db9 exotic van
+copy_node tires db9_top van van_top
+update_field engine van TORQUE[0] 95
+update_field engine van TORQUE[1] 135
+update_field engine van TORQUE[2] 210
+update_field engine van TORQUE[3] 265
+update_field engine van TORQUE[4] 325
+update_field tires van_top DYNAMIC_GRIP Front 2
+update_field tires van_top DYNAMIC_GRIP Rear 2.05
+update_field tires van_top STATIC_GRIP Front 2.2
+update_field tires van_top STATIC_GRIP Rear 2.3
+update_field tires van_top YAW_CONTROL[0] 0.48
+update_field tires van_top YAW_CONTROL[1] 4
+update_field tires van_top YAW_CONTROL[1] 0.73
+update_field tires van_top YAW_CONTROL[3] 1.05
+update_field tires van_top YAW_SPEED 0.44
+update_field tires van_top GRIP_SCALE Front 1.05
+update_field tires van_top GRIP_SCALE Rear 1.1
+update_field tires van DYNAMIC_GRIP Front 1.85
+update_field tires van DYNAMIC_GRIP Rear 1.94
+update_field tires van YAW_CONTROL[0] 0.13
+update_field tires van YAW_CONTROL[1] 0.43
+update_field tires van YAW_CONTROL[2] 0.54
+update_field tires van YAW_SPEED 0.41
+update_field tires van GRIP_SCALE Front 1.01
+update_field tires van GRIP_SCALE Rear 1.01
+update_field chassis van_top AERO_COEFFICIENT 0.28
+update_field chassis van_top DRAG_COEFFICIENT 0.38
+update_field chassis van DRAG_COEFFICIENT 0.32
+update_field chassis van_top SHOCK_BLOWOUT 6.5
+update_field chassis van_top SHOCK_DIGRESSION Front 0.3
+update_field chassis van_top SHOCK_DIGRESSION Rear 0.32
+update_field engine van_top TORQUE[0] 130
+update_field engine van_top TORQUE[1] 210
+update_field engine van_top TORQUE[2] 335
+update_field engine van_top TORQUE[3] 425
+update_field engine van_top TORQUE[4] 450
+update_field engine van_top TORQUE[5] 350
+update_field engine van_top TORQUE[6] 320
+update_field engine van_top TORQUE[7] 280
+update_field engine van_top TORQUE[8] 257
+copy_node caraudio db9 exotic vantagev12
+copy_node caraudio db9_1 vantagev12 vantagev12_1
+update_field caraudio vantagev12 engineaudio Collection jag_xk_a
+update_field caraudio vantagev12_1 exhaustaudio Collection am_db9
+update_field caraudio vantagev12_1 engineaudio Collection jag_xk_a
+update_field pvehicle vantage Audio[0] Collection vantagev12
+update_field pvehicle vantage Audio[1] Collection vantagev12_1
+update_field pvehicle vantage brakes[0] Collection van
+update_field pvehicle vantage brakes[1] Collection van_top
+update_field pvehicle vantage chassis[0] Collection van
+update_field pvehicle vantage chassis[1] Collection van_top
+update_field pvehicle vantage engine[0] Collection van
+update_field pvehicle vantage engine[1] Collection van_top
+update_field pvehicle vantage HandlingRating[1] 75
+update_field induction van_top HIGH_BOOST 0.3
+update_field induction van HIGH_BOOST 0.17
+update_field pvehicle vantage induction[1] Collection van
+update_field pvehicle vantage induction[2] Collection van_top
+update_field pvehicle vantage transmission[0] Collection van
+update_field pvehicle vantage transmission[1] Collection van_top
+update_field pvehicle vantage tires[0] Collection van
+update_field pvehicle vantage tires[1] Collection van_top
+update_field engineaudio am_db9 Filename_GinsuAccel GIN_DB9.gin
+update_field engineaudio am_db9 Filename_GinsuDecel GIN_DB9_DCL.gin
+update_field engineaudio am_db9 BankName_mainRAM CAR_86_EXH_MB_EE.abk
+update_field engineaudio am_db9 BankName_auxRAM[0] CAR_86_EXH_MB_SPU.abk
+update_field engineaudio am_db9 CarID 86
+update_field engineaudio am_db9 BankName_mainRAM CAR_86_ENG_MB_EE.abk
+update_field engineaudio am_db9 BankName_auxRAM[0] CAR_86_ENG_MB_SPU.abk
+update_field engineaudio am_db9 BankName_mainRAM CAR_75_ENG_MB_EE.abk
+update_field engineaudio am_db9 BankName_auxRAM[0] CAR_75_ENG_MB_SPU.abk
+delete_field pvehicle vantage 0xc8f8f0d3
+update_field pvehicle vantage engine[1] Collection db9_top
+update_field pvehicle vantage engine[1] Collection sl65_top
+update_field pvehicle vantage transmission[1] Collection sl65_top
+copy_node ecar 350z racers 911rsr
+copy_node frontend 350z porsche 911rsr
+update_field frontend 911rsr manufacturer 4
+update_field frontend 911rsr region 1
+copy_node pvehicle caymans  exotic 911rsr
+update_field pvehicle 911rsr frontend Collection 911rsr
+update_field pvehicle 911rsr MASS 1600
+update_field pvehicle 911rsr MODEL Value 911RSR
+update_field ecar 911rsr BodyDive DegPerG 5
+update_field ecar 911rsr BodyDive DegPerSec 2
+update_field ecar 911rsr BodyDive MaxGs 1
+update_field ecar 911rsr BodyRoll DegPerSec 3
+update_field ecar 911rsr BodySquat DegPerG 5
+update_field ecar 911rsr BodySquat DegPerSec 5
+update_field ecar 911rsr BodySquat MaxGs 1
+update_field ecar 911rsr KitWheelOffsetFront[1] 0
+update_field ecar 911rsr KitWheelOffsetFront[2] 45
+update_field ecar 911rsr KitWheelOffsetFront[3] 85
+update_field ecar 911rsr KitWheelOffsetFront[4] 40
+update_field ecar 911rsr KitWheelOffsetFront[5] 35
+update_field ecar 911rsr KitWheelOffsetRear[1] 0
+update_field ecar 911rsr KitWheelOffsetRear[2] 45
+update_field ecar 911rsr KitWheelOffsetRear[3] 70
+update_field ecar 911rsr KitWheelOffsetRear[4] 40
+update_field ecar 911rsr KitWheelOffsetRear[5] 30
+update_field ecar 911rsr ReflectionOffset -0.04
+update_field ecar 911rsr RideHeight -0.5
+update_field ecar 911rsr WheelWell 20.4
+update_field ecar 911rsr WheelSpokeCount -5
+update_field ecar 911rsr TireSkidWidth[0] 0.265
+update_field ecar 911rsr TireSkidWidth[1] 0.265
+update_field ecar 911rsr TireSkidWidth[2] 0.315
+update_field ecar 911rsr TireSkidWidth[3] 0.315
+update_field ecar 911rsr TireOffsets[0] X 1.125
+update_field ecar 911rsr TireOffsets[0] Y 0.86
+update_field ecar 911rsr TireOffsets[0] W 0.32
+update_field ecar 911rsr TireOffsets[1] X 1.125
+update_field ecar 911rsr TireOffsets[1] Y -0.86
+update_field ecar 911rsr TireOffsets[1] W 0.32
+update_field ecar 911rsr TireOffsets[2] X -1.145
+update_field ecar 911rsr TireOffsets[2] Y -0.95
+update_field ecar 911rsr TireOffsets[3] X -1.145
+update_field ecar 911rsr TireOffsets[3] Y 0.95
+copy_node engine 997tt default rsr
+update_field engine rsr TORQUE[0] 190
+update_field engine rsr TORQUE[1] 260
+update_field engine rsr TORQUE[2] 390
+update_field engine rsr TORQUE[3] 438
+update_field engine rsr TORQUE[4] 410
+update_field engine rsr TORQUE[5] 365
+update_field engine rsr TORQUE[6] 310
+update_field engine rsr TORQUE[7] 275
+update_field engine rsr TORQUE[8] 250
+copy_node engine 997tt_top rsr rsr_top
+update_field engine rsr_top TORQUE[0] 225
+update_field engine rsr_top TORQUE[1] 315
+update_field engine rsr_top TORQUE[2] 455
+update_field engine rsr_top TORQUE[3] 515
+update_field engine rsr_top TORQUE[4] 480
+update_field engine rsr_top TORQUE[5] 430
+update_field engine rsr_top TORQUE[6] 365
+update_field engine rsr_top TORQUE[7] 325
+update_field engine rsr_top TORQUE[8] 290
+copy_node tires 997tt exotic rsr
+copy_node tires 997tt_top rsr rsr_top
+copy_node brakes 997tt default rsr
+copy_node brakes 997tt_top rsr rsr_top
+update_field brakes rsr BRAKES Front 550
+update_field brakes rsr BRAKES Rear 650
+update_field brakes rsr EBRAKE 850
+update_field brakes rsr_top EBRAKE 1000
+update_field brakes rsr_top BRAKES Front 750
+update_field brakes rsr_top BRAKES Rear 850
+copy_node induction 997tt default rsr
+copy_node induction 997tt_top rsr rsr_top
+copy_node chassis 997tt default rsr
+copy_node chassis 997tt_top rsr rsr_top
+update_field pvehicle 911rsr transmission_upgrades 3
+update_field pvehicle 911rsr transmission_upgrades 1
+update_field pvehicle 911rsr tires_upgrades 1
+update_field pvehicle 911rsr RacingTier 3
+update_field pvehicle 911rsr induction_upgrades 1
+update_field pvehicle 911rsr engine_upgrades 1
+update_field pvehicle 911rsr chassis_upgrades 1
+update_field pvehicle 911rsr brakes_upgrades 1
+update_field pvehicle 911rsr brakes[0] Collection rsr
+update_field pvehicle 911rsr brakes[1] Collection rsr_top
+update_field pvehicle 911rsr chassis[0] Collection rsr
+update_field pvehicle 911rsr chassis[1] Collection rsr_top
+update_field pvehicle 911rsr HandlingRating[1] 100
+update_field pvehicle 911rsr HandlingRating[0] 70
+update_field pvehicle 911rsr induction[1] Collection rsr
+update_field pvehicle 911rsr induction[2] Collection rsr_top
+update_field pvehicle 911rsr tires[0] Collection rsr
+update_field pvehicle 911rsr tires[1] Collection rsr_top
+update_field pvehicle 911rsr engine[0] Collection rsr
+update_field pvehicle 911rsr engine[1] Collection rsr_top
+copy_node caraudio 911turbo exotic rsr
+update_field caraudio rsr engineaudio Collection por_928
+update_field pvehicle 911rsr Audio[0] Collection rsr
+update_field pvehicle 911rsr 0xc8f8f0d3 Collection rsr
+update_field caraudio rsr exhaustaudio Collection dodg_hemi_a_exh
+copy_node caraudio rsr exotic rsr_1
+update_field pvehicle 911rsr transmission[0] Collection charger69
+update_field pvehicle 911rsr Audio[1] Collection rsr_1
+update_field pvehicle 911rsr transmission[1] Collection challengern_top
+update_field caraudio rsr_1 exhaustaudio Collection por_928
+update_field caraudio rsr_1 engineaudio Collection hum_h1
+update_field engineaudio por_928 Tranny False
+update_field frontend 911rsr Cost 195000
+update_field frontend 911rsr UnlockedAt 9
+copy_node ecar sl65 racers 2000gtr
+copy_node frontend sl65 nissan 2000gtr
+copy_node pvehicle 240sx tuner 2000gtr
+update_field pvehicle 2000gtr MODEL Value 2000GTR
+update_field pvehicle 2000gtr frontend Collection 2000gtr
+update_field ecar 2000gtr BodyDive DegPerSec 17
+update_field ecar 2000gtr BodyDive MaxGs 0.75
+update_field ecar 2000gtr BodyRoll DegPerG 2
+update_field ecar 2000gtr BodyRoll DegPerSec 8
+update_field ecar 2000gtr BodySquat DegPerG 2
+update_field ecar 2000gtr BodySquat DegPerSec 17
+update_field ecar 2000gtr BodySquat MaxGs 0.75
+update_field ecar 2000gtr KitWheelOffsetFront[5] 20
+update_field ecar 2000gtr KitWheelOffsetFront[2] 85
+update_field ecar 2000gtr KitWheelOffsetFront[3] 0
+update_field ecar 2000gtr KitWheelOffsetFront[4] 0
+update_field ecar 2000gtr KitWheelOffsetRear[5] 20
+update_field ecar 2000gtr KitWheelOffsetRear[2] 90
+update_field ecar 2000gtr KitWheelOffsetRear[3] 0
+update_field ecar 2000gtr KitWheelOffsetRear[4] 0
+update_field ecar 2000gtr ReflectionOffset -0.05
+update_field ecar 2000gtr RideHeight -1
+update_field ecar 2000gtr WheelSpokeCount -7
+update_field ecar 2000gtr WheelWell 20.2
+update_field ecar 2000gtr FECompressions[0] 0.14
+update_field ecar 2000gtr FECompressions[1] 0.15
+update_field ecar 2000gtr TireOffsets[0] X 1.27
+update_field ecar 2000gtr TireOffsets[0] Y 0.78
+update_field ecar 2000gtr TireOffsets[0] W 0.31
+update_field ecar 2000gtr TireOffsets[1] X 1.27
+update_field ecar 2000gtr TireOffsets[1] Y -0.78
+update_field ecar 2000gtr TireOffsets[1] W 0.31
+update_field ecar 2000gtr TireOffsets[2] X -1.29
+update_field ecar 2000gtr TireOffsets[2] Y -0.8
+update_field ecar 2000gtr TireOffsets[2] W 0.31
+update_field ecar 2000gtr TireOffsets[3] X -1.29
+update_field ecar 2000gtr TireOffsets[3] Y 0.8
+update_field ecar 2000gtr TireOffsets[3] W 0.31
+update_field ecar 2000gtr TireSkidWidth[0] 0.225
+update_field ecar 2000gtr TireSkidWidth[1] 0.225
+update_field ecar 2000gtr TireSkidWidth[2] 0.235
+update_field ecar 2000gtr TireSkidWidth[3] 0.235
+copy_node engine 240sx default 2000gtr
+update_field engine 2000gtr TORQUE[0] 125
+update_field engine 2000gtr TORQUE[1] 175
+update_field engine 2000gtr TORQUE[2] 220
+update_field engine 2000gtr TORQUE[3] 280
+update_field engine 2000gtr TORQUE[5] 235
+update_field engine 2000gtr TORQUE[6] 210
+update_field engine 2000gtr TORQUE[7] 180
+update_field engine 2000gtr TORQUE[8] 160
+copy_node engine 240sx_top 2000gtr 2000gtr_top
+update_field engine 2000gtr_top TORQUE[0] 150
+update_field engine 2000gtr_top TORQUE[1] 190
+update_field engine 2000gtr_top TORQUE[2] 245
+update_field engine 2000gtr_top TORQUE[3] 325
+update_field engine 2000gtr_top TORQUE[4] 335
+update_field engine 2000gtr_top TORQUE[5] 285
+update_field engine 2000gtr_top TORQUE[6] 250
+update_field engine 2000gtr_top TORQUE[7] 225
+update_field engine 2000gtr_top TORQUE[8] 200
+copy_node tires clio tuner 2000gtr
+copy_node tires clio_top 2000gtr 2000gtr_top
+copy_node chassis 240sx default 2000gtr
+copy_node chassis 240sx_top 2000gtr 2000gtr_top
+copy_node transmission 240sx default 2000gtr
+copy_node transmission 240sx_top 2000gtr 2000gtr_top
+copy_node induction 240sx default 2000gtr
+copy_node induction 240sx_top 2000gtr 2000gtr_top
+update_field induction 2000gtr HIGH_BOOST 0.2
+update_field induction 2000gtr LOW_BOOST 0.105
+update_field induction 2000gtr PSI 15
+update_field induction 2000gtr_top HIGH_BOOST 0.4
+update_field induction 2000gtr_top LOW_BOOST 0.25
+update_field induction 2000gtr_top PSI 17
+copy_node brakes 240sx default 2000gtr
+copy_node brakes 240sx_top 2000gtr 2000gtr_top
+update_field brakes 2000gtr BRAKES Front 550
+update_field brakes 2000gtr BRAKES Rear 600
+update_field brakes 2000gtr EBRAKE 700
+update_field brakes 2000gtr_top BRAKES Front 650
+update_field brakes 2000gtr_top BRAKES Rear 750
+update_field brakes 2000gtr_top EBRAKE 900
+update_field frontend 2000gtr Cost 50000
+update_field pvehicle 2000gtr MASS 1500
+update_field pvehicle 2000gtr transmission_upgrades 3
+update_field pvehicle 2000gtr tires_upgrades 3
+update_field pvehicle 2000gtr RacingTier 2
+update_field pvehicle 2000gtr induction_upgrades 3
+update_field pvehicle 2000gtr engine_upgrades 3
+update_field pvehicle 2000gtr chassis_upgrades 3
+update_field pvehicle 2000gtr brakes_upgrades 3
+update_field pvehicle 2000gtr brakes[0] Collection 2000gtr
+update_field pvehicle 2000gtr brakes[1] Collection 2000gtr_top
+update_field pvehicle 2000gtr chassis[0] Collection 2000gtr
+update_field pvehicle 2000gtr chassis[1] Collection 2000gtr_top
+update_field pvehicle 2000gtr engine[0] Collection 2000gtr
+update_field pvehicle 2000gtr engine[1] Collection 2000gtr_top
+update_field pvehicle 2000gtr HandlingRating[1] 100
+update_field pvehicle 2000gtr HandlingRating[0] 48
+update_field pvehicle 2000gtr induction[1] Collection 2000gtr
+update_field pvehicle 2000gtr induction[2] Collection 2000gtr_top
+update_field pvehicle 2000gtr RandomOpponent True
+update_field pvehicle 2000gtr tires[0] Collection 2000gtr
+update_field pvehicle 2000gtr tires[1] Collection 2000gtr_top
+update_field pvehicle 2000gtr transmission[0] Collection 2000gtr
+update_field pvehicle 2000gtr transmission[1] Collection 2000gtr_top
+copy_node caraudio db9 exotic m6
+copy_node caraudio db9_1 m6 m6_1
+update_field caraudio m6 exhaustaudio Collection bmw_m3_a
+update_field caraudio m6_1 exhaustaudio Collection for_mus_gt_a
+update_field caraudio m6 exhaustaudio Collection corvette_c5_exh
+update_field pvehicle bmwm3csl HandlingRating[1] 85
+update_field pvehicle bmwm6 Audio[0] Collection m6
+update_field pvehicle bmwm6 Audio[1] Collection m6_1
+copy_node caraudio db9 exotic csl
+copy_node caraudio db9_1 csl csl_1
+update_field caraudio csl engineaudio Collection corvette_c5
+update_field caraudio csl exhaustaudio Collection mit_eclip_b
+update_field caraudio csl_1 engineaudio Collection for_mus_a_eng
+update_field caraudio csl_1 exhaustaudio Collection mbz_cl55
+update_field pvehicle bmwm3csl Audio[0] Collection csl
+update_field pvehicle bmwm3csl Audio[1] Collection csl_1
+update_field pvehicle bmwm3csl HandlingRating[1] 75
+copy_node gameplay rewards/car_unlocks/zonda vehicle_unlock rewards/car_unlocks/vantage
+update_field gameplay rewards/car_unlocks/vantage Name rewards/car_unlocks/vantage
+update_field gameplay rewards/car_unlocks/vantage pvehicle vantage
+copy_node gameplay rewards/car_unlocks/zonda vehicle_unlock rewards/car_unlocks/gtimk1
+update_field gameplay rewards/car_unlocks/gtimk1 Name rewards/car_unlocks/gtimk1
+update_field gameplay rewards/car_unlocks/gtimk1 pvehicle gtimk1
+copy_node gameplay rewards/car_unlocks/zonda vehicle_unlock rewards/car_unlocks/conss10
+update_field gameplay rewards/car_unlocks/conss10 Name rewards/car_unlocks/conss10
+update_field gameplay rewards/car_unlocks/conss10 pvehicle conss10
+copy_node gameplay rewards/car_unlocks/zonda vehicle_unlock rewards/car_unlocks/bmwm6
+update_field gameplay rewards/car_unlocks/bmwm6 Name rewards/car_unlocks/bmwm6
+update_field gameplay rewards/car_unlocks/bmwm6 pvehicle bmwm6
+copy_node gameplay rewards/car_unlocks/zonda vehicle_unlock rewards/car_unlocks/bmwm3csl
+update_field gameplay rewards/car_unlocks/bmwm3csl Name rewards/car_unlocks/bmwm3csl
+update_field gameplay rewards/car_unlocks/bmwm3csl pvehicle bmwm3csl
+copy_node gameplay rewards/car_unlocks/zonda vehicle_unlock rewards/car_unlocks/911rsr
+update_field gameplay rewards/car_unlocks/911rsr Name rewards/car_unlocks/911rsr
+update_field gameplay rewards/car_unlocks/911rsr pvehicle 911rsr
+copy_node gameplay rewards/car_unlocks/zonda vehicle_unlock rewards/car_unlocks/veyron
+update_field gameplay rewards/car_unlocks/veyron Name rewards/car_unlocks/veyron
+update_field gameplay rewards/car_unlocks/veyron pvehicle veyron
+copy_node gameplay rewards/car_unlocks/zonda vehicle_unlock rewards/car_unlocks/r8lms
+update_field gameplay rewards/car_unlocks/r8lms Name rewards/car_unlocks/r8lms
+update_field gameplay rewards/car_unlocks/r8lms pvehicle r8lms
+copy_node gameplay rewards/car_unlocks/zonda vehicle_unlock rewards/car_unlocks/2000gtr
+update_field gameplay rewards/car_unlocks/2000gtr Name rewards/car_unlocks/2000gtr
+update_field gameplay rewards/car_unlocks/2000gtr pvehicle 2000gtr
+copy_node gameplay rewards/car_unlocks/zonda vehicle_unlock rewards/car_unlocks/200sx
+update_field gameplay rewards/car_unlocks/200sx Name rewards/car_unlocks/200sx
+update_field gameplay rewards/car_unlocks/200sx pvehicle 200sx
+resize_field gameplay rewards/car_unlocks Children 70
+update_field gameplay rewards/car_unlocks Children[60] rewards/car_unlocks/200sx
+update_field gameplay rewards/car_unlocks Children[61] rewards/car_unlocks/2000gtr
+update_field gameplay rewards/car_unlocks Children[62] rewards/car_unlocks/conss10
+update_field gameplay rewards/car_unlocks Children[63] rewards/car_unlocks/veyron
+update_field gameplay rewards/car_unlocks Children[64] rewards/car_unlocks/r8lms
+update_field gameplay rewards/car_unlocks Children[65] rewards/car_unlocks/bmwm6
+update_field gameplay rewards/car_unlocks Children[66] rewards/car_unlocks/bmwm3csl
+update_field gameplay rewards/car_unlocks Children[67] rewards/car_unlocks/911rsr
+update_field gameplay rewards/car_unlocks Children[68] rewards/car_unlocks/gtimk1
+update_field gameplay rewards/car_unlocks Children[69] rewards/car_unlocks/vantage
+add_field gameplay race_bin_challenge/6_1_1 RewardsForWinner 10
+update_field gameplay race_bin_challenge/6_1_1 RewardsForWinner[0] rewards/car_unlocks/200sx
+update_field gameplay race_bin_challenge/6_1_1 RewardsForWinner[1] rewards/car_unlocks/2000gtr
+update_field gameplay race_bin_challenge/6_1_1 RewardsForWinner[2] rewards/car_unlocks/veyron
+update_field gameplay race_bin_challenge/6_1_1 RewardsForWinner[3] rewards/car_unlocks/vantage
+update_field gameplay race_bin_challenge/6_1_1 RewardsForWinner[4] rewards/car_unlocks/911rsr
+update_field gameplay race_bin_challenge/6_1_1 RewardsForWinner[5] rewards/car_unlocks/r8lms
+update_field gameplay race_bin_challenge/6_1_1 RewardsForWinner[6] rewards/car_unlocks/gtimk1
+update_field gameplay race_bin_challenge/6_1_1 RewardsForWinner[7] rewards/car_unlocks/bmwm3csl
+update_field gameplay race_bin_challenge/6_1_1 RewardsForWinner[8] rewards/car_unlocks/bmwm6
+update_field gameplay race_bin_challenge/6_1_1 RewardsForWinner[9] rewards/car_unlocks/conss10
+update_field ecar r8lms CamberFront 0
+update_field ecar r8lms CamberRear 0
+

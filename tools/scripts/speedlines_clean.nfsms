@@ -1,0 +1,80 @@
+copy_node emittergroup fxcar_nos car fxcar_nos_copy
+rename_node emittergroup fxcar_nos_copy fxcar_lighttrail
+copy_node emitterdata em_lightstreak_path_1 em_lightstreak em_lightstreak_path_1_copy
+rename_node emitterdata em_lightstreak_path_1_copy em_carlightstreak
+update_field emitterdata em_carlightstreak AccelDelta W 0
+update_field emitterdata em_carlightstreak AccelDelta X 0
+update_field emitterdata em_carlightstreak AccelDelta Y 0
+update_field emitterdata em_carlightstreak AccelDelta Z 0
+update_field emitterdata em_carlightstreak AccelStart W 0
+update_field emitterdata em_carlightstreak AccelStart X 0
+update_field emitterdata em_carlightstreak AccelStart Y 0
+update_field emitterdata em_carlightstreak AccelStart Z 0
+update_field emitterdata em_carlightstreak AxisConstraint CONSTRAIN_PARTICLE_CAMERA
+update_field emitterdata em_carlightstreak Bounce false
+update_field emitterdata em_carlightstreak BounceDampen 0.5
+update_field emitterdata em_carlightstreak CollectionName em_carlighttrail_red1
+update_field emitterdata em_carlightstreak Color1 2114851455
+update_field emitterdata em_carlightstreak Color2 0
+update_field emitterdata em_carlightstreak Color3 0
+update_field emitterdata em_carlightstreak Color4 0
+update_field emitterdata em_carlightstreak Drag 10.9
+update_field emitterdata em_carlightstreak EliminateUnnecessaryRandomness true
+update_field emitterdata em_carlightstreak FarClip 500
+update_field emitterdata em_carlightstreak Gravity 0
+update_field emitterdata em_carlightstreak InitialAngleRange 139.9697
+update_field emitterdata em_carlightstreak IsOneShot false
+update_field emitterdata em_carlightstreak KeyPositions W 3
+update_field emitterdata em_carlightstreak KeyPositions X 0
+update_field emitterdata em_carlightstreak KeyPositions Y 1
+update_field emitterdata em_carlightstreak KeyPositions Z 2
+update_field emitterdata em_carlightstreak Life 0.85
+update_field emitterdata em_carlightstreak LifeVariance 0
+update_field emitterdata em_carlightstreak MotionInherit 0.5
+update_field emitterdata em_carlightstreak MotionInheritVariance 0
+update_field emitterdata em_carlightstreak MotionLive 0
+update_field emitterdata em_carlightstreak NumParticles 50
+update_field emitterdata em_carlightstreak NumParticlesVariance 0
+update_field emitterdata em_carlightstreak OffCycle 0
+update_field emitterdata em_carlightstreak OffCycleVariance 0
+update_field emitterdata em_carlightstreak OnCycle 0
+update_field emitterdata em_carlightstreak OnCycleVariance 0
+update_field emitterdata em_carlightstreak RandomRotationDirection 0
+update_field emitterdata em_carlightstreak RenderLinked true
+update_field emitterdata em_carlightstreak RotationalVelocity 0
+update_field emitterdata em_carlightstreak RotationVariance 0
+update_field emitterdata em_carlightstreak Size W 0
+update_field emitterdata em_carlightstreak Size X 0.2
+update_field emitterdata em_carlightstreak Size Y 0.2
+update_field emitterdata em_carlightstreak Size Z 0.2
+update_field emitterdata em_carlightstreak SizeVariance 0
+update_field emitterdata em_carlightstreak Speed 0
+update_field emitterdata em_carlightstreak SpeedVariance 0
+update_field emitterdata em_carlightstreak SpreadAngle 0
+update_field emitterdata em_carlightstreak SpreadAsDisc 0
+update_field emitterdata em_carlightstreak StartDelay 0
+update_field emitterdata em_carlightstreak StartDelayRandomVariance false
+update_field emitterdata em_carlightstreak Texture mEnum FX_STRIPE01_BLEND
+update_field emitterdata em_carlightstreak Texture mIndex 40
+update_field emitterdata em_carlightstreak TextureAnimation AnimType ANIMATE_PARTICLE_NONE
+update_field emitterdata em_carlightstreak TextureAnimation FPS 0
+update_field emitterdata em_carlightstreak TextureAnimation RandomStartFrame false
+update_field emitterdata em_carlightstreak VelocityDelta W 0
+update_field emitterdata em_carlightstreak VelocityDelta X 0
+update_field emitterdata em_carlightstreak VelocityDelta Y 0
+update_field emitterdata em_carlightstreak VelocityDelta Z 0
+update_field emitterdata em_carlightstreak VelocityStart W 0
+update_field emitterdata em_carlightstreak VelocityStart X 0
+update_field emitterdata em_carlightstreak VelocityStart Y 0
+update_field emitterdata em_carlightstreak VelocityStart Z 0
+update_field emitterdata em_carlightstreak VolumeCenter W 0
+update_field emitterdata em_carlightstreak VolumeCenter X 0
+update_field emitterdata em_carlightstreak VolumeCenter Y 0
+update_field emitterdata em_carlightstreak VolumeCenter Z 0
+update_field emitterdata em_carlightstreak VolumeExtent W 0
+update_field emitterdata em_carlightstreak VolumeExtent X 0
+update_field emitterdata em_carlightstreak VolumeExtent Y 0
+update_field emitterdata em_carlightstreak VolumeExtent Z 0
+resize_field emittergroup fxcar_lighttrail Emitters 2
+resize_field emittergroup fxcar_lighttrail Emitters 1
+update_field emittergroup fxcar_lighttrail Emitters[0] CollectionKey em_carlightstreak
